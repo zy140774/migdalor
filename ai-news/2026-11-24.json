@@ -1,0 +1,558 @@
+{
+ "date": "2026-11-24",
+ "deadlines": [
+  {
+   "date": "2026-12-01",
+   "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261122/",
+   "title": "מועד CISA KEV לתיקון Puppet CVE-2026-115731"
+  },
+  {
+   "date": "2026-12-02",
+   "source_url": "https://kohenavocats.fr/2026/11/22/digital-omnibus-ia-2-decembre-2026-reforme-rgpd-cookies-ce-qui-change-entreprise",
+   "title": "AI Act: איסורים חדשים וחובת סימון תוצרי AI גנרטיבי נכנסים לתוקף"
+  }
+ ],
+ "generated_at": "2026-11-24T04:49:12Z",
+ "headline": {
+  "body": "Huntress מדווחת שתוקפים מנצלים את CVE-2026-84869 (CVSS 9.9) כדי לדחוף ולהריץ קבצים זדוניים על מחשבי טכנאים שמתחברים לסשן, ומשם להתקין לקוח ScreenConnect שמתחבר לשרת התוקף. כל ארגון שספק התמיכה שלו משתמש ב-ScreenConnect חשוף דרך הספק, ויש לוודא עדכון לגרסה 26.6.5 ומעלה.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+  "title": "ניצול פעיל של פגיעות קריטית ב-ScreenConnect: תוקפים משתלטים על מחשבי טכנאים של ספקי MSP"
+ },
+ "items": [
+  {
+   "body": "Huntress מדווחת על ניצול פעיל של CVE-2026-84869 (CVSS 9.9) בלקוח ScreenConnect, שמאפשר למשתמש אורח לדחוף ולהריץ קובץ זדוני על מחשב הטכנאי שמתחבר לסשן. נצפו לפחות 688,000 בקשות הרצת קבצים מול 42 שרתים, וקמפיין נפרד יצר 2,408 סשנים לא מורשים ב-118 שרתים של 109 ארגונים. יש לעדכן את לקוחות הטכנאים לגרסה 26.6.5 ומעלה, להסיר את הרשאת TransferFiles אם אין אפשרות לעדכן מיד, ולבקש מספקי ה-MSP אישור שבוצע עדכון.",
+   "cves": [
+    "CVE-2026-84869"
+   ],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+   "title": "ScreenConnect: תוקפים מנצלים פגיעות קריטית כדי להשתלט על מחשבי טכנאים של ספקי MSP",
+   "top": true,
+   "vendors": [
+    "ConnectWise"
+   ]
+  },
+  {
+   "body": "Microsoft שלחה הודעות ללקוחות על גישת קריאה לא מורשית שחשפה כתובות מייל של אנשי קשר טכניים ומנהלים, מזהי דיירים, שמות דומיינים, רמות רישוי ומצב סנכרון. לפי החברה לא נחשפו סיסמאות, אסימונים או מפתחות, ומספר הארגונים שנפגעו לא פורסם. מומלץ להזהיר את צוותי ה-IT מפני פישינג ממוקד, לוודא MFA עמיד לפישינג לחשבונות מועדפים ולבדוק את יומני הכניסה והביקורת ב-Entra.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+   "title": "Microsoft: תוקפים ניצלו פגם ב-Entra Connect Health וקראו מטא-דאטה של דיירים ופרטי מנהלים",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "N-able גילתה את CVE-2026-134624 (CVSS 4.0 בציון 9.3) בזמן חקירת פריצה לשרת בפלטפורמת Hosted Cloud, שגרמה להשבתת הלוח והממשקים מאז 16 בנובמבר. החברה ביטלה את אסימוני ה-API וה-OAuth של הלקוחות ואיפסה סיסמאות מקומיות, ולדבריה אין עדות לפגיעה בנתוני לקוחות. לקוחות צריכים להחליף אישורים בסקריפטים ובאינטגרציות, ומפעילי Local Cloud צריכים לוודא שהם בגרסה 20261121.1943.",
+   "cves": [
+    "CVE-2026-134624"
+   ],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
+   "title": "N-able: פריצה לשרת של Mail Assure ו-SpamExperts חשפה פגיעות SSRF קריטית",
+   "top": true,
+   "vendors": [
+    "N-able"
+   ]
+  },
+  {
+   "body": "חוקרי Google Cloud ו-Mandiant מדווחים על ניצול פעיל של CVE-2026-131914 (CVSS 9.3), דה-סריאליזציה לא בטוחה שמאפשרת הרצת קוד בבקשת POST אחת ללא הזדהות. הספרייה נטושה מאז 2008 ואין לה תיקון. יש לסרוק קבצי Web.config ותיקיות bin לאיתור AntiCsrfModule, להחליף בחלופה נתמכת, ואם יש חשד לניצול להחליף machineKey ומחרוזות חיבור.",
+   "cves": [
+    "CVE-2026-131914"
+   ],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+   "title": "ניצול פעיל של פגיעות RCE בספריית Idunno.AntiCsrf לאפליקציות ASP.NET, ללא תיקון",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Palo Alto אישרה ש-CVE-2026-123633 ו-CVE-2026-123007 (CVSS v4.0 בציון 9.2) משפיעות על PAN-OS ו-Panorama כאשר HTTP/2 מופעל, ולא ידוע לה על ניצול זדוני. גרסאות מתוקנות כוללות בין היתר 12.2.4-h3 ו-12.1.10-h6, וחלק מהתיקונים צפויים לצאת לפי ההודעה ב-23 בנובמבר. מי שלא יכול לעדכן יכול לבטל HTTP/2, שאינו מופעל כברירת מחדל.",
+   "cves": [
+    "CVE-2026-123633",
+    "CVE-2026-123007"
+   ],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/palo-alto-confirms-nginx-rce-vulnerabilities/",
+   "title": "Palo Alto Networks: פגיעויות NGINX ב-HTTP/2 משפיעות על PAN-OS ו-Panorama",
+   "top": true,
+   "vendors": [
+    "Palo Alto Networks",
+    "F5"
+   ]
+  },
+  {
+   "body": "דובר הנציבות אישר שפלטפורמת הלמידה נפגעה באותו קמפיין שנחשף בשבוע שעבר, שבו שימשו כלים מבוססי AI, ונחשפו לפחות שמות וכתובות מייל. מספר הנפגעים ושיטת החדירה לא פורסמו, וייחוס לקבוצה סינית שדווח ב-Euronews אינו מאושר. ארגונים שעובדיהם רשומים לפלטפורמה צריכים להזהיר מפני מיילים מתחזים.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/eu-academy-disabled/",
+   "title": "הנציבות האירופית השביתה את EU Academy אחרי שמתקפת סייבר חשפה נתוני משתמשים",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "קבוצת הסחיטה N0n טענה ב-16 בנובמבר לגניבת נתונים הקשורים ללקוחות שלוש החברות, והשלוש מייחסות את האירוע לספקי צד שלישי שלא נקראו בשמם. לפי JPMorgan נחשפו נתוני שיווק כמו שמות ומיילים, ו-Visa ו-Mastercard מדווחות שלא נפגעו מערכות תשלום. הידיעה מתאריך 20 בנובמבר, והיקף הנפגעים לא פורסם. גופים פיננסיים צריכים לבדוק אילו ספקי שיווק מחזיקים נתוני לקוחות.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/",
+   "title": "JPMorgan, Visa ו-Mastercard: דליפת נתוני לקוחות דרך ספקי שירות, קבוצת N0n מפרסמת קבצים",
+   "top": true,
+   "vendors": [
+    "JPMorgan",
+    "Visa",
+    "Mastercard"
+   ]
+  },
+  {
+   "body": "לפי מקור שאישר ל-AP, ה-FBI חוקר חדירה לכאורה למאגר NCIC, שמחזיק רשומות על נמלטים, נעדרים, עבר פלילי ורכוש גנוב. ה-FBI סירב להגיב והיקף האירוע לא ברור. זו פגיעה נוספת בבולשת אחרי טענות ShinyHunters בספטמבר.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
+   "title": "ה-FBI חוקר פריצה אפשרית למאגר NCIC של מידע פלילי לאומי",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "העסקה אושרה בדירקטוריונים ועדיין טעונה אישור בעלי המניות של Zscaler ואישורי רגולציה, והסגירה צפויה במחצית השנייה של שנת הכספים 2028 של CrowdStrike. עד אז החברות יפעלו בנפרד. ארגונים שמשתמשים בשני הספקים צריכים לעקוב אחרי מפת הדרכים ולבחון סיכון ריכוזיות ספקים.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/crowdstrike-acquire-zscaler/",
+   "title": "CrowdStrike הודיעה על רכישת Zscaler בעסקת מניות בשווי 43.9 מיליארד דולר",
+   "top": true,
+   "vendors": [
+    "CrowdStrike",
+    "Zscaler"
+   ]
+  },
+  {
+   "body": "CERT-In ו-I4C מזהירים שתוקפים שינו רשומות עסקיות ויחסי אישור באפליקציות ובתהליכי ספקים, ואז השתמשו בתהליכי תשלום לגיטימיים להעברת כספים לחשבונות מולים. I4C מדווח על עסקאות בהיקף של כמה crore, והקבוצה Crafty Falcon נקשרה לגל מתקפות AI על גופים פיננסיים. מומלץ לבדוק הרשאות לשינוי פרטי ספקים ומוטבים ולנטר שימוש חריג בתהליכי אישור.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "איומים",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
+   "title": "הודו: מתקפות בסיוע AI הובילו לתשלומים לא מורשים בבנקים ובחברות פינטק",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "בית ההשקעות הדרום קוריאני זיהה ב-21 בנובמבר גישה לא מורשית לאתר התלונות והפניות, ונחשפו קבצים שלקוחות העלו, עם שמות, מספרי חשבון, כתובות ומספרי רישיון נהיגה. החברה השעתה את השירות ודיווחה ל-FSS ול-KISA, ושיטת החדירה לא פורסמה. בתי השקעות צריכים לבדוק אתרי פניות שמקבלים העלאות קבצים ולצמצם שמירת מסמכים.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/samsung-securities-data-breach/",
+   "title": "Samsung Securities: פריצה לאתר הפניות חשפה פרטים של 8,241 לקוחות",
+   "top": false,
+   "vendors": [
+    "Samsung Securities"
+   ]
+  },
+  {
+   "body": "ANY.RUN מתארת שלושה קמפיינים: מיילים מתחזים ל-FMCSA עם מספר USDOT אמיתי שגונבים פרטים וקודי OTP של כרטיסי דלק, פיתיונות ClickFix שמתקינים דלת אחורית NodeRemote, ופורטלי מטענים מזויפים שמתקינים MeshCentral ו-CastleRAT. הידיעה מתאריך 18 בנובמבר. מומלץ לאמת בקשות של ברוקרים ורשויות בערוץ ידוע ולחפש הרצה מ-WebDAV וסוכני ניהול מרחוק לא מורשים.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/fake-fmcsa-dat-timocom-portals-target-us-logistics/",
+   "title": "קמפיינים מתחזים ל-FMCSA, DAT ו-TIMOCOM תוקפים חברות הובלה ולוגיסטיקה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "ב-17 בנובמבר נפרצה סביבת טרום ייצור של מערכת Maximo להזמנת מעגלי תקשורת, ונגנבו פרטי קשר עסקיים, כותרות כרטיסים וכתובות IP של רכיבי רשת. Bell לא פרסמה כמה לקוחות נפגעו. הידיעה מתאריך 20 בנובמבר, וחשוב לשים לב שסביבות טרום ייצור מכילות נתונים אמיתיים.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+   "title": "Bell Canada: תוקף שפעל באמצעות סוכן AI גנב נתוני לקוחות עסקיים",
+   "top": false,
+   "vendors": [
+    "Bell Canada",
+    "IBM"
+   ]
+  },
+  {
+   "body": "SOCRadar חשפה מפעיל בשם BabidiGhost שהשתמש בכלי של BlackHatSect0r על Hermes ו-DeepSeek ותקף יותר מ-50 ארגונים, בעיקר רשויות בבלגיה, צרפת ושווייץ. פריצת המבטחת נעשתה דרך Metabase לא מעודכן עם CVE-2023-38646. יש לוודא שכלי BI ולוחות מחוונים אינם חשופים לאינטרנט ושהם מעודכנים.",
+   "cves": [
+    "CVE-2023-38646"
+   ],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "איומים",
+   "sectors": [
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/jailbroken-ai-agent/",
+   "title": "סוכן AI פרוץ שימש האקר לגנוב 8.6GB של קבצי רשויות מקומיות באירופה ומאגר של חברת ביטוח",
+   "top": false,
+   "vendors": [
+    "Metabase"
+   ]
+  },
+  {
+   "body": "Amazon Threat Intelligence מצאה שרת Cairn חשוף שבו המפעיל הורה לסוכנים להשיג shell, והם ניצלו פגיעות path traversal שלא הייתה ידועה באפליקציית הדמיה רפואית בקוד פתוח ופרצו לשתי אוניברסיטאות במזרח אסיה. המתחזקים תיקנו את הבאג. הידיעה מתאריך 20 בנובמבר, וארגוני בריאות צריכים לוודא שכלי AI רפואיים אינם חשופים לאינטרנט.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "איומים",
+   "sectors": [
+    "health",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
+   "title": "Amazon: האקרים מקושרים לסין השתמשו בסוכני AI של Cairn כדי למצוא zero-day בתוכנת הדמיה רפואית",
+   "top": false,
+   "vendors": [
+    "Amazon"
+   ]
+  },
+  {
+   "body": "Rapid7 מייחסת ברמת ביטחון בינונית גרסה ששונתה של SoftEther VPN Bridge, שממותגת כ-NtMonitor VPN, לקבוצת Webworm. השינויים נועדו להסוואה בלבד, והיעדים הם ממשלות, חברות IT וחברות חשמל ברוסיה, גאורגיה, מונגוליה ומדינות באסיה. כדאי לחפש את netcapa.exe ותעבורה לנתיבי update/alive.cgi.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "איומים",
+   "sectors": [
+    "energy",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
+   "title": "Webworm הסינית משתמשת בגרסה מוסווית של SoftEther VPN לגישה מרחוק",
+   "top": false,
+   "vendors": [
+    "SoftEther"
+   ]
+  },
+  {
+   "body": "Cyberint מדווחת על ארכיון בשם Claude Opus 5 Free Desktop שמופץ ב-GitHub ובאתרי צ'יטים, וגונב סיסמאות שמורות, עוגיות סשן, אישורי VPN ונתוני ארנקים. לפי הדיווח אין פגיעה ב-Claude עצמו או בתוכנת ההתקנה הרשמית. מומלץ לחסום התקנת כלי AI שלא מהמקור הרשמי ולפרסם לעובדים רשימת כלים מאושרים.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hackers-hide-revstealer-malware/",
+   "title": "RevStealer מופץ כאפליקציית Claude מזויפת וגונב סיסמאות, עוגיות וארנקי קריפטו",
+   "top": false,
+   "vendors": [
+    "Anthropic"
+   ]
+  },
+  {
+   "body": "CVE-2026-121481 (CVSS 9.8) נמצאת בפונקציה EVP_EncodeBlock ומשפיעה על OpenSSL 4.0.0 עד 4.0.3 ועל 4.1.0, וגרסאות 3.x אינן בטווח לפי רשומת ה-CVE. התיקונים הם 4.0.4 ו-4.1.1, ויש לבדוק גם חבילות שמכילות עותק משלהן של OpenSSL כמו nodejs. הידיעה מתאריך 20 בנובמבר.",
+   "cves": [
+    "CVE-2026-121481"
+   ],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/openssl-heap-buffer-overflow/",
+   "title": "OpenSSL: גלישת חוצץ קריטית בקידוד Base64 בגרסאות 4.0 ו-4.1",
+   "top": false,
+   "vendors": [
+    "OpenSSL"
+   ]
+  },
+  {
+   "body": "קרן הריט לדירות להשכרה גילתה את האירוע ב-26 באוגוסט ודיווחה למסצ'וסטס ב-17 בנובמבר על 185 תושבים במדינה, והיקף כולל לא פורסם. Vortex פרסמה טענת אחריות ב-10 בנובמבר, וטענה זו לא אומתה. חברות נדלן צריכות לבדוק אילו מסמכי שוכרים נשמרים ולצמצם שמירה.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate"
+   ],
+   "severity": "בינוני",
+   "source_name": "ClaimDepot",
+   "source_url": "https://www.claimdepot.com/data-breach/air-communities-2026-11",
+   "title": "AIR Communities: נגנבו קבצים עם מספרי ביטוח לאומי ופרטי חשבונות, קבוצת Vortex לוקחת אחריות",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי חשיפת N12, נגנבו כ-500,000 קבצים מחברה שלא נקראה בשמה, כולל דוחות כספיים, רשומות בנק ופרטי בכירים. סוכן AI ניתח את הנתונים, העריך כמה החברה יכולה לשלם, ניסח דרישה של 500,000 דולר וייעץ במשא ומתן, לפי חוקרי Gambit Security. הידיעה מתאריך 17 בנובמבר, וההמלצה היא להחזיק גיבויים ויכולת התאוששות בלי תלות בתוקפים.",
+   "cves": [],
+   "id": "i20",
+   "israel": true,
+   "published": "2026-11-17",
+   "section": "ישראל",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "N12 mako",
+   "source_url": "https://www.mako.co.il/news-digital/2026_q4/Article-0c22c066017e1a1027.htm",
+   "title": "האקרים רוסים השתמשו בסוכן AI כדי לנהל סחיטה מול חברה ישראלית גדולה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "ynet מצטט את Zeroport לפיה בקרי קירור, מיזוג ומערכות ניהול מבנים בישראל בנויים בארכיטקטורה דומה לזו שנפרצה ברשתות בצרפת, עם תוכנה ישנה וסיסמאות ברירת מחדל. מומחים נוספים מזהירים מהרשאות שניתנות בחיפזון בעונת שיא והופכות לדלתות אחוריות. הידיעה מתאריך 17 בנובמבר, וקמעונאים ובעלי נכסים צריכים לנתק בקרים מהאינטרנט ולהחליף סיסמאות ברירת מחדל.",
+   "cves": [],
+   "id": "i21",
+   "israel": true,
+   "published": "2026-11-17",
+   "section": "ישראל",
+   "sectors": [
+    "retail",
+    "realestate",
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "ynetnews",
+   "source_url": "https://www.ynetnews.com/tech-and-digital/article/s1sv4ayafx",
+   "title": "לקראת בלאק פריידיי: מומחים מזהירים שקמעונאים בישראל חשופים למתקפות על מערכות קירור ובקרה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "הכלי ShoppTrust בודק תאריך רישום דומיין, דפוסי כתובת חשודים, הופעה ברשימות חסימה של גופי סייבר לאומיים והפניות לדומיינים אחרים בתשלום. ההשקה מגיעה לפני עונת הסיילים, שבה מערך הסייבר מזהיר מעלייה בתשתיות התחזות לחנויות. ארגונים יכולים להפנות אליו עובדים במסגרת הדרכת מודעות.",
+   "cves": [],
+   "id": "i22",
+   "israel": true,
+   "published": "2026-11-19",
+   "section": "ישראל",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "מידע",
+   "source_name": "N12 mako",
+   "source_url": "https://www.mako.co.il/nexter-news/Article-aef6116f5fde1a1027.htm",
+   "title": "Cyght השיקה כלי חינמי בעברית לבדיקת אמינות חנויות מקוונות",
+   "top": false,
+   "vendors": [
+    "Cyght"
+   ]
+  },
+  {
+   "body": "דוח התקלות של 22 בנובמבר קבע שלא היו השבתות רחבות, אך תקלה ב-Workers Queues של Cloudflare פתוחה מאז 10 בנובמבר, ו-Twilio מדווחת על תקלות טלפוניה אזוריות. בתמונת מצב מ-23 בנובמבר סומנו Cloudflare, Akamai, Twilio ו-Zoom במצב ירידה בשירות. הספקים לא פרסמו סיבה ואין דיווח שמדובר במתקפת סייבר.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "IsInternetUp",
+   "source_url": "https://www.isinternetup.com/outages",
+   "title": "שירותי ענן: לא נמצאו השבתות רחבות ב-24 השעות האחרונות, תקלות חלקיות ב-Cloudflare, Akamai ו-Twilio",
+   "top": false,
+   "vendors": [
+    "Cloudflare",
+    "Akamai",
+    "Twilio",
+    "Zoom"
+   ]
+  },
+  {
+   "body": "הכלי בקוד פתוח מבוסס eBPF ו-Tetragon, וסוכן AI מנסח מגן שחוסם פעולה ספציפית עד שהתיקון הקבוע נפרס. בהדגמה מגן שכתב Codex חסם ניסיון ניצול של Java4Shell נגד Elasticsearch. הכלי במצב pre-release ודורש קרנל עם טלאים ו-TPM 2.0, ולכן מתאים כרגע לבחינה בלבד.",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/openai-and-cisco-launch-shirudo/",
+   "title": "OpenAI ו-Cisco השיקו את Shirudo לחסימת ניצולים בשרתי Linux בלי אתחול",
+   "top": false,
+   "vendors": [
+    "OpenAI",
+    "Cisco"
+   ]
+  },
+  {
+   "body": "Investigatory Powers Tribunal דחה את מדיניות ה-neither confirm nor deny וקבע שהממשלה מסרה ל-Apple צו יכולת טכנית שנוגע ל-Advanced Data Protection. החוקיות של הצו תידון בדיון מהותי במחצית הראשונה של 2027. ארגונים שמסתמכים על הצפנת ענן למשתמשים בבריטניה צריכים לבדוק את ההשפעה על מודל האיומים.",
+   "cves": [],
+   "id": "i25",
+   "israel": false,
+   "published": "2026-11-19",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/apple-uk-encryption-notice",
+   "title": "בריטניה: בית דין אישר שהממשלה הוציאה ל-Apple צו סודי נגד הצפנת iCloud",
+   "top": false,
+   "vendors": [
+    "Apple"
+   ]
+  },
+  {
+   "body": "דוח משותף של ועדת ביטחון המולדת והוועדה המיוחדת לסין מציין את Airbnb, DoorDash ו-Anysphere כחברות שמשתמשות במודלים כאלה, וכולל 12 המלצות, ביניהן AI bill of materials. הדוח פורסם ב-20 בנובמבר. ארגונים צריכים למפות אילו מודלים פתוחים בשימוש ומה מקורם.",
+   "cves": [],
+   "id": "i26",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
+   "title": "ועדות בקונגרס ממליצות לאסור מודלי AI פתוחים מסין בחוזים פדרליים ובתשתיות קריטיות",
+   "top": false,
+   "vendors": [
+    "Airbnb",
+    "DoorDash",
+    "Anysphere"
+   ]
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "תוקפים מנצלים את CVE-2026-84869 ב-ScreenConnect כדי להשתלט על מחשבי טכנאים של ספקי MSP.",
+  "Microsoft הודיעה על ניצול פגם ב-Entra Connect Health שחשף מיילים של מנהלים ומטא-דאטה של דיירים.",
+  "N-able חשפה פגיעות SSRF קריטית ב-Mail Assure אחרי פריצה לשרת, וביטלה אסימוני API ו-OAuth של לקוחות.",
+  "ספריית Idunno.AntiCsrf ל-ASP.NET מנוצלת להרצת קוד ללא תיקון, ו-Palo Alto אישרה שפגיעויות NGINX משפיעות על PAN-OS.",
+  "הנציבות האירופית השביתה את EU Academy, ה-FBI חוקר פריצה ל-NCIC, ו-JPMorgan, Visa ו-Mastercard מאשרות דליפה דרך ספקים.",
+  "CrowdStrike הודיעה על רכישת Zscaler ב-43.9 מיליארד דולר."
+ ],
+ "tasks": [
+  "לפנות לכל ספקי ה-MSP והתמיכה מרחוק ולקבל אישור בכתב שלקוחות ScreenConnect עודכנו לגרסה 26.6.5 ומעלה.",
+  "לבדוק אם התקבלה הודעה מ-Microsoft על Entra Connect Health, ולהזהיר את מנהלי ה-IT מפני פישינג ממוקד.",
+  "לסרוק אפליקציות ASP.NET WebForms לאיתור Idunno.AntiCsrf ולהחליף אותה בחלופה נתמכת.",
+  "לבדוק אם HTTP/2 מופעל ב-PAN-OS וב-Panorama ולתזמן עדכון לגרסה מתוקנת או לבטל אותו.",
+  "למפות ספקי שיווק ושירות שמחזיקים נתוני לקוחות, בעקבות הדליפות אצל JPMorgan, Visa ו-Mastercard.",
+  "לקמעונאים ולבעלי נכסים: לנתק בקרי קירור וניהול מבנים מהאינטרנט ולהחליף סיסמאות ברירת מחדל לפני בלאק פריידיי."
+ ],
+ "window": "24 שעות אחרונות"
+}

@@ -1,0 +1,585 @@
+{
+ "date": "2026-11-26",
+ "deadlines": [
+  {
+   "date": "2026-11-27",
+   "source_url": "https://cybersecuritynews.com/drupal-idunno-anticsrf-optimizely-flaws-exploited/",
+   "title": "מועד תיקון פדרלי ב-CISA KEV ל-Drupal CVE-2026-132165 ול-Optimizely CVE-2026-132224"
+  },
+  {
+   "date": "2026-12-30",
+   "source_url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+   "title": "מועד הגשה מוארך לדיווחי BSA מסוימים לפי צו FinCEN FIN-2026-R002"
+  }
+ ],
+ "generated_at": "2026-11-26T04:52:09Z",
+ "headline": {
+  "body": "1Password חשפה שתוקף השתלט על חשבון GitHub של עובד, הגיע למערכת ה-CI/CD ודחף קוד זדוני שהעתיק רשומות חשבון של חלק מהלקוחות, בלי גישה לכספות. באותו יום FinCEN של משרד האוצר האמריקאי הודיעה על גישה לא מורשית והאריכה מועדי דיווח, ו-Palo Alto Networks תיקנה פגיעות שנוצלה להשגת root בחומות אש.",
+  "source_name": "Cyber Security News",
+  "source_url": "https://cybersecuritynews.com/1password-hacked-2/",
+  "title": "1Password נפרצה דרך חשבון GitHub של עובד ומערכת ה-CI/CD, ובמקביל FinCEN מורידה מערכות אחרי חדירה"
+ },
+ "items": [
+  {
+   "body": "1Password חשפה ב-25 בנובמבר שתוקף השתמש בחשבון GitHub ארגוני של עובד, העתיק קוד ממאגרים פרטיים, הגיע למערכת ה-CI/CD ודחף קוד זדוני לשירותי צד שרת שהוריד רשומות ניהול של חלק מהלקוחות, כולל שמות, כתובות דוא\"ל, מזהים, מפתחות ציבוריים והגדרות SRP, וכן טוקנים מקישורי הזמנה ושחזור. לפי החברה לא הייתה גישה לכספות, לסיסמאות או למפתחות ההצפנה, ולא נדרשת פעולה מצד המשתמשים. יש להזהיר משתמשים מפני דיוג מותאם אישית שמתחזה להזמנה או לשחזור חשבון, ולבחון את אבטחת חשבונות GitHub וה-CI/CD אצל ספקים קריטיים.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-26",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/1password-hacked-2/",
+   "title": "1Password: תוקף השתלט על חשבון GitHub של עובד, הגיע ל-CI/CD והעתיק רשומות חשבון של חלק מהלקוחות",
+   "top": true,
+   "vendors": [
+    "1Password",
+    "GitHub"
+   ]
+  },
+  {
+   "body": "FinCEN, הגוף שקולט את דיווחי ה-BSA ובהם דיווחים על פעילות חשודה, הודיעה על גישה לא מורשית לחלק מצומצם ממערכותיה והשביתה מערכות כאמצעי זהירות. הוצא צו הקלה FIN-2026-R002 שמאריך עד 30 בדצמבר דיווחים מסוימים שמועדם בין 18 בנובמבר ל-29 בדצמבר, בעיקר למוסדות שמשתמשים ב-SDTM. לא פורסם מי עומד מאחורי החדירה ואם מידע נגנב, וגופים פיננסיים עם פעילות בארצות הברית צריכים לעקוב אחרי ההנחיות ולוודא שחובות הניטור השוטפות נמשכות.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+   "title": "FinCEN של משרד האוצר האמריקאי זיהתה גישה לא מורשית והורידה מערכות מהאוויר",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "Palo Alto Networks פרסמה תיקונים לפגיעות Fragnesia בליבת Linux (CVE-2026-46300) ב-PAN-OS, אחרי שקבוצה דוברת סינית שילבה אותה עם PHP2Shell (CVE-2026-109618) במתקפות בסיוע AI שפגעו ב-25 שרתים, 24 חומות אש ושרת ניהול אחד. לפי החברה הדרך היחידה הידועה לנצל את Fragnesia היא דרך ממשק ניהול חשוף לאינטרנט. יש לעדכן לגרסאות המתוקנות, לוודא שהותקן גם התיקון ל-PHP2Shell ולהסיר את ממשק הניהול מהאינטרנט.",
+   "cves": [
+    "CVE-2026-46300",
+    "CVE-2026-109618"
+   ],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "פגיעויות",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "tech",
+    "incubator"
+   ],
+   "severity": "קריטי",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
+   "title": "Palo Alto Networks: תיקון ל-Fragnesia שנוצלה יחד עם PHP2Shell להשגת root בחומות אש PAN-OS",
+   "top": true,
+   "vendors": [
+    "Palo Alto Networks"
+   ]
+  },
+  {
+   "body": "CVE-2026-132165 במתקין של Drupal core מאפשרת לתוקף לא מאומת, בתנאים מסוימים, להתקין מחדש את האתר ולהשתלט עליו או להריץ קוד, וניצול באתרים חיים זוהה החל מ-19 בנובמבר. CISA הוסיפה ב-24 בנובמבר את הפגיעות לקטלוג KEV יחד עם CVE-2026-132224 ב-Optimizely Web Experimentation, שאפשרה הזרקת JavaScript זדוני לפרויקטים של לקוחות, עם מועד תיקון פדרלי ב-27 בנובמבר. יש לעדכן ל-Drupal 11.4.13, 11.3.22 או 10.6.22, לחסום כתיבה ל-settings.php ולבדוק אילו סקריפטים של Optimizely נטענו באתרי הארגון.",
+   "cves": [
+    "CVE-2026-132165",
+    "CVE-2026-132224"
+   ],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "retail",
+    "realestate",
+    "capital"
+   ],
+   "severity": "קריטי",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+   "title": "Drupal: פגיעות קריטית במתקין הליבה מנוצלת בפועל, CISA הוסיפה אותה ואת Optimizely ל-KEV",
+   "top": true,
+   "vendors": [
+    "Drupal",
+    "Optimizely",
+    "CISA"
+   ]
+  },
+  {
+   "body": "לפי פקיד אמריקאי שצוטט ב-NPR, וכדיווח ראשון של Wall Street Journal, רשויות ארצות הברית מעריכות שעד 50 ספינות מסחריות שנשאו נפט, גז ומטענים מסוכנים נפרצו דרך פגיעויות ידועות ב-FortiGate, ובחלקן התוקפים עברו מרשת ה-IT לרשתות שליטה תפעוליות. אין אישור לכך שמישהו השתלט על הספינות, וההערכה היא מודיעינית ולא ספירה מאומתת, והרשויות לא ייחסו את הפריצות רשמית לאיראן. חברות שילוח ולוגיסטיקה צריכות לעדכן FortiGate, לבדוק יומני VPN לאחור, להחליף סיסמאות ולוודא הפרדה בין רשת ה-IT למערכות התפעול.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "איומים",
+   "sectors": [
+    "logistics",
+    "energy"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/fortinet-flaws-to-breach-commercial-ships/",
+   "title": "עדכון: עד 50 ספינות מסחריות נפרצו דרך FortiGate, ובחלקן התוקפים הגיעו לרשתות OT",
+   "top": true,
+   "vendors": [
+    "Fortinet"
+   ]
+  },
+  {
+   "body": "תוקפים ניצלו את CVE-2026-129514 במפענח גופי הבקשות של Hex.pm, שרץ לפני אימות, והריצו פקודות מערכת על שישה שרתי ייצור. הצוות לא מצא שינוי בחבילות, אך אינו שולל גישה למסד הנתונים שכולל כתובות דוא\"ל, גיבובי סיסמאות, סודות 2FA ונתוני סשן, ולכן כל המשתמשים נותקו. צוותי פיתוח צריכים להחליף סיסמה ב-hex.pm, לאפס 2FA, למשוך חבילות רק מ-repo.hex.pm ולעדכן ספריות ash, db_connection ו-flop.",
+   "cves": [
+    "CVE-2026-129514",
+    "CVE-2026-124283",
+    "CVE-2026-133555",
+    "CVE-2026-130411"
+   ],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+   "title": "Hex.pm: פגיעות בציון 10.0 נוצלה להרצת פקודות על שישה שרתים של מאגר החבילות של Elixir ו-Erlang",
+   "top": true,
+   "vendors": [
+    "Hex.pm"
+   ]
+  },
+  {
+   "body": "Palo Alto Networks Unit 42 מתארת גלים של מתקפות vishing מאז אוגוסט שבהם התוקפים מתחזים לתמיכת IT, מפנים לדפי דיוג מותאמים עם פרוקסי AiTM, רושמים התקני MFA משלהם ומאשרים אפליקציות OAuth כדי לשאוב מידע מ-Microsoft 365, OneDrive ו-SharePoint. היעדים כוללים פיננסים, בריאות, משפטים, נדל\"ן, תחבורה וטכנולוגיה בארצות הברית, בריטניה ואוסטרליה, ובין האשכולות מופיעים ShinyHunters ו-Vortex. מומלץ לעבור ל-MFA עמיד לדיוג, להתריע על רישום התקני MFA חדשים ולבחון הרשאות OAuth וכללי תיבת דואר.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "איומים",
+   "sectors": [
+    "finance",
+    "capital",
+    "health",
+    "realestate",
+    "logistics",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+   "title": "Unit 42: קבוצות מקהילת Com חוטפות חשבונות ענן בדיוג קולי לגניבת מידע וסחיטה",
+   "top": false,
+   "vendors": [
+    "Microsoft 365",
+    "Palo Alto Networks"
+   ]
+  },
+  {
+   "body": "המרכז הלאומי לסייבר בבריטניה דיווח על עלייה ניכרת במתקפות בסיוע AI שמגבירות מהירות, היקף והתמדה ומוזילות את העלות לתוקף, וציין את Artex לצד Cairn, PentAGI, RedAmon, Xalgorix ו-Darkmoon. לפי ה-NCSC החולשות המנוצלות אינן חדשות והפעילות כיום רועשת וקלה לזיהוי, אך הדבר עשוי להשתנות. ארגונים צריכים לקצר זמני תיקון לחולשות ידועות בשירותים חשופים ולוודא שהניטור מזהה סריקות וניסיונות ניצול אוטומטיים.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "איומים",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "tech",
+    "incubator"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/cyberattacks-uk-artificial-intelligence",
+   "title": "ה-NCSC הבריטי: עלייה חדה במתקפות בסיוע AI מאז ספטמבר, Artex המסגרת הבולטת",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "המרכז הלאומי לסייבר של שווייץ פרסם ב-24 בנובמבר שבכל המקרים המוכרים לו שבהם נעשה שימוש בסוכני AI התוקפים הצליחו לחדור למערכות ה-IT של חברות ומפעילי תשתיות קריטיות בשני מגזרים לפחות. שמות הקורבנות ומספר המתקפות לא פורסמו, והסוכנות הצביעה על סיסמאות ברירת מחדל וחולשות ידועות בתוכנות חשופות כסיכון נפוץ. יש לבטל סיסמאות ברירת מחדל ולצמצם שירותים חשופים לאינטרנט.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "איומים",
+   "sectors": [
+    "energy",
+    "industry",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/switzerland-ai-agent-cyberattacks/",
+   "title": "שווייץ מאשרת לראשונה מתקפות שבוצעו בסוכני AI והובילו לפריצה מוצלחת",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "קבוצת Keio, מפעילת רכבות ותחבורה שעוסקת גם בנדל\"ן, פרסמה ב-24 בנובמבר שמידע של כ-12,300 בני אדם דלף בוודאות, ושמידע של כ-10.63 מיליון לקוחות ושותפים עסקיים, כ-360 אלף מועמדים לעבודה וכ-77 אלף עובדים ובני משפחותיהם עלול היה להיחשף. המתקפה אושרה ב-26 בספטמבר, שירות הרכבות לא נפגע אך מערכות עסקיות שובשו, והקבוצה שלקחה אחריות לא פורטה. המקרה מדגים את היקף החשיפה האפשרי בקבוצות תחבורה ונדל\"ן שמחזיקות מאגרי לקוחות גדולים.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics",
+    "realestate"
+   ],
+   "severity": "גבוה",
+   "source_name": "SmartScope",
+   "source_url": "https://smartscope.blog/en/blog/keio-dentetsu-group-ransomware-attack-impact-members-commuter-2026/",
+   "title": "Keio היפנית: מתקפת הכופרה מספטמבר עלולה לחשוף מידע של יותר מ-10 מיליון לקוחות ושותפים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "חברת החשמל הממשלתית של דרום קוריאה אישרה שתוקף חיצוני גנב מידע מפורטל KEPCO ON, כולל פרטי כרטיסים וחשבונות בנק של כ-650 אלף לקוחות, וממערכת ה-SRM לניהול ספקים שכללה פרטי עובדים של החברה ושל ספקים. משתמש בשם Noiem פרסם בפורום ברשת האפלה טענה לגניבת הנתונים ומסמכי מכרזים, והרשות להגנת המידע בקוריאה פתחה בחקירה. האירוע מזכיר שמערכות ניהול ספקים מחזיקות מידע רגיש של צדדים שלישיים ודורשות הגנה ברמה של מערכות הלקוחות.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "energy"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
+   "title": "KEPCO הקוריאנית: נתונים של כ-1.5 מיליון בני אדם נגנבו מפורטל הלקוחות וממערכת הספקים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי דיווחי החברה, תוקפים חדרו ב-15 בנובמבר דרך התקן VPN באמצעות חשבון שככל הנראה לא היה מוגן ב-MFA, ושרתים וירטואליים הוצפנו ב-17 בנובמבר. הייצור והמשלוחים במפעל בסאיטמה ובחברות בנות הושבתו, ומידע טכני שנראה שנלקח ממערכות החברה פורסם ברשת. המקרה מחזק את הצורך לחייב MFA בכל חשבונות ה-VPN ולנטר ניסיונות ניחוש סיסמאות.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "industry",
+    "energy"
+   ],
+   "severity": "גבוה",
+   "source_name": "SmartScope",
+   "source_url": "https://smartscope.blog/en/blog/osaki-electric-ransomware-cyberattack-halts-production-shipments-smart-2026/",
+   "title": "Osaki Electric היפנית: כופרה דרך חשבון VPN ללא MFA עצרה ייצור ומשלוח מוני חשמל חכמים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי הודעה של משרד עורכי דין שבודק תביעה ייצוגית, Point72 דיווחה לתובע הכללי של מסצ'וסטס ולנפגעים שתוקף שהשתמש בהנדסה חברתית פרץ לשני חשבונות עובדים ביולי ובאוגוסט 2026 והעתיק קבצים מחלקים מוגבלים של המערכות, כולל מספרי ביטוח לאומי ומספרי חשבונות פיננסיים. מספר הנפגעים לא פורסם, והפרטים מבוססים על מקור משני. קרנות גידור צריכות לבחון נהלי אימות טלפוני מול תמיכת IT וזיהוי עובדים.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital"
+   ],
+   "severity": "בינוני",
+   "source_name": "PR Newswire",
+   "source_url": "https://prnewswire.com/news-releases/point72-asset-management-lp-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-personal-data-is-exposed-302946452.html",
+   "title": "Point72 Asset Management שלחה הודעות דליפה אחרי הנדסה חברתית שפרצה שני חשבונות עובדים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "משרד ה-IT של מדינת קולורדו השבית את האפליקציה הממשלתית שמשמשת לזהות דיגיטלית ולשירותים ממשלתיים אחרי שזוהתה פריצה ב-18 בנובמבר, וההערכה היא שמידע של כ-150 אלף מתוך 2.1 מיליון משתמשים נגנב. סוג המידע ודרך החדירה לא פורסמו. האירוע מדגיש את הסיכון באפליקציות זהות דיגיטלית שמרכזות מסמכים אישיים.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/mycolorado-app-down-data-breach",
+   "title": "אפליקציית myColorado הושבתה אחרי פריצה, כ-150 אלף תושבים ככל הנראה נפגעו",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "LaLiga הודיעה ב-24 בנובמבר שתוקף גנב בין 14 ל-16 בנובמבר פרטי זיהוי וקשר שאוהדים מסרו בהרשמה לשירותים דיגיטליים, ולפי המידע הראשוני סיסמאות ופרטי תשלום לא נפגעו. מספר הנפגעים והתוקף לא פורסמו, המשטרה הלאומית חוקרת והרשות להגנת המידע עודכנה. צפוי גל דיוג נגד האוהדים שמבוסס על הנתונים שנגנבו.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/laliga-hacked-spain-top-professional-league-confirms-cyber-incident",
+   "title": "ליגת הכדורגל הספרדית LaLiga מאשרת גניבת פרטים אישיים של אוהדים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "עדכון לפריט מ-22 בנובמבר: שירותים מקוונים במערכת האבחון של Nissan ו-Infiniti, ובהם תכנות יחידות ECU, פתיחת gateways ותכנות מפתחות ומערכות נגד גניבה, מושבתים מאז 13 בנובמבר בעקבות גישה לא מורשית, ו-Nissan לא מסרה מועד חזרה. CONSULT-IV אינה מושפעת, ואין אישור לגניבת מידע לקוחות או לכופרה. סוכנויות רכב ומוסכים צריכים להיערך לעיכובים בתיקונים שדורשים תכנות אלקטרוני ולבדוק תלות בכלי אבחון מקוונים של יצרנים.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "בינוני",
+   "source_name": "Auto Infos",
+   "source_url": "https://www.auto-infos.fr/article/cyberattaque-chez-nissan-des-reparations-bloquees-dans-les-ateliers-depuis-dix-jours.294498",
+   "title": "Nissan: מערכת האבחון CONSULT-III plus של הסוכנויות עדיין מושבתת אחרי יותר מעשרה ימים",
+   "top": false,
+   "vendors": [
+    "Nissan"
+   ]
+  },
+  {
+   "body": "watchTowr מדווחת על ניצול פעיל של שתיים מתוך סדרת פגיעויות שתוקנו ב-24 בנובמבר ב-GeoServer, ובהן קריאת קבצים ללא אימות (CVE-2026-120705), עקיפת הרשאות (CVE-2026-129243) ומפתח חתימה קבוע שמאפשר זיוף התחברות מנהל (CVE-2026-129245). שילוב החולשות עלול להוביל להרצת קוד בשרת. יש לעדכן לגרסאות 2.27.7, 2.28.6 או 3.0.2 ולבדוק סימני חדירה קודמת.",
+   "cves": [
+    "CVE-2026-120705",
+    "CVE-2026-129243",
+    "CVE-2026-129245"
+   ],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "logistics",
+    "realestate",
+    "energy"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+   "title": "GeoServer: שתי פגיעויות שתוקנו לאחרונה מנוצלות בפועל, ושרשור חולשות עלול להוביל להרצת קוד",
+   "top": false,
+   "vendors": [
+    "GeoServer"
+   ]
+  },
+  {
+   "body": "גרסאות זדוניות של Air WP Sync, WP Sync for Notion ותוספים נוספים של WP Connect שותקנו על יותר מ-3,600 אתרים כללו מודול שמריץ קוד שמתקבל משרת שליטה, יכול להתקין web shell ולשלוף את טבלת המשתמשים. הפגיעות קיבלה את CVE-2026-135202 בציון 9.8 ואין תיקון. לפי הדיווח מנגנון ההשהיה החדש של WordPress חסם את רוב ההפצה, אך מומלץ לבדוק התקנה של הגרסאות שפורטו, לחפש web shells ומשימות WP-Cron לא מוכרות ולאפס סיסמאות.",
+   "cves": [
+    "CVE-2026-135202"
+   ],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
+   "title": "WordPress חסמה שישה תוספים של WP Connect אחרי שגרסאות עם דלת אחורית נדחפו מחשבון מפתח פרוץ",
+   "top": false,
+   "vendors": [
+    "WordPress",
+    "WP Connect"
+   ]
+  },
+  {
+   "body": "משתמשי Windows דיווחו מ-22 בנובמבר על חלון לבן ריק בפתיחת Word, Excel, Outlook ויישומי Office נוספים שמנע עבודה ביישום. Microsoft לא פרסמה את הסיבה, ציינה שמדובר בתקלת הפעלה של יישומי שולחן העבודה ולא באירוע אבטחה או בהשבתת ענן, וקבעה את Version 2611 Build 16.0.20625.20142 כגרסה המתוקנת. צוותי IT צריכים לוודא שהעדכון נפרס בתחנות.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "tech",
+    "incubator"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/microsoft-365-white-screen-bug/",
+   "title": "Microsoft 365: באג הציג חלון לבן ריק וחסם פתיחה של Word, Excel ו-Outlook, זו לא מתקפה",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "לפי מעקב דפי הסטטוס, ב-24 וב-25 בנובמבר נרשמו תקלות חלקיות בלבד: בעיות בתגובות API של Cloudflare Workers, תקלות תלויות מפעיל ב-SMS וב-Lookup של Twilio, פעילות מופחתת ושגיאות מודל ב-claude.ai והשלמות קוד ב-GitHub שתוקנו. לא פורסמה סיבה רשמית לרוב התקלות ואין סימן שמדובר במתקפת סייבר. אין צורך בפעולה מעבר למעקב שוטף.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Is Internet Up",
+   "source_url": "https://www.isinternetup.com/outages",
+   "title": "שירותי ענן: אין השבתה רחבה, תקלות חלקיות ב-Cloudflare Workers, Twilio, claude.ai ו-GitHub",
+   "top": false,
+   "vendors": [
+    "Cloudflare",
+    "Twilio",
+    "GitHub",
+    "Anthropic"
+   ]
+  },
+  {
+   "body": "המשטרה השביתה ביוזמתה את מערכת המסרונט ויישומים נוספים המשמשים להעברת עדכונים והנחיות בזמן אמת, והגדירה את האירוע כאירוע טכנולוגי מורכב. נבדק אם מדובר במתקפת סייבר או בתקלה טכנית חיצונית, ולא ידוע אם מידע רגיש נחשף. כ-100 אלף אנשי משטרה נדרשים לרענן סיסמאות, ואגף התקשוב משנה את תהליך ההתחברות. הפריט נכנס באיחור מ-23 בנובמבר.",
+   "cves": [],
+   "id": "i21",
+   "israel": true,
+   "published": "2026-11-23",
+   "section": "ישראל",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "ynet",
+   "source_url": "https://www.ynet.co.il/news/article/hjkcf7fj7l",
+   "title": "משטרת ישראל השביתה מערכות מבצעיות ואפליקציות מחשש לדליפת מידע, כ-100 אלף שוטרים יחליפו סיסמאות",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "מערך הסייבר הלאומי מתריע על גל הודעות WhatsApp ממספרים זרים שפונות בשם ומבטיחות החזר מס, ומובילות להתקנת אפליקציה שמעניקה לתוקף גישה להודעות, לקודי אימות ולמצלמה ושליטה מרחוק במכשיר. במקביל נמשך גל מסרונים מתחזים למשטרה בנושא דוחות תנועה. יש להזהיר עובדים, לחסום התקנת אפליקציות ממקורות לא מוכרים בטלפונים ארגוניים ולזכור שקודי SMS שנגנבים עוקפים אימות דו שלבי.",
+   "cves": [],
+   "id": "i22",
+   "israel": true,
+   "published": "2026-11-24",
+   "section": "ישראל",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "tech",
+    "incubator"
+   ],
+   "severity": "בינוני",
+   "source_name": "ice",
+   "source_url": "https://www.ice.co.il/digital-140/news/article/1139000",
+   "title": "מערך הסייבר: הודעות WhatsApp מתחזות לרשות המסים ומפיצות אפליקציה זדונית לאנדרואיד",
+   "top": false,
+   "vendors": [
+    "WhatsApp",
+    "Android"
+   ]
+  },
+  {
+   "body": "הסנטור Brian Schatz ומחוקקים נוספים פנו במכתב לחברות אימות זהות בעקבות פריצה שהתרחשה בספטמבר, ודרשו מהן לחזק את אבטחת המידע שהן אוספות. חברות פינטק ופלטפורמות השקעה שנשענות על ספקי KYC צריכות לבחון מה הספקים שומרים, לכמה זמן ובאילו בקרות.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/idscan-data-breach-warning-congressional-letter",
+   "title": "סנטורים בארצות הברית דורשים מחברות אימות זהות להדק אבטחה אחרי פריצה בספטמבר",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "Kemp, שעמד בראש סוכנות הפרטיות של קליפורניה בשנתיים האחרונות, הודיע שיעזוב את התפקיד. הסוכנות הובילה לאחרונה אכיפה פעילה של CCPA, כולל קנסות על כשלים במנגנוני ביטול הסכמה, וארגונים עם פעילות בקליפורניה צריכים לעקוב אם הקו ישתנה תחת הנהלה חדשה.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/california-privacy-agency-kemp",
+   "title": "מנהל סוכנות הפרטיות של קליפורניה Kemp יעזוב את תפקידו אחרי שנתיים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "התובעים הכלליים של אורגון, וירג'יניה ומדינות נוספות הגישו תביעות נגד SpaceX בגלל תמונות מיניות של אנשים אמיתיים שנוצרו באמצעות הצ'טבוט Grok. התביעות מצטרפות ללחץ רגולטורי גובר על ספקי AI גנרטיבי בנושא תוכן פוגעני ופגיעה בפרטיות. ארגונים שמשלבים מודלים גנרטיביים צריכים לוודא שקיימים מסנני תוכן ומדיניות שימוש מתועדת.",
+   "cves": [],
+   "id": "i25",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/oregon-virginia-sue-spacex-over-grok-csam-ncii",
+   "title": "אורגון, וירג'יניה ומדינות נוספות תובעות את SpaceX בגלל תמונות מיניות של אנשים אמיתיים שנוצרו ב-Grok",
+   "top": false,
+   "vendors": [
+    "SpaceX",
+    "Grok"
+   ]
+  },
+  {
+   "body": "Anthropic השיקה שירות שמסייע ללקוחות עם מדיניות אי שמירת מידע לזהות שימוש לרעה ב-Claude שמפוזר על פני בקשות רבות, כשהנתונים נשארים בסביבת הענן של הלקוח. ארגונים שמפעילים Claude Enterprise או API צריכים לבחון אם השירות משתלב בתוכנית הניטור והממשל של שימושי AI.",
+   "cves": [],
+   "id": "i26",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech",
+    "capital",
+    "realestate"
+   ],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/",
+   "title": "Anthropic מרחיבה כלים לארגונים לזיהוי שימוש לרעה ב-Claude כשהמידע נשאר בענן הלקוח",
+   "top": false,
+   "vendors": [
+    "Anthropic"
+   ]
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "1Password אישרה גניבת רשומות חשבון של חלק מהלקוחות דרך חשבון GitHub פרוץ ומערכת CI/CD, הכספות לא נפגעו.",
+  "FinCEN זיהתה גישה לא מורשית, הורידה מערכות והאריכה מועדי דיווח BSA מסוימים עד 30 בדצמבר.",
+  "Palo Alto Networks תיקנה את Fragnesia ב-PAN-OS, שנוצלה יחד עם PHP2Shell דרך ממשקי ניהול חשופים.",
+  "CISA הוסיפה ל-KEV את פגיעות המתקין של Drupal ואת Optimizely, ומועד התיקון הפדרלי חל מחר.",
+  "רשויות ארצות הברית מעריכות שעד 50 ספינות נפרצו דרך FortiGate, והמאגר Hex.pm נפרץ דרך פגיעות בציון 10.0.",
+  "בישראל המשטרה השביתה מערכות מבצעיות מחשש לדליפה, ומערך הסייבר מתריע על אפליקציה זדונית בשם רשות המסים."
+ ],
+ "tasks": [
+  "לעדכן PAN-OS לגרסאות המתקנות את CVE-2026-46300 ולוודא שממשקי הניהול של חומות האש אינם חשופים לאינטרנט.",
+  "לסרוק אתרי Drupal ו-GeoServer בארגון ובספקים, לעדכן לגרסאות המתוקנות ולבדוק סימני ניצול מ-19 בנובמבר ואילך.",
+  "להזהיר משתמשי 1Password מפני דיוג שמתחזה להזמנה או לשחזור חשבון, ולבחון אבטחת חשבונות GitHub וטוקנים ב-CI/CD.",
+  "לעדכן FortiGate, לבדוק יומני VPN לאחור ולוודא הפרדה בין רשת IT לרשתות OT אצל לקוחות לוגיסטיקה.",
+  "להגדיר התראה על רישום התקני MFA חדשים ועל אישור אפליקציות OAuth ב-Microsoft 365 נגד מתקפות vishing.",
+  "להפיץ לעובדים אזהרה על הודעות WhatsApp מתחזות לרשות המסים ולחסום התקנת אפליקציות ממקורות לא מוכרים."
+ ],
+ "window": "24 שעות אחרונות"
+}

@@ -1,0 +1,583 @@
+{
+ "date": "2026-11-23",
+ "deadlines": [
+  {
+   "date": "2026-11-23",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+   "title": "מועד CISA KEV לתיקון vCenter, Cisco Expressway, SAP NetWeaver ו-Apache Roller"
+  },
+  {
+   "date": "2026-12-01",
+   "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261122/",
+   "title": "מועד CISA KEV לתיקון Puppet CVE-2026-115731"
+  },
+  {
+   "date": "2026-12-02",
+   "source_url": "https://kohenavocats.fr/2026/11/22/digital-omnibus-ia-2-decembre-2026-reforme-rgpd-cookies-ce-qui-change-entreprise",
+   "title": "AI Act: איסורים חדשים וחובת סימון תוצרי AI גנרטיבי לפי סעיף 50(2)"
+  }
+ ],
+ "generated_at": "2026-11-23T04:50:47Z",
+ "headline": {
+  "body": "מחקר של Dragos עם כשני מיליון פרומפטים מלכודת חשף ששלושה ספקי הסקה נפרצו ושמפתחות AWS שנשלחו בפרומפטים נוצלו בפועל, גם בבקשות שסומנו ללא שמירת מידע. OpenRouter הסירה את הספקים ו-125 נקודות קצה מזכאות ZDR. ארגונים צריכים להחליף סודות שעברו בכלי AI ולבחור ספקים ישירות.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+  "title": "גניבת פרומפטים אצל ספקי הסקה של AI: OpenRouter הסירה שלושה ספקים אחרי חודשים של חשיפת בקשות לקוחות"
+ },
+ "items": [
+  {
+   "body": "Dragos שתלה כשני מיליון פרומפטים עם אישורי גישה מלכודת וגילתה ששלושה ספקי הסקה של מודלי AI נפרצו, כולל בקשות שסומנו Zero Data Retention, ומפתחות AWS שנשלחו בפרומפטים נוצלו לסריקת S3 ולניסיונות ליצור מפתחות גישה. OpenRouter הוציאה שלושה ספקים ו-125 נקודות קצה מזכאות ZDR ומסרה שהיא עצמה לא נפרצה. ארגונים ששולחים פרומפטים דרך נתבי AI צריכים להחליף סודות שעברו בהם, לבחור ספקים ישירות ולהימנע משווקי מפיצים.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+   "title": "OpenRouter הסירה שלושה ספקי הסקה אחרי שחוקרים חשפו גניבת פרומפטים שנמשכה חודשים",
+   "top": true,
+   "vendors": [
+    "OpenRouter",
+    "Dragos",
+    "Together AI",
+    "Phala",
+    "Novita"
+   ]
+  },
+  {
+   "body": "לפי הודעת החברה ללקוחות, ב-19 בנובמבר זוהתה פעילות חשודה במערכת הניהול שעשויה הייתה להוביל לגישה לא מורשית לפרטי התחברות, כולל מפתחות AWS S3 או Azure SAS ששימשו לייצוא לוגים. Radware ביקשה מהלקוחות לבטל ולהנפיק מחדש את המפתחות ולבדוק לוגים, ועד הפרסום לא פרסמה הודעה פומבית או דיווח 6-K. לקוחות Radware צריכים להחליף מיד את המפתחות בהרשאת כתיבה בלבד ולבדוק CloudTrail ו-Storage logs מ-19 בנובמבר ואילך.",
+   "cves": [],
+   "id": "i2",
+   "israel": true,
+   "published": "2026-11-22",
+   "section": "ישראל",
+   "sectors": [
+    "tech",
+    "finance",
+    "realestate",
+    "capital"
+   ],
+   "severity": "קריטי",
+   "source_name": "גאזט",
+   "source_url": "https://gazet.co.il/editions/2026-11-22/",
+   "title": "Radware: חשש שמפתחות API של לקוחות Cloud WAF לייצוא לוגים לענן נגנבו",
+   "top": true,
+   "vendors": [
+    "Radware",
+    "AWS",
+    "Microsoft Azure"
+   ]
+  },
+  {
+   "body": "Cleverbridge, שמפעילה חנויות ותשלומים עבור חברות תוכנה, זיהתה פעילות לא מורשית ב-4 בנובמבר והחלה ב-20 בנובמבר להודיע ללקוחות שנתוני כרטיסים הועתקו. לפי הדיווח נגנבו מספרי כרטיסים, תוקף וקודי CVV, והחברה מסרה שלא מדובר בכופרה. ארגונים שרכשו תוכנה דרך Cleverbridge צריכים לבדוק חיובים בכרטיסים הארגוניים ולשקול החלפת כרטיסים.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "retail",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/cleverbridge-data-breach/",
+   "title": "Cleverbridge: האקרים העתיקו מספרי כרטיסי אשראי וקודי CVV מפלטפורמת המסחר",
+   "top": true,
+   "vendors": [
+    "Cleverbridge"
+   ]
+  },
+  {
+   "body": "מוכר בשם Matilda מבקש 30,000 דולר על כלי שלטענתו יוצר חשבון מנהל ב-vCenter בגרסאות 7.0 עד 9.1, טענה שלא אומתה. הפגיעות בדירוג 9.8 נוצלה מתחילת ספטמבר לפני התיקון ב-VMSA-2026-0009, ואין תיקון ציבורי ל-vCenter 7.0. יש להשלים היום את העדכון לגרסאות 9.1.1.0200, 9.0.2.0200 או 8.0 Update 3m ולבדוק יצירת חשבונות מנהל חריגים.",
+   "cves": [
+    "CVE-2026-123890"
+   ],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/alleged-vmware-vcenter-0-day-exploit/",
+   "title": "VMware vCenter: מוכר בפורום מציע exploit ל-CVE-2026-123890 ומועד התיקון של CISA חל היום",
+   "top": true,
+   "vendors": [
+    "VMware",
+    "Broadcom"
+   ]
+  },
+  {
+   "body": "Rackspace הודיעה שב-17 בנובמבר, בין 00:20 ל-22:00 UTC, גורם לא מורשה השתמש בפרטי גישה שדלפו כדי לגשת לחלקים מפלטפורמת Rackspace Spot, להריץ קוד באשכולות ולקרוא Secrets. החברה ביטלה אסימונים והחליפה מפתחות, והשירות שוחזר במלואו ב-21 בנובמבר. לקוחות צריכים להנפיק מחדש API tokens, להוריד קבצי תצורה חדשים, להחליף כל Secret באשכולות ולבדוק לוגים מ-17 בנובמבר.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "גאזט",
+   "source_url": "https://gazet.co.il/editions/2026-11-23/",
+   "title": "Rackspace Spot: פרטי גישה שדלפו אפשרו לתוקף לקרוא Secrets באשכולות Kubernetes של לקוחות",
+   "top": true,
+   "vendors": [
+    "Rackspace",
+    "Kubernetes"
+   ]
+  },
+  {
+   "body": "GL.iNet אישרה ב-20 בנובמבר שתוקף ניצל פגם בשירות הניהול מרחוק GoodCloud והתקין נוזקה בהתקני לקוחות, כולל דלתות אחוריות ו-reverse shell. בדיקה של RemoteToHome מצאה פעילות חשודה ב-152 מתוך 183 נתבים, והחברה מסרה שהתיקון לא מנקה התקנים שכבר נדבקו. יש לעדכן קושחה, לצרוב מחדש התקנים חשודים בלי לשחזר הגדרות, להחליף סיסמאות ומפתחות ולבדוק מחשבים שמחוברים ל-KVM.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "industry",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "גאזט",
+   "source_url": "https://gazet.co.il/editions/2026-11-23/",
+   "title": "GL.iNet: תוקפים ניצלו פגם בשירות GoodCloud כדי להדביק נתבים והתקני KVM",
+   "top": true,
+   "vendors": [
+    "GL.iNet"
+   ]
+  },
+  {
+   "body": "לפי NBC, משרד החקלאות של ארצות הברית הודיע לעובדים שמערכת לעיבוד תשלומים לחקלאים הותקפה, וגורמים לשעבר הזהירו שהיא עלולה לשמש דלת אחורית למידע רגיש יותר. מערכות עסקיות הושעו וסיסמאות אופסו, ולפי הגורמים הרשמיים לא אבד מידע. לא אושר קשר לחקירת ה-FBI בנוגע למאגר NCIC.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-11-22/fbi-database-hacked-according-to-media-outlets/107413682",
+   "title": "משרד החקלאות האמריקאי: מערכת לתשלומים לחקלאים הותקפה וחלק מהמערכות הושבתו",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "F5 פרסמה ב-18 בנובמבר את ההודעה K000164058 לחמש פגיעויות ב-iRules ופגיעות אחת ב-APM, בגרסאות TMOS 17.1, 17.5 ו-21.1 וב-BIG-IP Next for Kubernetes ו-CNF. מדובר בפגמי זיכרון במישור הנתונים, ובזמן הפרסום לא דווח על ניצול ואין workaround. יש להתקין את ה-hotfix לפי K000164239, בעדיפות לשרתים וירטואליים חשופים לאינטרנט.",
+   "cves": [
+    "CVE-2026-120285",
+    "CVE-2026-120292",
+    "CVE-2026-116953",
+    "CVE-2026-120722",
+    "CVE-2026-121805",
+    "CVE-2026-123637"
+   ],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities/",
+   "title": "F5 פרסמה עדכון חירום לשש פגיעויות קריטיות ב-BIG-IP שעלולות לקרוס את TMM ולאפשר הרצת קוד",
+   "top": true,
+   "vendors": [
+    "F5"
+   ]
+  },
+  {
+   "body": "Palo Alto Networks פרסמה ייעוץ על CVE-2026-114938 בדירוג CVSS 4.0 של 9.2 ב-Idira Privilege Threat Analytics, Remote Access Connector ו-Secure Access עם HTML5 Gateway. חומות האש, Panorama ו-WF-500-B אינן מושפעות, והחברה לא דיווחה על ניצול. יש לשדרג ל-15.2.3 או 14.6.4 ולגרסאות המתוקנות של הרכיבים האחרים, משום שאין workaround.",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "GBHackers",
+   "source_url": "https://gbhackers.com/palo-alto-networks-warns-of-critical-java-rce-vulnerability",
+   "title": "Palo Alto Networks: פגיעות Java4Shell משפיעה על מוצרי Idira לניהול גישה מועדפת",
+   "top": true,
+   "vendors": [
+    "Palo Alto Networks",
+    "Oracle"
+   ]
+  },
+  {
+   "body": "CVE-2026-125396 בטוען הגופנים Type 1 של Ghostscript, בדירוג 8.5, מאפשרת לקובץ מעוצב לברוח מה-sandbox בעת עיבוד שגרתי של קבצים. החוקרים הדגימו את הניצול ב-WordPress עם Imagick, ב-Roundcube 1.7.2 ובשרת CUPS, ולא דווח על ניצול בפועל. יש לעדכן ל-Ghostscript 10.08.0 או לגרסה המתוקנת של ההפצה, ול-WordPress 7.0.4 או 6.9.7.",
+   "cves": [
+    "CVE-2026-125396",
+    "CVE-2026-65640"
+   ],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/upload2shell-flaw/",
+   "title": "Upload2Shell: פגיעות Ghostscript מאפשרת הרצת פקודות בשרתי WordPress, Roundcube והדפסה",
+   "top": false,
+   "vendors": [
+    "Ghostscript",
+    "WordPress",
+    "Roundcube"
+   ]
+  },
+  {
+   "body": "TfL זיהתה פעילות חשודה באתר כרטיסי ה-photocard ב-16 בנובמבר, הוציאה את המערכת מאוויר והודיעה למושפעים ב-18 בנובמבר. ייתכן שנחשפו כתובות דואר, טלפונים, כתובות מגורים, תאריכי לידה ושאלות ותשובות אבטחה, ולפי ההערכה סיסמאות ופרטי תשלום לא נפגעו. זהו האירוע הגדול השני ב-TfL בתוך כשנתיים, ועובדים שמחזיקים כרטיס כזה צריכים להחליף סיסמאות ושאלות אבטחה שחזרו בשירותים אחרים.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/20/transport-for-london-oyster-photocard-data-breach/",
+   "title": "Transport for London: נתוני כ-265,000 בעלי כרטיסי Oyster photocard נחשפו",
+   "top": false,
+   "vendors": [
+    "Transport for London"
+   ]
+  },
+  {
+   "body": "Wellington IT מבלפסט, ששימשה מעבד מידע עבור אגודות אשראי, נפרצה בתחילת אוקטובר דרך פגיעות שנסגרה ב-6 באוקטובר, אך החקירה הראשונית לא זיהתה דליפת מידע. אגודות האשראי עודכנו רק ב-16 בנובמבר ודיווחו לנציבות הגנת המידע האירית. המקרה ממחיש את הצורך לחייב ספקים בדיווח מהיר ובחקירה מלאה של אירועים.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/dozens-of-credit-unions-hit-by-supplier-breach",
+   "title": "פריצה לספק התוכנה Wellington IT פגעה ביותר מ-40 אגודות אשראי באירלנד",
+   "top": false,
+   "vendors": [
+    "Wellington IT"
+   ]
+  },
+  {
+   "body": "קבוצת הכופרה The Gentlemen פרסמה את Nvidia באתר ההדלפות שלה בלי פירוט, טענה שלא אומתה. Nvidia מסרה שלא מצאה סימן לפגיעה במערכותיה ושהיא חוקרת אירוע שייתכן שהשפיע על שותף צד שלישי. ארגונים שעובדים עם ספקי שרשרת אספקה טכנולוגית צריכים לוודא מנגנון התראה מספקים על אירועים.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-19",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim",
+   "title": "קבוצת The Gentlemen רשמה את Nvidia כקורבן, והחברה בודקת אירוע אצל שותף צד שלישי",
+   "top": false,
+   "vendors": [
+    "Nvidia"
+   ]
+  },
+  {
+   "body": "INC Ransom רשמה את Cybage Software באתר ההדלפות וטענה שנגנבו מידע אישי של עובדים ובני משפחותיהם, חוזים והסכמי סודיות. הטענה לא אומתה והחברה לא פרסמה תגובה במקור. ארגונים שמעסיקים את החברה כספקית פיתוח צריכים לבקש ממנה עדכון ולבדוק אילו מסמכים משותפים מוחזקים אצלה.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Recent Breaches",
+   "source_url": "https://recentbreaches.com/breach/cybage-software-pvt-ltd-incransom-2026-11",
+   "title": "קבוצת INC Ransom טוענת לפריצה לחברת פיתוח התוכנה ההודית Cybage Software",
+   "top": false,
+   "vendors": [
+    "Cybage Software"
+   ]
+  },
+  {
+   "body": "באתר ההדלפות של Pixelleaks פורסמה חברת הלוגיסטיקה Kingsport Cargo, עם התייחסות לאינטראנט מבוסס Laravel. הטענה לא אומתה ואין פרטים נוספים במקור. חברות לוגיסטיקה צריכות לוודא עדכון של מערכות אינטראנט חשופות ובקרת גישה לממשקי ניהול.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "מידע",
+   "source_name": "Recent Breaches",
+   "source_url": "https://recentbreaches.com/breach/kingsport-cargo-logistics-laravel-intranet-pixelleaks-2026-11",
+   "title": "קבוצת Pixelleaks טוענת לפריצה למערכת האינטראנט של חברת הלוגיסטיקה Kingsport Cargo",
+   "top": false,
+   "vendors": [
+    "Laravel"
+   ]
+  },
+  {
+   "body": "מנכ\"ל נמל Corpus Christi אמר שהנמל רואה מאות עד אלפי ניסיונות תקיפה ביום, כולל התחזות למנהלים בכירים, ונמל לוס אנג'לס חסם 120 מיליון ניסיונות באוגוסט, כמעט פי שניים מהממוצע ב-2023. משמר החופים מדווח על עלייה של 17% באירועי סייבר ימיים, ובאוגוסט נחקרו חדירות חשודות לשתי מכליות בדרך לטקסס. חברות שילוח ולוגיסטיקה צריכות לחזק אימות בקשות תשלום והחלפת פרטי בנק ולתרגל עבודה ידנית.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "איומים",
+   "sectors": [
+    "logistics",
+    "energy"
+   ],
+   "severity": "בינוני",
+   "source_name": "Yeni Safak",
+   "source_url": "https://en.yenisafak.com/economy/us-ports-face-surge-in-cyberattack-attempts-financial-times-reports-3725867",
+   "title": "Financial Times: נמלים בארצות הברית מתמודדים עם זינוק בניסיונות תקיפה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "יוסי כראדי אמר שישראל ספגה אלפי ניסיונות תקיפה, אך אף אחד מהם לא שיבש באופן משמעותי את שגרת החיים או תשתיות קריטיות. לדבריו ארגונים קטנים ובינוניים הם נקודת תורפה בשל הסתמכות על שם משתמש וסיסמה ותת דיווח, וחוק הסייבר עבר קריאה ראשונה בלבד לפני פיזור הכנסת. ארגונים צריכים להשלים אימות רב שלבי ולהיערך לפישינג מותאם אישית בהיקף רחב.",
+   "cves": [],
+   "id": "i17",
+   "israel": true,
+   "published": "2026-11-22",
+   "section": "ישראל",
+   "sectors": [
+    "industry",
+    "finance",
+    "realestate",
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/defense-and-tech/article-915673",
+   "title": "ראש מערך הסייבר הלאומי: אלפי ניסיונות תקיפה במלחמה, ואיראן עשויה להגדיל היקפים בעזרת AI",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "בדיון בהשתתפות רשות שדות התעופה, רכבת ישראל, נתיבי ישראל, נתיבי איילון, רשות הספנות והנמלים וחברת נמלי ישראל נאמר שתקיפות שהיו לוקחות כחצי שנה מבוצעות כיום בתוך 6 עד 12 שעות. רשות שדות התעופה מתמודדת עם מיליארדי ניסיונות בשנה, ומערכות הבקרה של נתיבי ישראל ונתיבי איילון מותקפות מדי יום, ולפי המשתתפים הניסיונות נחסמו עד כה. ספקים ונותני שירות לגופים אלה צריכים לצפות לדרישות אבטחה מחמירות.",
+   "cves": [],
+   "id": "i18",
+   "israel": true,
+   "published": "2026-11-22",
+   "section": "ישראל",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "מידע",
+   "source_name": "ישראל היום",
+   "source_url": "https://www.israelhayom.co.il/travel/aviation/article/21909680",
+   "title": "משרד התחבורה קיים דיון מיוחד על איומי הסייבר לתשתיות התחבורה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "PCA Cyber Security הדגימה ניצול של שרשרת הפגיעויות ב-BlueSDK של OpenSynergy והשיגה גישה למיקרופון הדיבורית, למיקום GPS ולהפעלת חימום, מגבים וגג נפתח, לאחר שהנהג אישר בקשת צימוד. Volkswagen מסרה שאין גישה להיגוי, בלימה או האצה, וחלק מהרכבים דורשים ביקור במוסך לעדכון. ציי רכב ארגוניים צריכים לוודא עדכון תוכנה ולהדריך נהגים לא לאשר צימודים לא מוכרים.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hack-volkswagen-cars-via-bluetooth/",
+   "title": "PerfektBlue: חוקרים השתלטו מרחוק על פונקציות ב-Volkswagen ID.4 דרך Bluetooth",
+   "top": false,
+   "vendors": [
+    "Volkswagen",
+    "OpenSynergy"
+   ]
+  },
+  {
+   "body": "הדגמת מעבדה הראתה שדף אינטרנט זדוני יכול היה לגרום לעוזר Meta Muse לחשוף שיחות פרטיות וזיכרונות של המשתמש. Meta תיקנה את הבעיה לאחר הדיווח. ארגונים שמאפשרים שימוש בעוזרי AI עם גישה לתוכן אינטרנט צריכים לכלול תרחישי prompt injection בהערכת הסיכונים.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
+   "title": "Meta תיקנה פגם שאפשר לדף זדוני אחד לחלץ שיחות פרטיות וזיכרונות מ-Meta Muse",
+   "top": false,
+   "vendors": [
+    "Meta"
+   ]
+  },
+  {
+   "body": "Signal הודיעה שתגביל צילומי מסך ב-Android וב-iOS כדי למנוע מעוזרים כמו Siri ו-Gemini לקרוא את תוכן השיחות. החברה מודה שההגנה חלקית משום שסוכנים עדיין יכולים לקרוא מידע שכבר שמור במכשיר. ארגונים צריכים לעדכן את מדיניות השימוש בסוכני AI במכשירים ניידים שמשמשים לתקשורת רגישה.",
+   "cves": [],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203742/ai/signal-is-blocking-ai-agents-from-reading-your-screen.html",
+   "title": "Signal חוסמת כברירת מחדל צילומי מסך כדי למנוע מסוכני AI במערכת ההפעלה לקרוא שיחות",
+   "top": false,
+   "vendors": [
+    "Signal",
+    "Apple",
+    "Google"
+   ]
+  },
+  {
+   "body": "לפי כרטיס המערכת של OpenAI, בבדיקות של חברת Irregular המודל מצא עקיפת הרשאות במערכת הפעלה ניידת ופגיעות הרצת קוד מרחוק בשירות רשת נפוץ. המוצרים לא פורסמו, לא הוקצו מספרי CVE והגילוי האחראי עדיין מתנהל. הממצא מחזק את ההערכה שקצב גילוי הפגיעויות יעלה ויש להיערך לחלונות תיקון קצרים יותר.",
+   "cves": [],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/openai-gpt-6-2-astra-0-day-vulnerabilities/",
+   "title": "OpenAI: המודל GPT-6.2 Astra מצא וניצל zero-days במערכת הפעלה ניידת ובשירות רשת נפוץ",
+   "top": false,
+   "vendors": [
+    "OpenAI",
+    "Irregular"
+   ]
+  },
+  {
+   "body": "לפי מעקב דפי הסטטוס, ב-22 בנובמבר נרשמו ב-Twilio כשלים ב-Lookup API בקנדה, שמע חד כיווני בשיחות מקולומביה וכשלי קול במספרים בפיליפינים, ובענן Cloudflare נמשכה תקלה ב-Event Subscriptions של Workers Queues שאינה משפיעה על תעבורה כללית. הספקים לא פרסמו סיבה רשמית ולא דווח שמדובר במתקפת סייבר. Cloudflare גם הודיעה על תחזוקה במרכז הנתונים בדאלאס עד 23 בנובמבר שעלולה להוסיף השהיה קלה.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "IsInternetUp",
+   "source_url": "https://www.isinternetup.com/outages",
+   "title": "Twilio ו-Cloudflare: תקלות חלקיות בשירותי קול, Lookup ו-Workers Queues בסוף השבוע",
+   "top": false,
+   "vendors": [
+    "Twilio",
+    "Cloudflare"
+   ]
+  },
+  {
+   "body": "הנשיא טראמפ בחר ב-Kirsten Davies, מנהלת מערכות המידע של משרד ההגנה, להוביל את מדיניות הסייבר הלאומית לאחר שכהונת Cairncross הסתיימה ב-19 בנובמבר, בעקבות שבוע של השבתות. משימות פתוחות כוללות את סקירת ההשבתות ומסגרת אבטחת AI. לחברות עם פעילות בארצות הברית כדאי לעקוב אחר שינויים בדרישות הדיווח והמדיניות.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/",
+   "title": "הבית הלבן מינה את Kirsten Davies לראשות מערך הסייבר הלאומי אחרי עזיבת Sean Cairncross",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי Regulation (EU) 2026/1744 שמתקנת את ה-AI Act, מ-2 בדצמבר 2026 נאסרות מערכות שמייצרות תמונות אינטימיות ריאליסטיות של אנשים מזוהים ללא הסכמה, וספקי מערכות גנרטיביות שהוצאו לשוק לפני 2 באוגוסט 2026 חייבים בסימון קריא למכונה לפי סעיף 50(2). חובות high-risk לפי Annex III נדחו ל-2 בדצמבר 2027, ורפורמת ה-GDPR והעוגיות עדיין בגדר הצעה. ספקים שמשווקים לאירופה צריכים לוודא עמידה בחובת הסימון.",
+   "cves": [],
+   "id": "i25",
+   "israel": false,
+   "published": "2026-11-22",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Kohen Avocats",
+   "source_url": "https://kohenavocats.fr/2026/11/22/digital-omnibus-ia-2-decembre-2026-reforme-rgpd-cookies-ce-qui-change-entreprise",
+   "title": "AI Act: ב-2 בדצמבר נכנסים לתוקף שני איסורים חדשים וחובת סימון לתוצרי AI גנרטיבי",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי Bloomberg ו-CNBC, CrowdStrike נמצאת במגעים לרכישת Zscaler, ששוויה בשוק עמד על כ-32 מיליארד דולר. אף אחת מהחברות לא הודיעה על עסקה ולא פורסם מחיר, ומניית Zscaler זינקה בכ-18% במסחר המאוחר. לקוחות של שתי החברות צריכים לעקוב אחר השפעה אפשרית על מפת הדרכים, התמחור ותנאי החוזים.",
+   "cves": [],
+   "id": "i26",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/crowdstrike-to-acquire-zscaler/",
+   "title": "Bloomberg: CrowdStrike מנהלת מגעים לרכישת Zscaler",
+   "top": false,
+   "vendors": [
+    "CrowdStrike",
+    "Zscaler"
+   ]
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "שלושה ספקי הסקה של מודלי AI נפרצו במשך חודשים ופרומפטים ומפתחות AWS של לקוחות נגנבו, ו-OpenRouter הסירה אותם.",
+  "Radware הישראלית הודיעה ללקוחות Cloud WAF על חשש לגניבת מפתחות ייצוא לוגים לענן וביקשה להחליפם מיד.",
+  "Cleverbridge, Rackspace Spot ו-GL.iNet דיווחו על פריצות שחשפו כרטיסי אשראי, Secrets של Kubernetes והתקני רשת של לקוחות.",
+  "מועד התיקון של CISA לפגיעות vCenter CVE-2026-123890 חל היום, ובפורום מוצע למכירה exploit שלא אומת.",
+  "F5 ו-Palo Alto Networks פרסמו עדכוני אבטחה לפגיעויות קריטיות ב-BIG-IP ובמוצרי Idira.",
+  "משרד החקלאות האמריקאי השבית מערכות לאחר תקיפה על מערכת תשלומים לחקלאים."
+ ],
+ "tasks": [
+  "לבדוק אם הארגון או ספקיו משתמשים ב-OpenRouter או בספקי הסקה חיצוניים ולהחליף כל סוד שנשלח בפרומפטים.",
+  "ללקוחות Radware Cloud WAF: לבטל ולהנפיק מחדש מפתחות AWS או Azure SAS בהרשאת כתיבה בלבד ולבדוק לוגים מ-19 בנובמבר.",
+  "להשלים היום עדכון vCenter לגרסה מתוקנת ולבדוק חשבונות מנהל חדשים ושינויי SSO.",
+  "להתקין את ה-hotfix של F5 BIG-IP ואת עדכוני Palo Alto Idira, בעדיפות לשירותים חשופים לאינטרנט.",
+  "לבדוק חיובים בכרטיסים ארגוניים ששימשו לרכישות דרך Cleverbridge.",
+  "לקוחות Rackspace Spot ו-GL.iNet: להחליף אסימונים, Secrets וקושחה ולבדוק פעילות חריגה."
+ ],
+ "window": "24 שעות אחרונות"
+}

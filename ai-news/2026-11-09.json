@@ -1,0 +1,786 @@
+{
+ "date": "2026-11-09",
+ "deadlines": [
+  {
+   "date": "2026-11-10",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/06/november-2026-patch-tuesday-forecast/",
+   "title": "Patch Tuesday של Microsoft לחודש נובמבר"
+  },
+  {
+   "date": "2026-11-13",
+   "source_url": "https://www.gamingtechlaw.com/2026/11/gdpr-fine-methodology/",
+   "title": "סיום הקונסולטציה הציבורית של EDPB על הנחיות 04/2026 לקנסות GDPR"
+  },
+  {
+   "date": "2026-11-18",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834",
+   "title": "מועד יעד CISA KEV לתיקון CVE-2024-27834 של Apple"
+  },
+  {
+   "date": "2026-11-20",
+   "source_url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
+   "title": "מועד יעד CISA KEV לתיקון CVE-2026-19868 של SonicWall"
+  },
+  {
+   "date": "2026-11-30",
+   "source_url": "https://www.securityweek.com/ot-security-guidance-nist-drafts-updated-guide-cisa-fbi-advise-on-ics-integrators/",
+   "title": "סיום הערות הציבור לטיוטת NIST SP 800-82 Rev. 4 לאבטחת OT"
+  }
+ ],
+ "headline": {
+  "body": "CISA, FBI וסוכנויות נוספות פרסמו אזהרה משותפת על תקיפות פעילות נגד בקרי קירור ושרשרת קירור, לאחר גל שני שפגע ביותר מ-100 חנויות באירופה ובבנקי דם בצרפת. מערך הסייבר הלאומי הורה לרשתות מזון ולמרכזים לוגיסטיים בישראל לבדוק מיד את מערכות הקירור ולדווח על הממצאים.",
+  "source_name": "SecurityWeek",
+  "source_url": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
+  "title": "מערכות קירור על הכוונת: אזהרות מארה\"ב ומישראל אחרי גל שני של תקיפות באירופה"
+ },
+ "items": [
+  {
+   "body": "CVE-2026-19868 ב-SonicOS SSLVPN מאפשרת למשתמש עם הרשאות תקפות בשיטת אימות חלופית לעקוף את אכיפת SAML כולל MFA. נוספה ל-KEV של CISA ב-6 בנובמבר ומשפיעה על Gen7 בגרסה 7.3.3-7015 ומטה ועל Gen8 בגרסה 8.2.2-8015 ומטה. יש לשדרג ל-7.3.4-7013 או 8.2.3-8015, אין מעקפים, ולבדוק כניסות SSL VPN שהצליחו ללא אימות תואם ב-IdP.",
+   "cves": [
+    "CVE-2026-19868"
+   ],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "קריטי",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
+   "title": "SonicWall: פגיעות מנוצלת ב-SSL VPN עוקפת SAML ו-MFA",
+   "vendors": [
+    "SonicWall"
+   ]
+  },
+  {
+   "body": "CVE-2026-123158 (CVSS 8.1) מאפשרת כניסה ללא סיסמה תקפה עם סיסמה ארוכה של 257 עד 1,024 בתים לחשבונות שסיסמתם מנוטרלת, ב-sshd על הפצות מבוססות musl ללא PAM כמו Alpine, OpenWrt, Buildroot ו-Yocto. ניסיונות ניצול נצפו פחות מתשע שעות לאחר הפרסום כולל השגת root על honeypot. יש לעדכן ל-OpenSSH 10.6p2 או לחבילת ההפצה, ואם אין אפשרות לנטרל כניסה בסיסמה, ולבדוק רשומות Accepted password בחשבונות שאמורים לעבוד במפתחות בלבד, בעיקר בקונטיינרים ובציוד רשת.",
+   "cves": [
+    "CVE-2026-123158"
+   ],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html",
+   "title": "OpenSSH SSHole: עקיפת אימות מנוצלת בתוך שעות על מערכות musl",
+   "vendors": [
+    "OpenSSH",
+    "Alpine Linux"
+   ]
+  },
+  {
+   "body": "CVE-2026-119977 בגרסאות 4.7 עד 7.1.3 מאפשרת הרצת קוד ללא אימות בחלון העדכון דרך נתיבי staging צפויים. הפגיעות נוספה ל-KEV ב-3 בנובמבר ותוקנה ב-7.1.4 ובגרסאות backport. לפני העדכון יש לחסום גישת web לתיקייה wp-content/upgrade, לוודא שמוחזר 403, ולאחר מכן לבדוק קבצי PHP לא מוכרים ומשתמשי מנהל חדשים.",
+   "cves": [
+    "CVE-2026-119977"
+   ],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
+   "title": "WordPress: פגיעות מנוצלת בתהליך עדכון הליבה, גם ההתקנה של התיקון חשופה",
+   "vendors": [
+    "WordPress"
+   ]
+  },
+  {
+   "body": "שילוב של CVE-2026-116606 (עקיפת הרשאות) ו-CVE-2026-111560 (הזרקת פקודות) מאפשר לתוקף לא מאומת להשיג root על השער, ו-watchTowr פרסמה ניתוח וכלי זיהוי. אין עדיין דיווח על ניצול והפגיעויות אינן ב-KEV. יש לעדכן ל-9.4.0.030 ומעלה, להחיל את התיקון גם על חמשת המוצרים הנוספים שמושפעים מ-CVE-2026-111560, ולהגביל את ממשק הניהול לרשת פנימית.",
+   "cves": [
+    "CVE-2026-116606",
+    "CVE-2026-111560"
+   ],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/experts-demonstrate-barracuda-email.html",
+   "title": "Barracuda Email Security Gateway: שרשרת פגיעויות מאפשרת root ללא התחברות",
+   "vendors": [
+    "Barracuda"
+   ]
+  },
+  {
+   "body": "Binarly מדווחת כי CVE-2026-107441 (CVSS 8.8) ב-CGI של קושחת סדרת GS1900 נוצלה כ-Zero-day לפריצה לכמעט 1,000 מתגים על ידי שחקן סיני, והתיקון הקודם ל-CVE-2026-7273 לא חסם אותה. תיקון זמין בקושחה v2.90 patch 3. יש לעדכן את כל עשרת הדגמים המושפעים ולהוציא את ממשקי הניהול מהאינטרנט.",
+   "cves": [
+    "CVE-2026-107441",
+    "CVE-2026-7273"
+   ],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-05",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/",
+   "title": "Zyxel GS1900: מתג שנפרץ נוצל בפגיעות Zero-day ולא בפגיעות הישנה",
+   "vendors": [
+    "Zyxel"
+   ]
+  },
+  {
+   "body": "Cisco עדכנה את הייעוץ ל-CVE-2026-111497 בספריית Brotli שמוגדרת מנוצלת, ומשפיעה על 19 מוצרי Cisco ועל כתריסר מוצרי Splunk, וכן תיקנה את CVE-2026-76506 ב-UCS Central. WatchGuard תיקנה פגיעויות אימות קריטיות ב-AuthPoint Authentication Gateway. SonicWall הודיעה כי CVE-2026-109593 (קריאת קבצים ללא אימות) ו-CVE-2026-109594 ב-GMS לא יתוקנו כי המוצר בסוף חיים, ולכן יש להחליפו.",
+   "cves": [
+    "CVE-2026-111497",
+    "CVE-2026-76506",
+    "CVE-2026-121638",
+    "CVE-2026-121639",
+    "CVE-2026-121640",
+    "CVE-2026-109593",
+    "CVE-2026-109594"
+   ],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-05",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/cisco-watchguard-release-patches-sonicwall-wont-fix-gms-flaws/",
+   "title": "Cisco ו-WatchGuard משחררות עדכונים, SonicWall לא תתקן את GMS",
+   "vendors": [
+    "Cisco",
+    "Splunk",
+    "WatchGuard",
+    "SonicWall"
+   ]
+  },
+  {
+   "body": "CVE-2024-27834 משפיעה על iOS, iPadOS, macOS, Safari, tvOS ו-watchOS ומאפשרת לתוקף בעל יכולת קריאה וכתיבה לעקוף Pointer Authentication. הפגיעות נוספה לקטלוג ב-4 בנובמבר עם מועד יעד 18 בנובמבר לסוכנויות הפדרליות. יש לוודא דרך MDM שכל מכשירי Apple בארגון מעודכנים לגרסאות הנתמכות.",
+   "cves": [
+    "CVE-2024-27834"
+   ],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-04",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "CISA KEV",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834",
+   "title": "CISA מוסיפה ל-KEV פגיעות Apple ישנה בעקיפת Pointer Authentication",
+   "vendors": [
+    "Apple"
+   ]
+  },
+  {
+   "body": "CISA, FBI, HHS, USDA ו-DOT מזהירים מפעילות נגד בקרי טמפרטורה ומערכות קירור מסחריות, כולל Copeland/Dixell XWEB ו-Danfoss StoreView, לאחר גלי תקיפה באירופה. לפי Censys, 3,124 מתוך 6,695 בקרים חשופים עדיין היו נגישים ברשת ב-5 בנובמבר. ההמלצות הן להוציא בקרים מהאינטרנט, להחליף סיסמאות ברירת מחדל, לבודד OT, לאכוף MFA עמיד לפישינג ולהגדיר גבולות טמפרטורה בטוחים.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "איומים",
+   "sectors": [
+    "logistics",
+    "retail",
+    "health",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
+   "title": "FBI ו-CISA מזהירים: תקיפות פעילות נגד בקרי קירור ושרשרת קירור",
+   "vendors": [
+    "Danfoss",
+    "Copeland",
+    "Dixell"
+   ]
+  },
+  {
+   "body": "בליל 1 עד 2 בנובמבר נפגעו סניפים של Delhaize, Carrefour, Colruyt, ICA, Coop, SuperValu ו-Intermarché בבלגיה, אסטוניה, אירלנד, לוקסמבורג, הולנד ושוודיה. Danfoss מסרה כי רוב היחידות שנפרצו הן מוצרי AK-SM ו-AK-SC ישנים שאינם מעודכנים עוד. לא נקבע ייחוס, ו-Lupovis תיעדה ניסיונות התחברות עם סיסמאות ברירת מחדל בין 20 ל-30 באוקטובר.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-03",
+   "section": "איומים",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/over-100-european-stores-hit-as-supermarket-fridge-attacks-resume/",
+   "title": "גל שני של תקיפות מקררים: יותר מ-100 חנויות בשש מדינות באירופה",
+   "vendors": [
+    "Danfoss",
+    "Copeland",
+    "Dixell"
+   ]
+  },
+  {
+   "body": "משרד המשפטים האמריקאי האשים שלושה נאשמים בשימוש בדיפפייק קולי וחזותי של מנכ\"לים ועורכי דין במשרדים בינלאומיים כדי להורות לעובדים לבצע העברות כספים בין 2024 ל-2026. בין הנפגעים שתי מערכות בתי חולים, בנק וחברת פינטק בבריטניה שהפסידה 11.6 מיליון דולר. מומלץ לחייב אימות מחוץ לערוץ לכל הוראת תשלום חריגה, גם כשהיא נראית ונשמעת כמגיעה מהמנכ\"ל.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "איומים",
+   "sectors": [
+    "finance",
+    "capital",
+    "health"
+   ],
+   "severity": "גבוה",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
+   "title": "כתב אישום בארה\"ב: הונאת דיפפייק של מנכ\"לים ועורכי דין בהיקף 129 מיליון דולר",
+   "vendors": []
+  },
+  {
+   "body": "דוח Elastic Security Threat Command על 27 מקרי infostealer מצא שהזמן הממוצע מהדבקה ועד התחברות עם הרשאות גנובות היה 8 דקות, ודפי אימות מזויפים בסגנון ClickFix היו נקודת הכניסה הנפוצה. ב-23 מקרים נעשה שימוש לרעה בכלי RMM, בעיקר ScreenConnect. יש לחסום כלי RMM לא מאושרים ולהגביל הרצת פקודות שהודבקו מהדפדפן.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "איומים",
+   "sectors": [
+    "health"
+   ],
+   "severity": "בינוני",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/09/elastic-businesses-remote-access-attacks-report/",
+   "title": "Elastic: תוקפים מתחברים עם הרשאות גנובות בתוך 8 דקות בממוצע",
+   "vendors": [
+    "ScreenConnect",
+    "Elastic"
+   ]
+  },
+  {
+   "body": "בעקבות התקיפות באירופה הורה מערך הסייבר לרשתות שיווק, חברות מזון ומרכזים לוגיסטיים לבדוק מיד את מערכות הקירור והבקרה, ובעיקר מערכות שטכנאים וספקים ניגשים אליהן מרחוק. ההמלצות הן לא לחשוף בקרים ישירות לאינטרנט, להחליף סיסמאות ברירת מחדל, לעדכן מערכות ישנות, לאבטח גישה מרחוק ב-MFA ולהגדיר התרעות עצמאיות על שינויי טמפרטורה. הארגונים התבקשו לדווח למערך על תוצאות הבדיקות, ועל פעילות חריגה ל-119.",
+   "cves": [],
+   "id": "i12",
+   "israel": true,
+   "published": "2026-11-02",
+   "section": "ישראל",
+   "sectors": [
+    "logistics",
+    "retail",
+    "realestate"
+   ],
+   "severity": "קריטי",
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001561765",
+   "title": "מערך הסייבר: התרעה דחופה לרשתות מזון ומרכזים לוגיסטיים על מערכות קירור",
+   "vendors": [
+    "Danfoss",
+    "Copeland"
+   ]
+  },
+  {
+   "body": "בגלובס נטען כי Danfoss דיווחה ב-2022 על פריצה לכ-40 סניפים של רשת מזון ישראלית שהשתמשו בבקר Danfoss AKSM800, הדגם שהותקף באירופה. לפי מנכ\"ל Profero, קבוצה איראנית תקפה רשת מזון בישראל לאחר הפסקת האש באפריל, שינתה הגדרות וסיסמאות וגרמה לכשל מדחסים. הטענות מבוססות על מומחים ולא אומתו רשמית, אך הן מחזקות את הצורך במיפוי בקרי קירור גם בנכסי נדל\"ן ובמרכזים לוגיסטיים.",
+   "cves": [],
+   "id": "i13",
+   "israel": true,
+   "published": "2026-11-03",
+   "section": "ישראל",
+   "sectors": [
+    "retail",
+    "logistics",
+    "realestate"
+   ],
+   "severity": "גבוה",
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001561950",
+   "title": "מומחים: ישראל שימשה שדה ניסוי לתקיפות בקרי הקירור",
+   "vendors": [
+    "Danfoss"
+   ]
+  },
+  {
+   "body": "Cato CTRL מתעדת מאז ספטמבר מיילים בהתחזות לרשות המסים שמובילים לדומיינים דמויי gov.il כמו document-govil.com, ומשם להורדת ארכיון עם כלי השליטה מרחוק הלגיטימי SimpleHelp. הייחוס ל-MuddyWater חשוד ולא מאומת, והיעדים הם בעיקר עובדי כספים, הנהלת חשבונות ואדמיניסטרציה. יש לחסום את הדומיינים doc-taxes-govil.org, document-govil.com, doc26-govil.org, document-govil.online ואת 129.121.120.121, ולחפש התקנות SimpleHelp לא מאושרות.",
+   "cves": [],
+   "id": "i14",
+   "israel": true,
+   "published": "2026-11-05",
+   "section": "ישראל",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "GBHackers",
+   "source_url": "https://gbhackers.com/fake-tax-authority-emails/",
+   "title": "קמפיין פישינג בהתחזות לרשות המסים מפיץ SimpleHelp לארגונים ישראליים",
+   "vendors": [
+    "SimpleHelp"
+   ]
+  },
+  {
+   "body": "עלונים עם קוד QR שהוביל לתוכן מאיים נמצאו באזור תל אביב, ובהם איום על תחנות כוח, בתי זיקוק ומתקני התפלה. משטרת ישראל והשב\"כ פתחו בחקירה. מומלץ להזכיר לעובדים לא לסרוק קודי QR ממקורות לא מוכרים ולדווח על ממצאים כאלה.",
+   "cves": [],
+   "id": "i15",
+   "israel": true,
+   "published": "2026-11-09",
+   "section": "ישראל",
+   "sectors": [
+    "energy"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/israel-news/crime-in-israel/article-914342",
+   "title": "עלונים המיוחסים ל-Handala מאיימים על תשתיות מים ואנרגיה",
+   "vendors": []
+  },
+  {
+   "body": "לפי סקר חדש של מערך הסייבר, 98% מהישראלים מודעים לאיומים ברשת אך רק כשליש מרגישים מסוגלים להתמודד איתם. שני שלישים קיבלו הודעות טקסט חשודות בתוך חודש. הנתונים תומכים בהגברת הדרכות מודעות לסמישינג לעובדים וללקוחות.",
+   "cves": [],
+   "id": "i16",
+   "israel": true,
+   "published": "2026-11-09",
+   "section": "ישראל",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "Israel National News",
+   "source_url": "https://www.israelnationalnews.com/flashes/697054",
+   "title": "סקר מערך הסייבר: שני שלישים מהישראלים קיבלו הודעות SMS חשודות בחודש אחד",
+   "vendors": []
+  },
+  {
+   "body": "הרשות להגנת הפרטיות מקיימת בימי שני בנובמבר סדרת וובינרים לפורום ה-DPO בנושא טכנולוגיות מגבירות פרטיות. המפגש היום עוסק במבוא ל-PETs, וב-16 בנובמבר יעסוק באנונימיזציה ומזעור מידע, ב-23 בנובמבר בבינה מלאכותית ואימות ביומטרי, וב-30 בנובמבר ב-privacy by design. מומלץ לרשום את הממונים על הגנת הפרטיות בארגונים.",
+   "cves": [],
+   "id": "i17",
+   "israel": true,
+   "published": "",
+   "section": "רגולציה בישראל",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "הרשות להגנת הפרטיות",
+   "source_url": "https://survey.gov.il/he/webinar26",
+   "title": "הרשות להגנת הפרטיות: סדרת וובינרים לממוני הגנת פרטיות על טכנולוגיות PETs",
+   "vendors": []
+  },
+  {
+   "body": "ההנחיות קובעות מבחן בן חמישה שלבים לפני הטלת קנס, ומאפשרות לסגור תיק בנזיפה או ללא צעד כאשר הבקר תיקן את ההפרה במהירות ובאופן יזום. לפי ניתוחים משפטיים, ברירת המחדל באכיפה עוברת לכיוון הטלת קנס. חברות ישראליות הכפופות ל-GDPR יכולות להגיש הערות עד 13 בנובמבר 2026.",
+   "cves": [],
+   "id": "i18",
+   "israel": false,
+   "published": "",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "Gaming Tech Law",
+   "source_url": "https://www.gamingtechlaw.com/2026/11/gdpr-fine-methodology/",
+   "title": "EDPB: הקונסולטציה על הנחיות 04/2026 לקביעת קנסות GDPR נסגרת ב-13 בנובמבר",
+   "vendors": []
+  },
+  {
+   "body": "ממשלת יפן הכריזה ב-6 בנובמבר על חבילה הכוללת הרחבת הגנה אקטיבית, צוות תגובה משולב, צוות מומחים של METI שישתמש ב-AI, וצוות חילוץ סייבר לחברות שנפגעו. ההחלטה מגיעה לאחר גל חדירות ודליפות מידע בעשרות חברות וגופי ממשל.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks/",
+   "title": "יפן מכריזה על חבילת סייבר חירום בהיקף 10 מיליארד ין",
+   "vendors": []
+  },
+  {
+   "body": "ENISA פרסמה ב-4 בנובמבר ייעוץ טכני ליצרני מוצרים עם רכיבים דיגיטליים, בעיקר SMEs, על איומים במחזור חיי העדכון ובקרות להפצה מאובטחת של עדכונים. המסמך רלוונטי לספקי תוכנה ומכשור, כולל מכשור רפואי ורכב, ולדרישות הספקים בהליכי רכש.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-04",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "health",
+    "automotive",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "ENISA",
+   "source_url": "https://www.enisa.europa.eu/publications/enisa-technical-advisory-on-secure-update-mechanisms",
+   "title": "ENISA מפרסמת ייעוץ טכני למנגנוני עדכון מאובטחים",
+   "vendors": []
+  },
+  {
+   "body": "NIST פרסם מסמך מבוסס CSF 2.0 לעצמאים ולבעלי עסקים ללא עובדים, הכולל מלאי נכסים, MFA ו-passkeys, ביטויי סיסמה של 15 תווים לפחות, גיבוי ובדיקתו ושימוש זהיר בכלי AI. המסמך שימושי כבסיס לדרישות מינימום מספקים ויועצים קטנים.",
+   "cves": [],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-04",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/04/nist-small-business-cybersecurity-guide/",
+   "title": "NIST מפרסם מדריך סייבר לעסקים ללא עובדים (CSWP 50)",
+   "vendors": []
+  },
+  {
+   "body": "Apiiro מצאה כי בחירה ב-Don't ask again עלולה לשמור את הפקודה המלאה, כולל סיסמאות וטוקנים, בקובץ .claude/settings.local.json. בסך הכול נמצאו 2,539 סודות ב-1,994 מאגרים ציבוריים. יש לסרוק מאגרים והיסטוריית git, להחליף כל סוד שנחשף, להוסיף את הקובץ ל-.gitignore ולהתייחס לתיקיות סוכני AI כמו לקובצי .env.",
+   "cves": [],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+   "title": "Claude Code: קובץ ההרשאות המקומי חושף סיסמאות ומפתחות במאגרי GitHub ציבוריים",
+   "vendors": [
+    "Anthropic",
+    "GitHub"
+   ]
+  },
+  {
+   "body": "חוקרי Check Point הראו כי תצוגת HTML בתוך מסגרות sandbox אפשרה לפתוח חלונות קופצים שיוצאים מה-sandbox ועוקפים את Lockdown Mode, כולל גניבת מידע שקטה באפליקציית הדסקטופ. OpenAI תיקנה את הפגיעות ב-18 בספטמבר. מומלץ לוודא שהאפליקציות מעודכנות ולהגביל שימוש ב-GPTs מותאמים לא מוכרים ובשיחות משותפות.",
+   "cves": [],
+   "id": "i23",
+   "israel": true,
+   "published": "2026-11-05",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html",
+   "title": "Check Point: עקיפת Lockdown Mode ב-ChatGPT אפשרה דליפת שיחות ללא אינטראקציה",
+   "vendors": [
+    "OpenAI",
+    "Check Point"
+   ]
+  },
+  {
+   "body": "Forever Security הראתה כי תוסף עם הרשאת סקריפט ב-claude.ai יכול לשלוח משימות ל-Claude Desktop דרך Dispatch ולאשר אוטומטית הרצת פקודות. לפי החוקרים הבעיה עדיין ניתנת לניצול, Dispatch סגור למשתמשים חדשים ו-Anthropic מסרה שהוא יוצא משימוש. מומלץ לנטרל Dispatch כשאין בו צורך, לנהל רשימת תוספים מאושרים ולנטר פעילות של סוכני AI בתחנות.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html",
+   "title": "תוסף דפדפן זדוני יכול להפעיל פקודות במחשב דרך Claude Dispatch",
+   "vendors": [
+    "Anthropic"
+   ]
+  },
+  {
+   "body": "תוקפים חדרו דרך פלטפורמה של ספק צד שלישי שלא נחשף, וביצעו העברות מחשבון פנימי של הבנק למוסדות אחרים. הבנק אישר את התקיפה ב-4 בנובמבר, השעה חלק מההעברות ומסר שחלק מהכספים הוקפאו. המקרה מדגיש צורך בבקרת גישה, בניטור ובמגבלות העברה על חיבורי ספקים למערכות תשלום.",
+   "cves": [],
+   "id": "i25",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/09/credit-mutuel-arkea-cyberattack-133-million/",
+   "title": "Crédit Mutuel Arkéa: כ-133 מיליון דולר נגנבו דרך פלטפורמת ספק שירות",
+   "vendors": []
+  },
+  {
+   "body": "Chainalysis דיווחה כי תוקף שהשתמש בטכניקות אוטומטיות מבוססות סוכנים חשף שמות, שמות משתמש, האש של סיסמאות וטוקנים פעילים של כל המשתמשים, וחלק מהסיסמאות נחשפו דרך התקפת on-path. Reactor, KYT ו-Address Screening שוחזרו ב-7 בנובמבר. גופים פיננסיים שמשתמשים בשירות צריכים להחליף סיסמאות ומפתחות API ולבדוק שימוש חוזר בסיסמאות.",
+   "cves": [],
+   "id": "i26",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
+   "title": "Chainalysis: כל טוקני הלקוחות והאש של הסיסמאות נחשפו בתקיפה",
+   "vendors": [
+    "Chainalysis"
+   ]
+  },
+  {
+   "body": "שלושה בנקי דם זיהו עליית טמפרטורה מסוכנת לאחר שתוקפים שינו את ספי הטמפרטורה וההפשרה דרך ספק ציוד קירור. מערכות הניטור וההתרעה זיהו את החריגה במהירות ולא נפגעו מוצרי דם. מוסדות בריאות צריכים לוודא ניטור טמפרטורה עצמאי ולבחון גישה מרחוק של ספקי קירור.",
+   "cves": [],
+   "id": "i27",
+   "israel": false,
+   "published": "2026-11-04",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "health"
+   ],
+   "severity": "גבוה",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/04/cyberattack-hits-french-blood-banks/",
+   "title": "שירות הדם הצרפתי EFS: תקיפה על ספק קירור שינתה הגדרות בחדרי קירור של דם",
+   "vendors": []
+  },
+  {
+   "body": "Abrigo השביתה את Sageworks ב-30 באוקטובר בשל פעילות חריגה ואישרה גישה לא מורשית. הפלטפורמה משמשת בנקים לניתוח הלוואות ומחזיקה דוחות כספיים, דוחות מס, rent rolls ודוחות אשראי, והחברה לא מסרה אם מידע הוצא. ארגונים שמשתמשים בספקי ניתוח אשראי צריכים לבדוק את חובות הדיווח החוזיות ולוודא שהם יקבלו הודעה מהירה מהספק.",
+   "cves": [],
+   "id": "i28",
+   "israel": false,
+   "published": "2026-11-03",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "realestate"
+   ],
+   "severity": "בינוני",
+   "source_name": "American Banker",
+   "source_url": "https://www.americanbanker.com/news/abrigo-confirms-data-security-incident-caused-3-day-outage",
+   "title": "Abrigo מאשרת אירוע אבטחה שהשבית את פלטפורמת האשראי Sageworks",
+   "vendors": [
+    "Abrigo"
+   ]
+  },
+  {
+   "body": "תוקף התחזה לעובד IT, השיג פרטי התחברות של עובד וייצא מידע מאפליקציית ענן במשך כמה שעות ב-24 באוגוסט. המידע כולל פרטים מזהים, מספרי SSN, מידע רפואי ומידע ביטוחי. המקרה מחזק את הצורך בנוהל אימות לפניות תמיכת IT ובניטור ייצוא מידע חריג ממערכות SaaS.",
+   "cves": [],
+   "id": "i29",
+   "israel": false,
+   "published": "2026-11-03",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "health"
+   ],
+   "severity": "בינוני",
+   "source_name": "HIPAA Journal",
+   "source_url": "https://www.hipaajournal.com/marathon-health-data-breach/",
+   "title": "Marathon Health: כמעט 5.7 מיליון מטופלים נפגעו בפריצה שהחלה בהנדסה חברתית",
+   "vendors": []
+  },
+  {
+   "body": "קבוצת המזון מעריכה ירידה של 200 עד 250 מיליון יורו במכירות נטו ופגיעה של 75 עד 100 מיליון יורו ברווח התפעולי ברבעון הרביעי, לאחר שהשביתה מערכות שפגעו בשירותים מקוונים ובשרשרת האספקה בבנלוקס. אין לפי החברה ראיות לגניבת מידע. הנתונים שימושיים לכימות סיכון סייבר בלוגיסטיקה ובקמעונאות מול הנהלות ודירקטוריונים.",
+   "cves": [],
+   "id": "i30",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/grocery-giant-ahold-delhaize-estimates-financial-toll-of-october-cyberattack/",
+   "title": "Ahold Delhaize: נזק של 200 עד 250 מיליון יורו במכירות בעקבות תקיפת אוקטובר",
+   "vendors": []
+  },
+  {
+   "body": "חברת התוכנה WorkOS זיהתה ב-30 באוקטובר גישה לא מורשית לאפליקציה פנימית של צוות המכירות, ולדבריה התוקף השתמש במסגרת ARTEX לאוטומציה של סריקה וניצול. נחשפו פרטי קשר עסקיים מה-CRM, היסטוריות חשבון ותקצירי שיחות מכירה, תמיכה ו-Slack עם לקוחות, אך לא מידע מוצר או שירותי ייצור. לקוחות צריכים להיערך לפישינג והנדסה חברתית שמבוססים על המידע שנחשף.",
+   "cves": [],
+   "id": "i31",
+   "israel": false,
+   "published": "2026-11-03",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app",
+   "title": "WorkOS: תוקף עם מסגרת AI אוטונומית חדר לאפליקציית המכירות הפנימית",
+   "vendors": [
+    "WorkOS"
+   ]
+  },
+  {
+   "body": "ספקית התשתית למפתחי בלוקצ'יין Chainstack דיווחה כי תוקף נכנס לסביבת פיתוח ב-26 באוקטובר דרך רכיב צד שלישי ועבר לחלקים מסביבת הייצור עד הזיהוי ב-31 באוקטובר. נחשפו שמות ארגונים ומשתמשים, כתובות מייל והאש של סיסמאות, ומערכות שמחזיקות credentials של צמתים נגישו. הלקוחות נדרשים להחליף credentials של צמתים, לייצר מחדש מפתחות API ולעדכן סיסמאות.",
+   "cves": [],
+   "id": "i32",
+   "israel": false,
+   "published": "2026-11-03",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+   "title": "Chainstack: חדירה דרך רכיב צד שלישי מסביבת פיתוח לייצור",
+   "vendors": [
+    "Chainstack"
+   ]
+  },
+  {
+   "body": "תוקפים דחפו ב-2 בנובמבר עדכון זדוני של מוצר האבטחה cPGuard של OPSSHIELD, שהתקין דלת אחורית ברמת root בכ-2,950 שרתי אחסון, ונגנבו גם רשומות חשבון של כ-7,900 לקוחות. מדובר במתקפת שרשרת אספקה דרך מנגנון העדכון של מוצר אבטחה. ארגונים שמשתמשים בשרתי cPanel מנוהלים צריכים לברר מול ספק האחסון אם cPGuard הותקן ולבצע בדיקת פגיעה.",
+   "cves": [],
+   "id": "i33",
+   "israel": false,
+   "published": "2026-11-05",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html",
+   "title": "OPSSHIELD cPGuard: עדכון זדוני התקין דלת אחורית ברמת root בכ-2,950 שרתי אחסון",
+   "vendors": [
+    "OPSSHIELD"
+   ]
+  },
+  {
+   "body": "מערכת פנימית ששימשה לארכוב מידע לקוחות נחשפה בטעות לאינטרנט, ותוקפים ניצלו רישום עצמי ללא MFA ליצירת חשבון קריאה שגישש למידע בין 27 ביוני ל-2 ביולי. נחשפו פרטי קשר של לקוחות עסקיים ובחלק מהמקרים רישיונות נהיגה, דרכונים וחשבונות שירות. מערכות ה-CA לא נפגעו, אך יש לצפות לפישינג בשם DigiCert.",
+   "cves": [],
+   "id": "i34",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/",
+   "title": "DigiCert: מערכת ארכיון חשופה דלפה פרטי לקוחות עסקיים ומסמכי זיהוי",
+   "vendors": [
+    "DigiCert"
+   ]
+  },
+  {
+   "body": "בית ההשקעות הקוריאני זיהה גישה חריגה מכתובות IP חיצוניות למערכות mobile web ו-groupware, ונחשפו יותר מ-35,000 רשומות כולל מספרי חשבון של כ-3,800 לקוחות ושמות ומספרי עובד. לפי החברה לא נגרם נזק כספי ולא נעשה שימוש בנוזקה, והאירוע דווח לרגולטור. זהו האירוע הרביעי בחברות קבוצת Mirae Asset.",
+   "cves": [],
+   "id": "i35",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital"
+   ],
+   "severity": "בינוני",
+   "source_name": "Seoul Economic Daily",
+   "source_url": "https://en.sedaily.com/finance/2026/11/07/mirae-asset-securities-hit-by-hacking-leaking-client-and",
+   "title": "Mirae Asset Securities: גישה חיצונית לא מורשית חשפה מספרי חשבון של כ-3,800 לקוחות",
+   "vendors": []
+  },
+  {
+   "body": "שבעה נעצרו ב-3 בנובמבר ויותר מ-100 שרתים נתפסו במבצע נגד הונאת השקעות שהופעלה כשירות פשיעה על ידי חברה שבסיסה בקפריסין ובישראל, עם אתרי מסחר מזויפים ומוקדים באלבניה, קוסובו ומקדוניה הצפונית. ההפסדים מוערכים לפחות ב-4.5 מיליון דולר לנפגעים ביותר מ-50 מדינות. שם החברה לא פורסם.",
+   "cves": [],
+   "id": "i36",
+   "israel": true,
+   "published": "2026-11-05",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html",
+   "title": "מבצע Europol נגד הונאת השקעות שהופעלה על ידי חברה מקפריסין וישראל",
+   "vendors": []
+  },
+  {
+   "body": "קבוצת הכופרה Qilin פרסמה ב-6 בנובמבר באתר ההדלפות שלה את Rotstein & Shiffman, ארגון ישראלי בתחום השירותים המקצועיים. מדובר בטענה של קבוצת התקיפה בלבד, ללא תיאור ופרטים על המידע שנגנב, והיא לא אומתה. ספקים ולקוחות של הארגון צריכים להיערך לפישינג ולבדוק חיבורים פתוחים מול הארגון.",
+   "cves": [],
+   "id": "i37",
+   "israel": true,
+   "published": "2026-11-06",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/Um90c3RlaW4gJiBTaGlmZm1hbkBxaWxpbg",
+   "title": "Qilin טוענת לתקיפת Rotstein & Shiffman הישראלית",
+   "vendors": []
+  },
+  {
+   "body": "קבוצת Payload פרסמה ב-7 בנובמבר את Autohaus Arnold, סוכנות ומרכז שירות של Volkswagen ו-Audi בבוואריה, ו-Thegentlemen פרסמה ב-5 בנובמבר את European Motorcars מגרמניה. אלה טענות מאתרי הדלפה שלא אומתו. סוכנויות רכב מחזיקות מידע אשראי ומסמכי זיהוי של לקוחות ולכן כדאי לבחון גיבויים מנותקים וגישה מרחוק של ספקי DMS.",
+   "cves": [],
+   "id": "i38",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "בינוני",
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/QXV0b2hhdXMgQXJub2xkQHBheWxvYWQ",
+   "title": "כופרה בענף הרכב: סוכנות Volkswagen ו-Audi בגרמניה וחברת European Motorcars",
+   "vendors": [
+    "Volkswagen",
+    "Audi"
+   ]
+  },
+  {
+   "body": "קבוצת Whitearmor החדשה טוענת שבידיה כ-100GB מפלטפורמת OCF/LF Logistics של Maersk ודורשת 5 מיליון דולר בביטקוין בתוך 30 יום, ו-Ransomware.live מציינת שיש להתייחס לטענה בזהירות עד לאימות. במקביל פרסמה Thegentlemen את TransLogWest הספרדית מתחום ההובלה. חברות שמשתמשות בפלטפורמות של Maersk צריכות לעקוב אחרי הודעה רשמית ולהיזהר מפישינג בשם הספק.",
+   "cves": [],
+   "id": "i39",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/TWFlcnNrQHdoaXRlYXJtb3I",
+   "title": "קבוצה חדשה טוענת לגניבת 100GB מפלטפורמת הלוגיסטיקה של Maersk",
+   "vendors": [
+    "Maersk"
+   ]
+  },
+  {
+   "body": "Amadeus דיווחה על פגיעות בסביבת תצוגת הזמנות נסיעה, ו-Singapore Airlines מסרה שכ-46,000 רשומות הזמנה עלולות להיות מושפעות. Cathay Pacific דיווחה על כ-53,000 הזמנות, Japan Airlines על כ-92,000 לקוחות, וגם Asiana ו-Malaysia Airlines דיווחו על חשיפה. לפי Amadeus לא דלפו פרטי כרטיסי אשראי ולא שונו הזמנות, אך מדובר בדוגמה לסיכון ריכוזי בספק תוכנה תחבורתי.",
+   "cves": [],
+   "id": "i40",
+   "israel": false,
+   "published": "2026-11-04",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Star",
+   "source_url": "https://www.thestar.com.my/tech/tech-news/2026/11/04/singapore-airlines-says-46000-booking-records-affected-by-amadeus-breach",
+   "title": "פריצה ל-Amadeus חשפה נתוני הזמנות של חברות תעופה באסיה",
+   "vendors": [
+    "Amadeus"
+   ]
+  },
+  {
+   "body": "קבוצת Rhysida פרסמה ב-7 בנובמבר את Treuhand & Immobilien Abt AG, חברת נאמנות ונדל\"ן שוויצרית המייעצת לפרטיים ולעסקים קטנים ובינוניים. הטענה לא אומתה ולא פורסמו פרטי המידע. זהו האירוע היחיד שנמצא בחלון בתחום הנדל\"ן, ומשרדי ניהול נכסים צריכים לוודא הגנה על מסמכי שוכרים ומשקיעים.",
+   "cves": [],
+   "id": "i41",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate",
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/VHJldWhhbmQgJiBJbW1vYmlsaWVuIEFidCBBR0ByaHlzaWRh",
+   "title": "Rhysida טוענת לתקיפת חברת הנאמנות והנדל\"ן השוויצרית Treuhand & Immobilien Abt",
+   "vendors": []
+  }
+ ],
+ "summary": [
+  "בקרי קירור של Danfoss ו-Copeland/Dixell מותקפים באירופה, ומערך הסייבר דורש בדיקה מיידית בישראל.",
+  "SonicWall SSL VPN פגיעה לעקיפת SAML ו-MFA בניצול פעיל (CVE-2026-19868), ויש לשדרג ללא דיחוי.",
+  "פגיעות SSHole ב-OpenSSH על מערכות musl נוצלה בתוך שעות מהפרסום.",
+  "קמפיין פישינג בהתחזות לרשות המסים מפיץ SimpleHelp לעובדי כספים בארגונים ישראליים.",
+  "אירועים בארגונים: בנק Crédit Mutuel Arkéa איבד כ-133 מיליון דולר דרך ספק, ו-WorkOS, Chainstack ו-OPSSHIELD נפרצו בתקיפות על חברות תוכנה.",
+  "קבוצות כופרה טוענות לתקיפות ב-Maersk, בסוכנויות רכב בגרמניה ובארגון ישראלי, וטרם אומתו."
+ ],
+ "tasks": [
+  "למפות את כל בקרי הקירור וה-BMS בנכסים, במרכזים הלוגיסטיים ובמתקנים הרפואיים, לנתק אותם מהאינטרנט, להחליף סיסמאות ברירת מחדל ולדווח למערך הסייבר כנדרש.",
+  "לשדרג חומות אש SonicWall ל-SonicOS 7.3.4-7013 או 8.2.3-8015, ולבדוק כניסות SSL VPN שהצליחו ללא אימות SAML תואם ב-IdP.",
+  "לעדכן OpenSSH ל-10.6p2 בכל מערכות Alpine ו-musl, כולל קונטיינרים וציוד רשת, או לנטרל כניסה בסיסמה.",
+  "לחסום את הדומיינים וכתובת ה-IP של קמפיין רשות המסים, לחפש התקנות SimpleHelp וכלי RMM לא מאושרים ולהתריע לצוותי הכספים.",
+  "לסרוק מאגרי קוד והיסטוריית git לאיתור .claude/settings.local.json וקובצי סוכנים אחרים, ולהחליף כל סוד שנמצא.",
+  "לבצע החלפת סיסמאות ומפתחות API בשירותי Chainstack, Chainalysis ו-WorkOS אם הארגון לקוח שלהם, ולבחון חיבורי ספקים למערכות תשלום והעברות כספים, ולהחיל מגבלות סכום, אימות כפול וניטור על פעולות שמקורן בספק."
+ ],
+ "window": "72 שעות אחרונות",
+ "generated_at": "2026-11-09T04:50:00Z",
+ "reviewed_at": null
+}

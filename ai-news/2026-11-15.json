@@ -1,0 +1,476 @@
+{
+ "date": "2026-11-15",
+ "deadlines": [
+  {
+   "date": "2026-11-16",
+   "source_url": "https://rescana.com/post/checkpoint-gaia-cve-2026-123039-kev-patch-now",
+   "title": "מועד יעד של CISA לסוכנויות פדרליות לתיקון CVE-2026-123039 ב-Check Point Gaia"
+  },
+  {
+   "date": "2026-11-24",
+   "source_url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
+   "title": "מועד יעד של CISA לתיקון CVE-2026-124194 ב-Outlook ופגיעויות KEV מ-10 בנובמבר"
+  }
+ ],
+ "headline": {
+  "body": "Check Point מדווחת על ניצול פעיל של PHP2Shell בפורטל Mobile Access ושל CVE-2026-123039 להסלמת הרשאות ל-root ב-Gaia, נגד כמה עשרות לקוחות שלא עדכנו. לפי Check Point Research הגל הראשון ב-30 באוקטובר כוון לארגונים ישראליים וכלל במקרים מסוימים מעבר לשרת VMware ESXi והפעלת מחקן (wiper). CISA הוסיפה את הפגיעות ל-KEV ב-13 בנובמבר, ויש להתקין את November Jumbo Hotfix ולבדוק סימני חדירה.",
+  "source_name": "Rescana (על בסיס sk1000362 ו-Check Point Research)",
+  "source_url": "https://rescana.com/post/checkpoint-gaia-cve-2026-123039-kev-patch-now",
+  "title": "שרשרת PHP2Shell ב-Check Point נוצלה נגד ארגונים ישראליים, והפגיעות CVE-2026-123039 נוספה לקטלוג KEV"
+ },
+ "items": [
+  {
+   "body": "תוקפים חדרו דרך PHP2Shell בפורטל Mobile Access של שערים לא מעודכנים, הסלימו ל-root דרך שירות DynamicCLI והתקינו webshells ודלת אחורית בשם TSGA. לפי Check Point Research הגל הראשון ב-30 באוקטובר כוון לארגונים ישראליים, ובחלק מהמקרים הופעל מחקן על שרת ESXi. יש להתקין את November Jumbo Hotfix על כל השערים ושרתי הניהול, לוודא את תיקון sk1000302, ולבדוק את הקובץ dynamicCli.log ואת המזהים שפורסמו.",
+   "cves": [
+    "CVE-2026-123039",
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "id": "i1",
+   "israel": true,
+   "published": "2026-11-14",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "קריטי",
+   "source_name": "Rescana",
+   "source_url": "https://rescana.com/post/checkpoint-gaia-cve-2026-123039-kev-patch-now",
+   "title": "Check Point Gaia: ניצול פעיל של PHP2Shell ו-CVE-2026-123039 עד root, כולל מתקפות הרסניות בישראל",
+   "top": true,
+   "vendors": [
+    "Check Point",
+    "VMware"
+   ]
+  },
+  {
+   "body": "Maersk הודיעה ב-11 בנובמבר כי תוקף השיג גישה למערכת מקומית מורשת שהגיעה ברכישה קודמת וחילץ ממנה נתונים, והחברה טוענת שהפעילות התפעולית לא נפגעה. קבוצת WhiteArmor טוענת כי בידיה כ-100GB מפלטפורמת OCF/LF Logistics, כולל רשומות נהגים, חשבונות צוות וסיסמאות בטקסט גלוי, ודורשת כופר בביטקוין תוך 30 יום. ארגוני לוגיסטיקה ונדל״ן שביצעו רכישות צריכים למפות מערכות מורשות, לנתק אותן או להפריד אותן, ולהחליף אישורי גישה שעברו מהחברה הנרכשת.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-11",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
+   "title": "Maersk מאשרת גניבת נתונים ממערכת מורשת שהגיעה ברכישה, WhiteArmor דורשת 5 מיליון דולר",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "לפי הודעות Uber לרשויות, הספק Fireworks AI דיווח ב-9 באוקטובר על אישורי גישה פנימיים שנפרצו, והתוקפים השתמשו בהם כדי לגשת לחשבון של Uber בסביבת הספק. הדיווחים מצביעים על לפחות 7,870 נפגעים בשלוש מדינות בלבד, ו-Fireworks מייחסת את הפעילות לגורמים שביקשו לנצל גישה למודלים (LLMjacking). ארגונים המעבירים נתונים אישיים לספקי AI צריכים לצמצם את הנתונים שנשלחים, לסובב מפתחות וסודות שאוחסנו אצל הספק ולבדוק יומני גישה.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-14",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Press",
+   "source_url": "https://cyberpress.org/uber-data-breach-fireworks-ai-attack",
+   "title": "Uber: נתוני רישיונות נהיגה של נהגים דלפו דרך ספק ה-AI שלה Fireworks AI",
+   "vendors": [
+    "Uber",
+    "Fireworks AI"
+   ]
+  },
+  {
+   "body": "שני חוקרי אבטחה פרסמו כי בתחילת 2026 ניצלו כשלים ב-API של אפליקציות הרכב של שתי יצרניות, כולל אישורי מנהל ומפתחות API מקודדים בקוד JavaScript, כדי לפתוח דלתות ולהתניע רכבים מקושרים ולחשוף מיקום ומידע אישי של לקוחות. לפי הדיווח, היצרניות, שלא זוהו בשמן, תיקנו את הליקויים במהירות לאחר הדיווח. יבואנים וציים צריכים לדרוש מהיצרנים מידע על בדיקות אבטחה של שירותי הרכב המקושר ולוודא ניתוק אפליקציות בעת מכירת רכב. הפרסום מ-10 בנובמבר, מעבר לחלון הרגיל.",
+   "cves": [],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "גבוה",
+   "source_name": "Tom's Hardware",
+   "source_url": "https://tomshardware.com/tech-industry/cyber-security/all-net-connected-vehicles-from-two-major-automakers-allowed-hackers-to-remotely-unlock-doors-and-start-the-engine-now-patched-hard-coded-credentials-and-bypassed-mfa-security-showcase-a-lack-of-101-level-best-practices",
+   "title": "חוקרים פרצו את תשתית הרכב המקושר של שתי יצרניות רכב ויכלו לפתוח ולהתניע רכבים מרחוק",
+   "vendors": [
+    "ForgeRock"
+   ]
+  },
+  {
+   "body": "קבוצת הכופרה BYOD פרסמה רישום של Toyota וטוענת להחזקת שמות, כתובות, טלפונים ותאריכי לידה ולגישה למכשירי קיוסק. הטענה לא אומתה, והרישום אינו מזהה יחידה עסקית, מדינה או ספק. יבואנים וסוכנויות צריכים לבדוק את הפרדת מכשירי הקיוסק והעמדות הציבוריות מהרשת הארגונית. הפרסום מ-10 בנובמבר, מעבר לחלון הרגיל.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/toyota-data-breach-claim/",
+   "title": "קבוצת BYOD טוענת לפריצה ל-Toyota ולגישה למכשירי קיוסק",
+   "vendors": [
+    "Toyota"
+   ]
+  },
+  {
+   "body": "KB Capital דיווחה על מתקפה חיצונית שחשפה שמות, תאריכי לידה, טלפונים, כתובות ומספרי רכב של 1,811 בני אדם, וכן חשבונות משתמשים של שותפים ועובדים. האירוע מצטרף לגל דליפות בסקטור הפיננסי בדרום קוריאה. חברות ליסינג וציי רכב צריכות לבחון את הגנת פורטלי השותפים והסוכנים.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive",
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "Axis Intelligence Data Breach Tracker",
+   "source_url": "https://axis-intelligence.com/data-breach-tracker/",
+   "title": "KB Capital בדרום קוריאה, חברת ליסינג רכב, דיווחה על דליפת נתוני 1,811 לקוחות",
+   "vendors": []
+  },
+  {
+   "body": "Alma Realty Corporation הגישה ב-13 בנובמבר הודעה על דליפת מידע לתושבי Vermont. החברה הופיעה באתר ההדלפות של קבוצת Qilin בנובמבר 2025. חברות ניהול נכסים צריכות לוודא שמידע דיירים ועובדים מוצפן ומופרד, ולבחון את זמני הדיווח לנפגעים.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate"
+   ],
+   "severity": "בינוני",
+   "source_name": "GalaxyWarden",
+   "source_url": "https://www.galaxywarden.com/blog/breach/ntn-bearing-corporation-of-america-data-breach-notice-vt-2026-11",
+   "title": "Alma Realty, חברת ניהול נכסים בניו יורק, הגישה הודעת דליפה לתובע הכללי של Vermont",
+   "vendors": []
+  },
+  {
+   "body": "Mirae Asset Securities אישרה ב-7 בנובמבר גישה לא מורשית שחשפה מספרי חשבון של כ-3,800 לקוחות ופרטים אישיים וסיסמאות מוצפנות של 35,255 עובדים וקבלנים. ה-FSS פתח בביקורת במקום, לאחר שארבע חברות בקבוצה הותקפו ברצף. בתי השקעות צריכים לבדוק גישה חיצונית לפורטלי עובדים ולמערכות groupware ולאכוף MFA. הדיווח מ-9 בנובמבר, מעבר לחלון הרגיל.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "StockHub (Seoul Economy)",
+   "source_url": "https://stockhub.kr/en/news/news_b0b12b59f22c",
+   "title": "רגולטור הפיננסים בדרום קוריאה פותח בביקורת חירום ב-Mirae Asset Securities לאחר דליפת נתוני 39 אלף איש",
+   "vendors": []
+  },
+  {
+   "body": "הקבוצה פרסמה ב-12 בנובמבר הודעת סחיטה נגד Computacenter (Pivot Technology Solutions ו-Sigma Solutions), ספקית שירותי IT, ומאיימת לפרסם נתונים. הטענה טרם אומתה על ידי החברה. לקוחות של ספקי שירותי IT צריכים לבדוק אילו הרשאות גישה מרחוק מחזיק הספק ולבקש עדכון רשמי.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/incransom-targets-computacenter-in-ransomware-attack/",
+   "title": "קבוצת incransom טוענת למתקפה על Computacenter בארצות הברית",
+   "vendors": [
+    "Computacenter"
+   ]
+  },
+  {
+   "body": "לפי DeXpose, קבוצת הכופרה Everstake טוענת למתקפה על Kion Group, חברת מכונות תעשייתיות מגרמניה, ומאיימת להדליף נתונים. הטענה לא אומתה. ארגוני תעשייה ושרשרת אספקה צריכים לוודא ניטור של העברות נתונים חריגות ממערכות ייצור ותפעול.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "industry"
+   ],
+   "severity": "בינוני",
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/incransom-targets-computacenter-in-ransomware-attack/",
+   "title": "Kion Group הגרמנית ברשימת הקורבנות של קבוצת Everstake",
+   "vendors": [
+    "Kion Group"
+   ]
+  },
+  {
+   "body": "החל מ-10 בנובמבר השתמש תוקף ב-4,837 חשבונות GitHub שנפרצו כדי להחדיר סקריפט בשם ci helper לזרימות GitHub Actions ולהוקים postinstall של npm, וגנב אישורי AWS, Azure, GCP, Kubernetes, npm ו-SSH. לפחות 1,806 מאגרים הריצו את המטען, והוא דלף גם לחבילות ב-Packagist וב-Go. חברות פיתוח צריכות לחפש קומיטים בשם chore: add ci helper ובקשות משיכה בשם docs: dependency audit notes מאז 10 בנובמבר, ולסובב כל סוד CI ואישור ענן שנחשף.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
+   "title": "wfx-loot: אלפי חשבונות GitHub שנפרצו מחדירים גונב סודות ל-CI ולהוקים של npm",
+   "top": true,
+   "vendors": [
+    "GitHub",
+    "npm"
+   ]
+  },
+  {
+   "body": "חוקר פרסם ב-8 בנובמבר קוד ניצול לשרשראות תקיפה ב-N-central, כולל שרשרת XXE ללא אימות המובילה להרצת קוד, ו-N-able השביתה את הסביבות המתארחות ושחררה תיקונים. מאחר שמדובר בפלטפורמת RMM של ספקי MSP, פריצה לשרת עלולה לאפשר גישה לכלל לקוחות הספק. ארגונים צריכים לברר מול ספקי ה-MSP אם הם משתמשים ב-N-central, אם התיקון הותקן, ולבדוק פעילות התחברות חריגה מ-8 בנובמבר.",
+   "cves": [
+    "CVE-2026-125883"
+   ],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-11",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities",
+   "title": "N-able מוציאה תיקונים דחופים ל-N-central לאחר פרסום יותר מ-30 פגיעויות יום אפס",
+   "top": true,
+   "vendors": [
+    "N-able"
+   ]
+  },
+  {
+   "body": "CISA הוסיפה ב-10 בנובמבר שש פגיעויות מנוצלות, ובהן CVE-2026-124194 ב-Outlook, היחידה שסומנה כמנוצלת בעדכוני נובמבר של Microsoft, ו-CVE-2026-125350, פגיעות יום אפס ב-Chromium שתוקנה בגרסה 157.0.8103.50. נוספו גם פגיעויות ב-Barracuda ESG, ב-Cisco BroadWorks וב-Openwave. יש להשלים את עדכוני נובמבר של Office ואת עדכון הדפדפנים, ולבדוק שערי דואר Barracuda.",
+   "cves": [
+    "CVE-2026-124194",
+    "CVE-2026-125350",
+    "CVE-2026-20320",
+    "CVE-2026-111560",
+    "CVE-2026-111793",
+    "CVE-2026-116606"
+   ],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/10/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "title": "CISA הוסיפה ל-KEV פגיעויות מנוצלות ב-Outlook, Chrome, Barracuda ESG ו-Cisco BroadWorks",
+   "vendors": [
+    "Microsoft",
+    "Google",
+    "Barracuda",
+    "Cisco",
+    "Openwave"
+   ]
+  },
+  {
+   "body": "CISA הוסיפה ל-KEV ארבע פגיעויות מנוצלות, ובהן עקיפת אימות ב-OpenSSH במערכות Linux מבוססות musl ללא PAM, ופגיעות בציון 9.8 ב-IBM Aspera Faspex שתוקנה בגרסה 5.0.19 PL1. לפי הדיווח, CISA דורשת טריאז׳ פורנזי למערכות פגיעות. ארגונים המעבירים קבצים דרך Aspera, ובהם חברות לוגיסטיקה ומדיה, צריכים לעדכן ולבדוק סימני חדירה.",
+   "cves": [
+    "CVE-2026-102895",
+    "CVE-2026-116779",
+    "CVE-2026-123158",
+    "CVE-2026-123218"
+   ],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "eSecurity Planet",
+   "source_url": "https://www.esecurityplanet.com/vulnerabilities/news-cisa-kev-gpustack-freeswitch-openssh-ibm-november-2026/",
+   "title": "CISA: ניצול פעיל של פגיעויות ב-OpenSSH, IBM Aspera Faspex, FreeSWITCH ו-GPUStack",
+   "vendors": [
+    "OpenSSH",
+    "IBM",
+    "SignalWire",
+    "GPUStack"
+   ]
+  },
+  {
+   "body": "לפי דיווח מ-13 בנובמבר, האקרים איראניים חשודים מרחיבים תקיפות נגד מערכות מים, משלוחי אנרגיה ואחסון מזון, תוך מחיקת קבצים קריטיים וחדירה לבקרים מתוכנתים (PLC). ראש מערך הסייבר יוסי כראדי אמר כי איראן לומדת מהמלחמה הקודמת, וב-Check Point קישרו את התקיפות בעיקר ל-CyberAv3ngers. ארגוני לוגיסטיקה ושרשרת קירור צריכים לנתק בקרים מהאינטרנט, להחליף סיסמאות ברירת מחדל ולהפעיל MFA בגישה מרחוק של טכנאים.",
+   "cves": [],
+   "id": "i15",
+   "israel": true,
+   "published": "2026-11-13",
+   "section": "איומים",
+   "sectors": [
+    "logistics",
+    "energy",
+    "industry"
+   ],
+   "severity": "גבוה",
+   "source_name": "Yahoo News (WSJ)",
+   "source_url": "https://www.yahoo.com/news/us/articles/iran-expands-cyberattacks-greater-real-132640639.html",
+   "title": "תקיפות איראניות מתרחבות למים, משלוחי אנרגיה ומתקני אחסון מזון בארצות הברית ובאירופה",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "ניתוח של FDD מ-13 בנובמבר מתאר כי הטכניקות שנחשפו בתקיפות על מערכות קירור בצרפת דומות לאלה שהופעלו באביב נגד רשת מזון כשרה ומתקנים נוספים בישראל, ומייחס את הפעילות ליחידות של IRGC. לפי הניתוח, התוקפים ניצלו כשלי אבטחה וסיסמאות חלשות. ארגונים ישראליים עם מערכות בקרה מקושרות צריכים לממש את המלצות מערך הסייבר הלאומי לגבי מערכות קירור והקפאה.",
+   "cves": [],
+   "id": "i16",
+   "israel": true,
+   "published": "2026-11-13",
+   "section": "ישראל",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "FDD",
+   "source_url": "https://www.fdd.org/analysis/france-is-latest-victim-of-iranian-cyber-sabotage-first-unleashed-on-israel/",
+   "title": "FDD: חבלת הקירור בצרפת נבנתה ותורגלה תחילה נגד ישראל",
+   "vendors": []
+  },
+  {
+   "body": "בכנס שבוע הסייבר באוניברסיטת תל אביב הזהיר יוסי כראדי כי איראן מפתחת יכולות תקיפה מבוססות AI שעלולות לפגוע גם מחוץ לישראל, ותיאר מלחמת התשה בסייבר שבה נזק מצטבר הופך לנזק מערכתי. הדברים נאמרו ב-10 בנובמבר, מעבר לחלון הרגיל. מומלץ לעדכן את תרחישי האיום בתוכניות התגובה לאירועים ולהאיץ זמני תיקון לפגיעויות בציוד קצה.",
+   "cves": [],
+   "id": "i17",
+   "israel": true,
+   "published": "2026-11-10",
+   "section": "ישראל",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "JNS",
+   "source_url": "https://www.jns.org/news/world/israeli-cyber-chief-iran-trying-to-harness-ai-for-cyberattacks",
+   "title": "ראש מערך הסייבר: איראן מנסה לרתום בינה מלאכותית לתקיפות סייבר",
+   "vendors": []
+  },
+  {
+   "body": "לפי הדיווח, ממשלות האיחוד שמרו על ההגדרה הקיימת של מידע אישי, קבעו כי פיתוח AI אינו כשלעצמו אינטרס לגיטימי ושחזרו את הזכות שלא להיות כפוף להחלטות אוטומטיות בלבד. רעיון נקודת דיווח אחת לכל האיחוד הוחלף בנקודות כניסה לאומיות במסגרת NIS2. ארגונים ישראליים הפועלים באירופה צריכים להמשיך לעבוד לפי ה-GDPR הנוכחי, שכן חלק הנתונים של החבילה עדיין במשא ומתן.",
+   "cves": [],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "Technology.org",
+   "source_url": "https://www.technology.org/2026/11/10/gdpr-changes-digital-omnibus-council-position/",
+   "title": "מועצת האיחוד האירופי אימצה עמדה על שינויי ה-GDPR ב-Digital Omnibus",
+   "vendors": []
+  },
+  {
+   "body": "לפי Symantec, לאחר שכלי האבטחה חסמו את הפקודות הידניות, התוקף חזר למחרת עם סקריפטי PowerShell ארוכים ונטולי שגיאות שנראו כפלט של מודל שפה, ועבר לשרת נוסף כעשר דקות לאחר שתשאל את SolarWinds Orion. המקרה מקצר את זמן התגובה הנדרש. יש לוודא כיסוי EDR מלא, ניטור PowerShell וצמצום הרשאות של מערכות ניטור כמו Orion.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "Dark Reading",
+   "source_url": "https://darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer",
+   "title": "Symantec: תוקף עבר לסקריפטים שנוצרו ב-AI ותנועה רוחבית תוך דקות אצל קמעונאי אמריקאי",
+   "vendors": [
+    "SolarWinds"
+   ]
+  },
+  {
+   "body": "ARTEX, מסגרת קוד פתוח לבדיקות חדירה מבוססות סוכני AI, משמשת לפי Google גם קבוצות סחיטה וגם קבוצות ריגול, לצד כלים דומים. WorkOS אישרה שסוכן AI של חוקר פרץ לאפליקציית מכירות פנימית, והמקרה חשף בקרות בסיס חסרות. יש להגביל ניסיונות התחברות, לאכוף MFA בכל אפליקציה פנימית ולנטר ריסוס סיסמאות בקצב מכונה.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/?p=390753",
+   "title": "כלי הבדיקות ARTEX מבוסס AI הפך לכלי תקיפה נפוץ, ו-WorkOS אישרה פריצה",
+   "vendors": [
+    "WorkOS"
+   ]
+  },
+  {
+   "body": "החל מיום חמישי 12.11 ועד יום שישי 13.11 משתמשים רבים לא הצליחו לשלוח ולקבל דואר ב-Outlook וב-Exchange Online, ושירותי Microsoft 365 נוספים הושפעו. לפי Microsoft, תהליך בשרתים שאחראי על הקמת חיבורים מאובטחים הוצף והפסיק לטפל בבקשות, בעקבות תקלה משדרוג קיבולת רשת קודם ששינוי רשת חשף. החברה הבהירה שלא מדובר במתקפת סייבר. השירות שוחזר בהדרגה, ועד 14.11 Microsoft עדיין עקבה אחר פריקת תורי הדואר. מומלץ לבדוק שהודעות שנשלחו בחלון התקלה הגיעו ליעדן ולעדכן את נוהל רציפות התקשורת למקרה של השבתת דואר.",
+   "cves": [],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "ABC News",
+   "source_url": "https://abc13.com/live-updates/microsoft-outage-live-updates-what-know-outlook-365-other-apps-remain-down/20036817/",
+   "title": "השבתה של שעות ב-Outlook וב-Microsoft 365: Microsoft מאשרת שלא הייתה מתקפת סייבר",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Fortinet פרסמה ב-10.11 שמונה הודעות קריטיות, ובהן CVE-2026-126170 בציון 9.8 בממשק JSON RPC של FortiManager ו-FortiAnalyzer, SQL injection ו-SSRF דרך פורט OFTP, ועקיפת אימות ב-HA של FortiOS. לפי הדיווח אין עדיין ניצול פעיל ואף אחת מהן לא נוספה לקטלוג KEV, אך לחלקן קיים קוד ניצול. יש לשדרג ל-FortiOS 7.2.14, 7.4.13, 7.6.8 או 8.0.2 ולגרסאות המתוקנות של FortiManager ו-FortiAnalyzer, לחסום את פורטי OFTP ו-FGFM מהאינטרנט, ועד לתיקון להגדיר rpc-permit none בפרופילי הניהול. הידיעה פורסמה לפני חלון הגיליון ונוספה בשל חשיבותה ללקוחות עם ציוד Fortinet.",
+   "cves": [
+    "CVE-2026-126170",
+    "CVE-2026-126262",
+    "CVE-2026-126261",
+    "CVE-2026-126260",
+    "CVE-2026-126229",
+    "CVE-2026-126254",
+    "CVE-2026-126253",
+    "CVE-2026-126259"
+   ],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "קריטי",
+   "source_name": "SecurityOnline",
+   "source_url": "https://securityonline.info/fortinet-critical-vulnerabilities-november-2026/",
+   "title": "Fortinet: שמונה פגיעויות קריטיות ב-FortiOS, FortiManager ו-FortiAnalyzer, חלקן ללא אימות",
+   "top": true,
+   "vendors": [
+    "Fortinet"
+   ]
+  },
+  {
+   "body": "קבוצת הסחיטה n0n טוענת שגנבה יותר מטרה-בייט של נתונים מ-Expedia ופרסמה מדגם, כולל 830 מיליון שורות של תוכנית הנאמנות, יותר מ-58 מיליון פרופילי נוסעים ויותר מ-22 מיליון נסיעות. הטענה לא אומתה, Expedia סירבה להגיב ונקודת החדירה אינה ידועה. ארגונים שעובדים עם Expedia לנסיעות עסקיות צריכים לצפות לניסיונות פישינג המבוססים על פרטי הזמנות.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "Security Boulevard",
+   "source_url": "https://securityboulevard.com/2026/11/top-10-breaches-of-the-week-16/",
+   "title": "קבוצת n0n טוענת לגניבת יותר מטרה-בייט מ-Expedia, כולל 58 מיליון פרופילי נוסעים",
+   "top": true,
+   "vendors": [
+    "Expedia"
+   ]
+  }
+ ],
+ "summary": [
+  "גל ניצול של PHP2Shell ו-CVE-2026-123039 ב-Check Point Gaia פגע בארגונים ישראליים, כולל פעילות הרסנית, ונדרש עדכון מיידי לשערים ולשרתי ניהול.",
+  "Maersk אישרה דליפת נתונים ממערכת מורשת שהגיעה ברכישת LF Logistics, וקבוצת WhiteArmor דורשת 5 מיליון דולר ומאיימת לפרסם כ-100GB.",
+  "Uber הודיעה לנהגים על דליפת נתוני רישיונות נהיגה דרך ספק ה-AI שלה Fireworks AI, לאחר שאישורי גישה פנימיים של הספק נגנבו.",
+  "קמפיין wfx-loot ניצל אלפי חשבונות GitHub שנפרצו כדי להחדיר גונב סודות ל-CI ולהוקים של npm, עם גניבת אישורי ענן באלפי מאגרים.",
+  "N-able הוציאה תיקונים דחופים ל-N-central לאחר פרסום עשרות פגיעויות יום אפס עם קוד ניצול, סיכון ישיר ללקוחות של ספקי MSP.",
+  "בכירים אמריקאים וישראלים מתארים התרחבות של תקיפות איראניות נגד מים, משלוחי אנרגיה ומתקני אחסון מזון, תוך שימוש בבקרים מתוכנתים."
+ ],
+ "tasks": [
+  "להתקין את November Jumbo Hotfix על כל שערי ושרתי הניהול של Check Point, לוודא את תיקון PHP2Shell לפי sk1000302 ולבדוק את dynamicCli.log ואת המזהים שפורסמו, בעדיפות לארגונים ישראליים עם Mobile Access חשוף.",
+  "לסרוק את ארגוני GitHub של הלקוחות אחר קומיטים בשם chore: add ci helper ובקשות משיכה בשם docs: dependency audit notes מאז 10 בנובמבר, ולסובב סודות CI ואישורי ענן שנחשפו.",
+  "לשלוח לספקי MSP שאלה על שימוש ב-N-able N-central, מועד התקנת התיקון ובדיקת התחברויות חריגות מאז 8 בנובמבר.",
+  "להשלים את עדכוני נובמבר ל-Outlook (CVE-2026-124194) ולדפדפני Chrome ו-Edge מבוססי Chromium, ולעדכן IBM Aspera Faspex ו-OpenSSH במערכות רלוונטיות.",
+  "בלקוחות לוגיסטיקה, נדל״ן ורכב: למפות מערכות מורשות מרכישות ואת הנתונים האישיים שנשלחים לספקי AI, ולנתק בקרי קירור ו-OT מגישה ישירה לאינטרנט."
+ ],
+ "window": "מיום חמישי בבוקר עד יום ראשון בבוקר (12.11 עד 15.11)",
+ "generated_at": "2026-11-15T04:50:00Z",
+ "reviewed_at": null
+}

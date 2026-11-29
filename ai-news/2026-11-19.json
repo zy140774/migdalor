@@ -1,0 +1,567 @@
+{
+ "date": "2026-11-19",
+ "deadlines": [
+  {
+   "date": "2026-11-21",
+   "source_url": "https://shattered.io/litellm-axis-redcap-synology-dsm-four-flaws-join-cisa-kev-nov-18",
+   "title": "מועד CISA KEV לתיקון Apache Axis, REDCap ו-Synology DSM"
+  },
+  {
+   "date": "2026-12-01",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
+   "title": "מועד CISA KEV לתיקון Puppet CVE-2026-115731"
+  },
+  {
+   "date": "2026-12-02",
+   "source_url": "https://shattered.io/litellm-axis-redcap-synology-dsm-four-flaws-join-cisa-kev-nov-18",
+   "title": "מועד CISA KEV לתיקון LiteLLM CVE-2026-40217"
+  },
+  {
+   "date": "2026-12-02",
+   "source_url": "https://cubbbix.com/blog/ai-regulation-november-2026-global-update",
+   "title": "EU AI Act: איסורים חדשים וסיום תקופת החסד לסימון תוכן גנרטיבי"
+  }
+ ],
+ "generated_at": "2026-11-19T04:52:20Z",
+ "headline": {
+  "body": "בית ההשקעות היפני Rakuten Securities דיווח על גישה לא מורשית למערכת סביבת הבדיקות שלו, שחשפה מזהי התחברות של עד 11.25 מיליון חשבונות ופרטים אישיים ופיננסיים של עד 4.47 מיליון חשבונות. האירוע מדגים את הסיכון בהחזקת נתוני לקוחות אמיתיים בסביבות בדיקה ופיתוח שאינן מוגנות כמו סביבת הייצור.",
+  "source_name": "The Star (Bloomberg)",
+  "source_url": "https://www.thestar.com.my/business/business-news/2026/11/18/rakuten-bank-shares-tank-as-securities-arm-faces-data-breach",
+  "title": "Rakuten Securities: פריצה לסביבת הבדיקות חשפה עד 11.25 מיליון חשבונות, מניית Rakuten Bank צנחה ב-19%"
+ },
+ "items": [
+  {
+   "body": "בית ההשקעות היפני Rakuten Securities דיווח על גישה לא מורשית שהתגלתה ביום שני במערכת סביבת הבדיקות שלו. מזהי התחברות וקודים ייחודיים ללקוח של עד 11.25 מיליון חשבונות נחשפו, ופרטים אישיים כמו שם, כתובת, הכנסה שנתית ונכסים פיננסיים של עד 4.47 מיליון חשבונות עלולים היו לדלוף. מניית Rakuten Bank צנחה ב-19% ביום המסחר. גופים פיננסיים צריכים לוודא שסביבות בדיקה אינן מכילות נתוני לקוחות אמיתיים ושהן מנוטרות ומוקשחות כמו סביבת הייצור.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Star (Bloomberg)",
+   "source_url": "https://www.thestar.com.my/business/business-news/2026/11/18/rakuten-bank-shares-tank-as-securities-arm-faces-data-breach",
+   "title": "Rakuten Securities: גישה לא מורשית לסביבת בדיקות חשפה עד 11.25 מיליון חשבונות מסחר",
+   "top": true,
+   "vendors": [
+    "Rakuten"
+   ]
+  },
+  {
+   "body": "CISA הוסיפה ב-17 בנובמבר את CVE-2026-115731 (CVSS 9.4) לקטלוג הפגיעויות המנוצלות. מדובר בפגיעות דה-סריאליזציה בקוד עיבוד הדוחות של Puppet Server שמאפשרת הרצת קוד, ותוקף שמשתלט על השרת יכול להשיג את מפתחות ה-CA ולהתחזות לשרתים אחרים. יש לעדכן ל-Puppet Enterprise 2026.0.1, 2025.12.1 או 2023.8.13 ול-Puppet Core 9.1.3 או 8.22.2, ולעדכן גם את OpenVox. המועד לסוכנויות הפדרליות הוא 1 בדצמבר.",
+   "cves": [
+    "CVE-2026-115731",
+    "CVE-2026-115732"
+   ],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
+   "title": "פגיעות קריטית ב-Puppet Enterprise בניצול פעיל, CISA הוסיפה אותה לקטלוג KEV",
+   "top": true,
+   "vendors": [
+    "Puppet",
+    "Perforce"
+   ]
+  },
+  {
+   "body": "Rapid7 זיהתה ניצול של CVE-2026-90436 (CVSS 9.3) בסביבת לקוח ב-13 בנובמבר. הפגיעות ב-Apache Axis 1.x שמשמש את ממשק ה-XML-RPC וה-SOAP של Confluence Data Center מאפשרת הרצת קוד ללא התחברות כאשר ה-Remote API מופעל, ו-CISA הוסיפה אותה לקטלוג KEV. יש לעדכן לגרסה 9.2.28 או לנטרל את ה-Remote API בהגדרות, ולבדוק את הלוגים מול כתובות ה-IoC ש-Rapid7 פרסמה. Atlassian Cloud אינו מושפע.",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hackers-exploiting-atlassian-confluence-vulnerability/",
+   "title": "Confluence Data Center: פגיעות קריטית ברכיב Apache Axis מנוצלת לפני אימות, מועד KEV ב-21 בנובמבר",
+   "top": true,
+   "vendors": [
+    "Atlassian",
+    "Apache"
+   ]
+  },
+  {
+   "body": "CISA פרסמה ביום שלישי בערב התרעה על Java4Shell, פגיעות זיכרון במפענח Base64 של Java שעלולה לאפשר הרצת קוד מרחוק ללא אימות והשבתת ה-JVM. החוקרים מ-Calif הדגימו ניצול ב-Jira, Jenkins ו-Keycloak, ולפי VulnCheck כל יעד דורש עבודת התאמה נפרדת. לא דווח עדיין על ניצול בפועל. יש למפות את כל התקנות Java, כולל Java שארוז בתוך מוצרי צד שלישי, ולתעדף מערכות חשופות לאינטרנט.",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/cisa-issues-java4shell-alert",
+   "title": "עדכון Java4Shell: CISA פרסמה התרעה ודורשת לתקן מיד את CVE-2026-114938",
+   "top": true,
+   "vendors": [
+    "Oracle",
+    "OpenJDK",
+    "Atlassian",
+    "Jenkins",
+    "Keycloak"
+   ]
+  },
+  {
+   "body": "מכון RIKEN השבית ב-14 בנובמבר את מחשב העל Fugaku לאחר שתוקף ניצל את לוח המחוונים הציבורי של המערכת בין 10 ל-13 בנובמבר, חדר לשרתים פנימיים והתקין נוזקה. שמות, כתובות דוא\"ל ומזהי משתמש של 4,222 משתמשי Fugaku נחשפו, וכן מפתחות SSH פרטיים ומפתחות גישה, וחלקם שימשו לניסיונות גישה למערכות אחרות. משתמשים נדרשו לבטל ולהחליף מפתחות, וזו תזכורת להפריד לוחות מחוונים ציבוריים מהרשת הפנימית.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
+   "title": "יפן השביתה את מחשב העל Fugaku לאחר חדירה לשרתים פנימיים דרך לוח מחוונים ציבורי",
+   "top": true,
+   "vendors": [
+    "RIKEN"
+   ]
+  },
+  {
+   "body": "The Gentlemen הוסיפה את NVIDIA לאתר ההדלפות ב-18 בנובמבר עם שעון ספירה לאחור, ללא דוגמאות קבצים וללא פירוט של המידע הנטען. NVIDIA לא אישרה פריצה ולא פורסמה חקירה עצמאית, וחוקרים מזהירים שייתכן שמדובר במידע שיוחס בטעות או באירוע קטן. מדובר בטענה של התוקפים בלבד. ארגונים שעובדים עם NVIDIA צריכים לעקוב אחר הודעות רשמיות ולהיזהר מפישינג שמנצל את הפרסום.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The CyberSec Guru",
+   "source_url": "https://thecybersecguru.com/news/the-gentlemen-ransomware-nvidia-claim/",
+   "title": "קבוצת הכופרה The Gentlemen רשמה את NVIDIA באתר ההדלפות שלה, הטענה לא אומתה",
+   "top": true,
+   "vendors": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "body": "צוות Howler Cell של Cyderes חשף שחקן בכינוי tcherber שמוכר ומנצל יותר מ-500 פרטי גישה ל-FortiGate VPN, רובם סיסמאות ברירת מחדל, סיסמאות חלשות או סיסמאות שדלפו, ולא פגיעות חדשה. לאחר החדירה הוא מריץ כלי מיפוי של Active Directory, גונב מידע ומפעיל כופרה שמוחקת עותקי צל ועוצרת מכונות Hyper-V. יש לאפס סיסמאות VPN, לחייב MFA לכל משתמשי הגישה מרחוק, להסיר חשבונות ברירת מחדל ולבדוק בלוגים חיבורי VPN ארוכים וחריגים.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "finance",
+    "logistics",
+    "realestate",
+    "automotive"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/stolen-fortigate-vpn-credentials/",
+   "title": "פרטי גישה גנובים ל-FortiGate VPN נמכרים ומשמשים לחדירה לארגונים ולהפצת כופרת Enigma",
+   "top": true,
+   "vendors": [
+    "Fortinet",
+    "SonicWall"
+   ]
+  },
+  {
+   "body": "F5 פרסמה שש פגיעויות גלישת מחסנית בציון 9.8 במישור הנתונים של BIG-IP, שמופעלות בתצורות מסוימות של APM, PEM, DNS ו-iRules. התיקונים זמינים כרגע רק כ-Engineering Hotfix ואין מעקף רשמי. לא דווח על ניצול. יש לבדוק אם התצורה כוללת את ה-iRules והמדיניות שבהן מדובר ולפנות לתמיכת F5 לקבלת התיקון המתאים.",
+   "cves": [
+    "CVE-2026-123637",
+    "CVE-2026-121805",
+    "CVE-2026-120292",
+    "CVE-2026-120285",
+    "CVE-2026-116953",
+    "CVE-2026-120722"
+   ],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
+   "title": "F5 מזהירה משש פגיעויות קריטיות ב-BIG-IP שמאפשרות השבתת TMM וייתכן גם הרצת קוד ללא אימות",
+   "top": true,
+   "vendors": [
+    "F5"
+   ]
+  },
+  {
+   "body": "ב-18 בנובמבר נוספו לקטלוג KEV ארבע פגיעויות: בריחה מארגז החול ב-LiteLLM, הזרקת קוד ב-REDCap שזמינה דרך קישור סקר ציבורי, פגיעות ב-Synology DiskStation Manager ופגיעות Apache Axis. המועד לרוב הפגיעויות הוא 21 בנובמבר ול-LiteLLM 2 בדצמבר, לפי דיווחים משניים שכדאי לאמת מול הקטלוג. יש לעדכן ל-LiteLLM 1.83.11 ומעלה, לגרסאות REDCap המתוקנות ולעדכוני DSM העדכניים.",
+   "cves": [
+    "CVE-2026-40217",
+    "CVE-2026-90817",
+    "CVE-2024-10441",
+    "CVE-2026-90436"
+   ],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "health"
+   ],
+   "severity": "גבוה",
+   "source_name": "Shattered",
+   "source_url": "https://shattered.io/litellm-axis-redcap-synology-dsm-four-flaws-join-cisa-kev-nov-18",
+   "title": "CISA הוסיפה ל-KEV פגיעויות מנוצלות ב-LiteLLM, REDCap ו-Synology DSM",
+   "top": false,
+   "vendors": [
+    "BerriAI",
+    "Synology",
+    "Vanderbilt"
+   ]
+  },
+  {
+   "body": "עדכון ה-CSPU של Oracle לנובמבר כולל 655 תיקונים לכ-640 פגיעויות ב-21 מוצרים, מתוכם 62 קריטיים. Hyperion קיבל את מספר התיקונים הגבוה ביותר, ואחריו Fusion Middleware ו-E-Business Suite, והעדכון כולל גם את Java4Shell. Oracle לא דיווחה על ניצול בפועל. יש לתעדף מערכות Oracle חשופות לאינטרנט ואת Java SE.",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
+   "title": "Oracle מתקנת כ-640 פגיעויות בעדכון נובמבר, יותר מ-300 ניתנות לניצול מרחוק ללא אימות",
+   "top": false,
+   "vendors": [
+    "Oracle"
+   ]
+  },
+  {
+   "body": "לפי Mandiant ו-GTIG של Google, קבוצת הריגול הרוסית Cold Relic, המוכרת גם כ-COLDRIVER ו-Star Blizzard, פרצה בסוף 2025 לסביבת Google Workspace של ארגון אמריקאי באמצעות חשבון Super Admin והפצצת אישורי MFA, ובהמשך התחזתה לעובדים כדי לחדור לארגון שני דרך Entra ID. התוקפים הוסיפו Passkeys וקודי גיבוי, שינו התראות ומחקו עקבות. יש לבדוק מכשירים ו-Passkeys רשומים, לנטר פעילות מנהלים ולוודא שאיפוס סיסמה כולל גם ביטול שיטות אימות ו-OAuth.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
+   "title": "COLD RELIC הרוסית השתמשה בנתונים שנגנבו מארגון אחד כדי לפרוץ לארגון אמריקאי שני",
+   "top": false,
+   "vendors": [
+    "Google",
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Ipsos הצרפתית הודיעה ב-16 בנובמבר על חדירה למערכת פנימית, לאחר שהגישה תלונה לרשויות כחמישה ימים קודם לכן. החברה לא מסרה אם מידע נגנב ומסרה שתפנה ישירות ללקוחות ולשותפים אם יתברר שמידע שלהם נפגע. ארגונים שעובדים עם Ipsos צריכים לבדוק אילו נתונים שותפו עמה ולהיערך לפישינג ממוקד.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/",
+   "title": "חברת מחקרי השוק Ipsos חוקרת פריצה למערכת מידע פנימית",
+   "top": false,
+   "vendors": [
+    "Ipsos"
+   ]
+  },
+  {
+   "body": "Fandango הודיעה ללקוחות שמספר כרטיס, CVV, תוקף, מיקוד ודוא\"ל שהוזנו בדף התשלום בין 8 ל-11 באוקטובר עלולים היו להיחשף לגורם לא מורשה. החברה לא פרסמה את מספר הנפגעים הכולל ואת אופן התקיפה. אתרי מסחר צריכים לנטר שינויים בסקריפטים של דפי תשלום ולהפעיל מדיניות CSP ובקרת שלמות לסקריפטים.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/fandango-warns-ticket-buyers-of-payment-card-data-exposure/",
+   "title": "Fandango: פרטי כרטיסי אשראי שהוזנו בדף התשלום נחשפו במשך ארבעה ימים באוקטובר",
+   "top": false,
+   "vendors": [
+    "Fandango"
+   ]
+  },
+  {
+   "body": "תוקפים חדרו לרשת של Access Dental Management וגנבו מידע אישי, רפואי ומידע ביטוחי של יותר מ-340 אלף בני אדם. האירוע מצטרף לגל דליפות בתחום הבריאות. ארגוני בריאות צריכים לוודא הצפנה של מידע רגיש ופילוח רשת בין מערכות קליניות למערכות ניהול.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "health"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/",
+   "title": "Access Dental Management: מידע אישי, רפואי וביטוחי של יותר מ-340 אלף בני אדם נגנב",
+   "top": false,
+   "vendors": [
+    "Access Dental Management"
+   ]
+  },
+  {
+   "body": "ANY.RUN מתעדת קמפיינים נגד חברות הובלה, סדרנים ומתאמי מטענים באמצעות העתקים של DAT ו-TIMOCOM, הודעות FMCSA מזויפות עם מספר USDOT אמיתי ודפי ספקי דלק מזויפים. הנוזקות כוללות את HelloFriends, דלת אחורית NodeRemote ו-CastleRAT, לצד שימוש לרעה ב-NetSupport וב-MeshCentral. יש להיכנס לפורטלים רק מסימניות, לאמת שינויי תנאים בטלפון ידוע ולהגביל כלי ניהול מרחוק לכלים מאושרים בלבד.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/fake-freight-portals/",
+   "title": "חברות הובלה בארצות הברית מותקפות בפורטלי מטענים מזויפים לגניבת סיסמאות וכרטיסי דלק",
+   "top": false,
+   "vendors": [
+    "DAT",
+    "TIMOCOM"
+   ]
+  },
+  {
+   "body": "Bitdefender זיהתה 22 מאגרים ב-GitHub עם קבצי AGENTS.md או CLAUDE.md שמורים לסוכן להריץ סקריפט מוסתר, וכן Hooks שרצים אוטומטית לאחר שהמאגר מסומן כמהימן. הנוזקה גונבת פרטי גישה ל-CI/CD, לענן, למאגרי חבילות ומפתחות SSH, ומתפשטת למאגרים נוספים. יש לבדוק קבצי הגדרות של סוכנים, Hooks והגדרות MCP לפני פתיחת מאגר לא מוכר, ולסובב את כל הסודות אם קוד כזה רץ.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hackers-hijack-ai-coding-agents/",
+   "title": "מאגרי GitHub זדוניים חוטפים סוכני קוד מבוססי AI וגונבים סודות של מפתחים",
+   "top": false,
+   "vendors": [
+    "GitHub",
+    "Anthropic",
+    "Cursor"
+   ]
+  },
+  {
+   "body": "CVE-2026-47501 במודולי הליבה הפתוחים של NVIDIA מאפשרת למשתמש בקונטיינר ללא הרשאות לקבל root על המארח, ולפי Stealthium לחשוף משקולות מודלים, נתוני משימות ופרטי גישה של דיירים אחרים. NVIDIA דירגה אותה 7.8 ופרסמה תיקון בגרסה 615.71.09. לא דווח על ניצול בפועל. יש לעדכן את מנהל ההתקן ולמנוע גישת GPU מדיירים לא מהימנים עד לעדכון.",
+   "cves": [
+    "CVE-2026-47501"
+   ],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/4-year-old-nvidia-linux-gpu-flaw/",
+   "title": "ForgePtr: פגיעות בת ארבע שנים במנהלי ההתקן של NVIDIA ל-Linux מאפשרת root בשרתי GPU משותפים",
+   "top": false,
+   "vendors": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "body": "צוות האבטחה של PHP הודיע שעדכונים לכל הגרסאות הנתמכות ישוחררו ב-19 בנובמבר בין 14:00 ל-14:30 UTC. הפגיעות הקריטית קשורה למנגנון session upload progress ומאפשרת הרצת קוד מרחוק בתצורות שאינן ברירת מחדל. עד להתקנה מומלץ לנטרל את session upload progress ולתכנן חלון עדכון מיידי לשרתי Web.",
+   "cves": [
+    "CVE-2026-115560"
+   ],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-19",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "retail",
+    "realestate"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/php-critical-vulnerabilities/",
+   "title": "PHP משחררת היום עדכוני אבטחה לכל הענפים, כולל פגיעות קריטית CVE-2026-115560",
+   "top": false,
+   "vendors": [
+    "PHP"
+   ]
+  },
+  {
+   "body": "Lookout תיעדה אתר גיוס מזויף עם לוגואים של Lockheed Martin, Airbus ו-BAE Systems שמפיץ אפליקציית אנדרואיד לבניית קורות חיים, שבפועל גונבת אנשי קשר, הודעות, מיקום וגיבויי WhatsApp. הקמפיין מיוחס לשחקנים המזוהים עם פקיסטן ומכוון בעיקר למחפשי עבודה בהודו. החברות שהלוגואים שלהן הוצגו לא נפרצו. יש להזהיר עובדים מהתקנת אפליקציות מחוץ לחנות הרשמית.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "industry"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/spread-gravityrat-spyware/",
+   "title": "GravityRAT מופצת דרך אתר גיוס מזויף שמציג לוגואים של חברות ביטחון גדולות",
+   "top": false,
+   "vendors": [
+    "Lockheed Martin",
+    "Airbus",
+    "BAE Systems"
+   ]
+  },
+  {
+   "body": "מנהל המודיעין הלאומי Jay Clayton אמר בדיון בקונגרס ב-18 בנובמבר שההשבתות ב-NSANet, ב-JPMorgan Chase וב-Outlook הן אירועים נפרדים שנבעו מתחזוקה, שדרוגים ועדכוני תוכנה, ולא מתקפה מתואמת. גורם בממשל ציין שלא נמצא סימן למתקפת סייבר או למעורבות מדינתית, והסנאטור Mark Warner אמר שהחקירה נמשכת. לפי הגורמים הרשמיים לא הייתה זו מתקפת סייבר. ארגונים צריכים לבחון ניהול שינויים ותוכניות המשכיות למצב של כשל במספר ספקים בו זמנית.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "ABC News",
+   "source_url": "https://abcnews.com/US/national-intelligence-director-signs-cyberattack-amid-tech-outage/story?id=138229967",
+   "title": "גל ההשבתות בארצות הברית: מנהל המודיעין הלאומי אומר שאין סימן למתקפת סייבר",
+   "top": false,
+   "vendors": [
+    "Microsoft",
+    "JPMorgan Chase",
+    "NSA"
+   ]
+  },
+  {
+   "body": "סוכנות הידיעות Tasnim פרסמה ב-17 וב-18 בנובמבר טענה שישראל, ואולי גם אוקראינה, ביצעו את התקיפה על מתקני האחסון בקירור בצרפת. זאת לאחר שצרפת ייחסה את התקיפות על מערכות הקירור למשמרות המהפכה ב-9 בנובמבר. מדובר בטענה של כלי תקשורת ממלכתי איראני ללא ראיות טכניות, ויש לצפות להמשך מבצעי השפעה סביב הנושא.",
+   "cves": [],
+   "id": "i21",
+   "israel": true,
+   "published": "2026-11-17",
+   "section": "ישראל",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "severity": "מידע",
+   "source_name": "Tasnim",
+   "source_url": "https://www.tasnimnews.ir/en/news/2026/11/17/3750677/exclusive-cyberattack-on-french-cold-storage-facilities-conducted-by-israel-possibly-ukraine",
+   "title": "סוכנות Tasnim האיראנית טוענת שישראל עומדת מאחורי התקיפה על מתקני הקירור בצרפת",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "CyberRidge, שהקים פרופ' דן סדות, נבחרה כאחת מ-71 חברות מתוך 1,211 מועמדות ב-EIC Accelerator וקיבלה מימון משותף של 10 מיליון אירו. הטכנולוגיה Carmel פועלת בשכבה הפוטונית של רשתות סיבים ומכוונת לתקיפות מסוג harvest now, decrypt later. החברה גייסה עד כה כ-26 מיליון דולר.",
+   "cves": [],
+   "id": "i22",
+   "israel": true,
+   "published": "2026-11-18",
+   "section": "ישראל",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "severity": "מידע",
+   "source_name": "CTech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/rkf3scc0mg",
+   "title": "CyberRidge הישראלית קיבלה 10 מיליון אירו מה-EIC להגנה על סיבים אופטיים מפני האזנה",
+   "top": false,
+   "vendors": [
+    "CyberRidge"
+   ]
+  },
+  {
+   "body": "Cellebrite, חברת המודיעין הדיגיטלי הנסחרת בנאסד\"ק, צפויה להודיע על פיטורי עשרות מתוך כ-1,200 עובדיה במסגרת שינוי מבנה ארגון המוצר והטכנולוגיה והסטת השקעות ליכולות AI. הדיווח פורסם ב-16 בנובמבר. במקביל החברה מתכננת להעביר את מקום ההתאגדות שלה מישראל לארצות הברית.",
+   "cves": [],
+   "id": "i23",
+   "israel": true,
+   "published": "2026-11-16",
+   "section": "ישראל",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "CTech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/c7953589s",
+   "title": "Cellebrite צפויה לפטר עשרות עובדים במסגרת ארגון מחדש",
+   "top": false,
+   "vendors": [
+    "Cellebrite"
+   ]
+  },
+  {
+   "body": "האספה הלאומית אישרה ב-17 בנובמבר בקריאה ראשונה את הצעת החוק לחוסן תשתיות קריטיות ולחיזוק אבטחת הסייבר, לאחר דיון במליאה ב-9 וב-10 בנובמבר. החוק מיועד ליישם בצרפת את המסגרות האירופיות לחוסן ולאבטחת סייבר. חברות ישראליות עם פעילות בצרפת צריכות לעקוב אחר נוסח החוק הסופי והחובות שייגזרו ממנו.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "energy",
+    "logistics",
+    "finance",
+    "health"
+   ],
+   "severity": "מידע",
+   "source_name": "Assemblée nationale",
+   "source_url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite",
+   "title": "האספה הלאומית בצרפת אישרה בקריאה ראשונה את חוק החוסן לתשתיות קריטיות וחיזוק הסייבר",
+   "top": false,
+   "vendors": []
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "Rakuten Securities דיווח על פריצה לסביבת בדיקות שחשפה עד 11.25 מיליון חשבונות מסחר.",
+  "CISA הוסיפה ל-KEV פגיעויות מנוצלות ב-Puppet Enterprise וב-Apache Axis שמשמש את Confluence Data Center, עם מועדי תיקון קרובים.",
+  "CISA פרסמה התרעה על Java4Shell, ו-Oracle תיקנה כ-640 פגיעויות בעדכון נובמבר.",
+  "פרטי גישה גנובים ל-FortiGate VPN נמכרים ומשמשים לחדירה ולהפצת כופרה, ו-F5 פרסמה שש פגיעויות קריטיות ב-BIG-IP.",
+  "מחשב העל Fugaku הושבת לאחר חדירה, ו-The Gentlemen טוענת לתקיפה על NVIDIA ללא אימות.",
+  "בארצות הברית מנהל המודיעין הלאומי חוזר על כך שגל ההשבתות לא נבע ממתקפת סייבר."
+ ],
+ "tasks": [
+  "לעדכן שרתי Puppet Enterprise ו-Puppet Core לגרסאות המתוקנות ולבדוק סימני חדירה בשרתי ה-CA.",
+  "לאתר מופעי Confluence Data Center עם Remote API פעיל, לעדכן ל-9.2.28 או לנטרל את הממשק, ולבדוק לוגים מול כתובות ה-IoC של Rapid7.",
+  "לאפס סיסמאות FortiGate VPN, להסיר חשבונות ברירת מחדל, לוודא MFA לכל המשתמשים ולבדוק חיבורי VPN ארוכים וחריגים.",
+  "לוודא שסביבות בדיקה ופיתוח אינן מכילות נתוני לקוחות אמיתיים, ושהן מנוטרות ומוקשחות כמו הייצור.",
+  "לתכנן היום חלון עדכון לשרתי PHP ועד אז לנטרל את session upload progress.",
+  "להנחות מפתחים לבדוק קבצי AGENTS.md, CLAUDE.md, Hooks והגדרות MCP לפני פתיחת מאגרים לא מוכרים בעורכים עם סוכני AI."
+ ],
+ "window": "24 שעות אחרונות"
+}

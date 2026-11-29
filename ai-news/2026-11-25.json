@@ -1,0 +1,704 @@
+{
+ "date": "2026-11-25",
+ "deadlines": [
+  {
+   "date": "2026-11-26",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+   "title": "מועד CISA לסוכנויות פדרליות לתיקון N-able Mail Assure ו-MONAI Label שנוספו ל-KEV"
+  }
+ ],
+ "generated_at": "2026-11-25T04:50:00Z",
+ "headline": {
+  "body": "ה-New York Times דיווח על חדירה לרשת לא מסווגת של ה-CIA ומשרד מנהל המודיעין הלאומי המשמשת לניתוח מידע גלוי, ולפי גורמים רשמיים לא נפגע מידע מסווג. במקביל GreyNoise חשפה קמפיין בסיוע AI שפרץ לשרתי Security Management של Check Point בעשרות ארגונים, ו-Microsoft סגרה פגם ב-Azure API Management שנוצל לגניבת סודות.",
+  "source_name": "Cyber Security News",
+  "source_url": "https://cybersecuritynews.com/cia-and-odni-suffer-cyberattack",
+  "title": "פריצה לרשת המודיעין הגלוי של ה-CIA ו-ODNI, ובמקביל קמפיין AI פרץ לשרתי הניהול של Check Point ב-22 ארגונים"
+ },
+ "items": [
+  {
+   "body": "לפי דיווח ה-New York Times, תוקפים חדרו לרשת משותפת של ה-CIA ומשרד מנהל המודיעין הלאומי המשמשת לניתוח מידע ממקורות גלויים, כולל רשתות חברתיות, תצלומי לוויין מסחריים ונתוני סוחרי מידע. גורמים רשמיים מסרו שלא נפגע מידע מסווג ושהתקלה טופלה, אך היקף החשיפה, שיטת החדירה וזהות התוקפים לא פורסמו. האירוע מצטרף לחקירת הפריצה המדווחת למאגר NCIC של ה-FBI, ומדגיש שמערכות לא מסווגות המרכזות מידע רגיש מצריכות בקרה ברמה של מערכות ליבה.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-25",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/cia-and-odni-suffer-cyberattack",
+   "title": "פריצה לרשת מודיעין גלוי לא מסווגת של ה-CIA ו-ODNI",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "GreyNoise מדווחת על שחקן בשם GT13 שניצל בין השאר את CVE-2026-16232 לעקיפת אימות ב-SmartConsole, העתיק את מסד נתוני חומות האש ואת רשות האישורים הפנימית וניסה להסיר מדיניות אבטחה, בארגוני פיננסים, אנרגיה, תחבורה וממשל. בקמפיין נוצלו גם פגיעויות ב-Citrix NetScaler, Ivanti, Windows Netlogon ו-Rejetto HFS, והחוקרים מעריכים שנעשה שימוש בסוכני AI. יש לעדכן את SmartConsole ושרתי הניהול, להגביל גישה לשרתי הניהול לכתובות מורשות בלבד ולחפש מפתחות SSH, אישורים ושינויי מדיניות לא מוכרים.",
+   "cves": [
+    "CVE-2026-16232",
+    "CVE-2026-61500",
+    "CVE-2025-5777",
+    "CVE-2024-21893",
+    "CVE-2026-41089"
+   ],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [
+    "finance",
+    "logistics",
+    "energy",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cybersecurity Dive",
+   "source_url": "https://www.cybersecuritydive.com/news/ai-enabled-campaign-targets-check-point-security-management-servers/875622/",
+   "title": "קמפיין בסיוע AI פרץ לשרתי Security Management של Check Point ב-22 ארגונים לפחות",
+   "top": true,
+   "vendors": [
+    "Check Point",
+    "Citrix",
+    "Ivanti",
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Microsoft סגרה ב-19 בנובמבר נתיב גישה בשכבות הישנות של Azure API Management שאפשר גישה לטוקנים, סיסמאות ומידע רגיש שנשמרו בשירות. רשות הביטחון הלאומית של נורווגיה מסרה שארגונים בכמה מגזרים בנורווגיה ובעולם נפגעו, ו-Microsoft פרסמה הנחיות לזיהוי ולהחלפת אישורים חשופים. ארגונים המשתמשים ב-APIM בתשתית Azure צריכים להחליף כל סוד השמור ישירות בשירות, להעביר סודות ל-Azure Key Vault ולבדוק לוגים לשימוש חריג.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "energy",
+    "tech",
+    "finance"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/norway-microsoft-cyberattack-equinor",
+   "title": "פגם ב-Azure API Management נוצל לגניבת סודות, Equinor ו-Skagerak Energi בנורווגיה נפגעו",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Broadcom תיקנה 23 פגיעויות במוצרי VMware, ובהן CVE-2026-123903 בדירוג 9.8 ב-VMware Directory Service המאפשרת לתוקף עם גישת רשת ל-vCenter לעקוף אימות. לפי Broadcom אין עדות לניצול הפגיעות החדשה, אך ימים קודם לכן תוקנה CVE-2026-123890 הדומה שנוצלה כ-zero-day על ידי קבוצת הריגול Armory Castle המקושרת לסין. יש לעדכן ל-vCenter 8.0 U3m או לגרסאות VCF המתוקנות ולוודא שממשק vCenter אינו חשוף לרשתות לא מהימנות.",
+   "cves": [
+    "CVE-2026-123903",
+    "CVE-2026-123904",
+    "CVE-2026-123890"
+   ],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+   "title": "VMware vCenter: עקיפת אימות קריטית נוספת CVE-2026-123903 ימים אחרי ניצול zero-day",
+   "top": true,
+   "vendors": [
+    "VMware",
+    "Broadcom"
+   ]
+  },
+  {
+   "body": "ארבע הפגיעויות נוצלו בפועל, כולל קוד מפתח קשיח ב-Cisco Expressway שאפשר הרצת פקודות root ותנועה רוחבית בארגון ברוסיה, והזרקת JNDI ב-SAP NetWeaver Enterprise Portal שנוצלה בהתקפות ממוקדות. קבוצת Armory Castle שילבה את פגיעות vCenter עם CVE-2026-102764 ב-BeyondTrust Remote Support להתקנת דלתות אחוריות. יש להתקין את העדכונים, כולל SAP Security Note 3660969 ו-BeyondTrust, ולבצע ציד איומים בשרתי Expressway ו-vCenter.",
+   "cves": [
+    "CVE-2026-123890",
+    "CVE-2025-42884",
+    "CVE-2026-76466",
+    "CVE-2026-129448",
+    "CVE-2026-102764"
+   ],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+   "title": "CISA הוסיפה ל-KEV פגיעויות מנוצלות ב-vCenter, SAP NetWeaver, Cisco Expressway ו-Apache Roller",
+   "top": true,
+   "vendors": [
+    "VMware",
+    "SAP",
+    "Cisco",
+    "Apache",
+    "BeyondTrust"
+   ]
+  },
+  {
+   "body": "Okta מקשרת את האשכול O-UNC-053 לאתר דליפות חדש שבו פורסם מידע של קורבנות, אחרי שאתר ShinyHunters ירד בספטמבר. הקבוצה מתקשרת לעובדים, משכנעת אותם להזין פרטים בדפי דיוג ולאשר בקשות MFA, ומאז אוקטובר משתמשת בדומיינים בנושא משפטי כמו legal-target.com כדי לגשת לאפליקציות SaaS ולסחוט ארגונים. ערכת הדיוג אינה עוקפת passkeys ו-FastPass, ולכן כדאי לעבור לאימות עמיד לדיוג ולהדריך את מוקד התמיכה לגבי שיחות התחזות. האותנטיות של המידע באתר לא אומתה.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "finance",
+    "health",
+    "retail",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
+   "title": "Okta: קבוצת הדיוג הקולי המקושרת ל-ShinyHunters פועלת דרך אתר דליפות חדש בשם INCEPTION",
+   "top": true,
+   "vendors": [
+    "Okta"
+   ]
+  },
+  {
+   "body": "ב-17 בנובמבר, במשך כ-21 שעות, תוקפים השתמשו באישורים שדלפו כדי לפעול כמשתמשים לגיטימיים בארגוני לקוחות, ליצור pods ולקרוא Secrets, טוקני API וטוקני רענון. Rackspace ביטלה טוקנים, החליפה מפתחות והשביתה זמנית את קונסולת הניהול. לקוחות צריכים להנפיק מחדש טוקנים, להחליף כל סוד שנשמר באשכולות ולבדוק מה-17 בנובמבר ואילך שימוש באישורים אלה במסדי נתונים, רישומי קונטיינרים ומאגרי Git.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+   "title": "Rackspace Spot: אישורים שדלפו אפשרו לתוקפים לקרוא Kubernetes Secrets של לקוחות",
+   "top": true,
+   "vendors": [
+    "Rackspace",
+    "Kubernetes"
+   ]
+  },
+  {
+   "body": "התוקף השתמש באישור פיתוח גנוב, שינה תהליכים אוטומטיים בשלושה מאגרי קוד, הגיע לסביבת הייצור והוריד קובץ עם כתובות דוא\"ל וסיסמאות בגיבוב SHA-1 ממולח של משתמשים ותיקים. נגנבו גם טוקני API ו-Slack של מיעוט קטן מהמשתמשים, ודרך תוסף Outlook נחשפו נתוני כותרות דוא\"ל. ארגונים המשתמשים ב-Todoist צריכים לבטל ולהנפיק מחדש טוקני API, לנתק אינטגרציות ולהחליף כל סוד שנשמר במשימות או בהערות.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "CXO Digital Pulse",
+   "source_url": "https://www.cxodigitalpulse.com/todoist-discloses-breach-affecting-user-records-and-connected-accounts/",
+   "title": "Todoist: אישור פיתוח גנוב הוביל לגניבת רשומות של כ-6% מהמשתמשים וטוקני אינטגרציה",
+   "top": false,
+   "vendors": [
+    "Todoist",
+    "Slack",
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "קבוצת הכופרה פרסמה באתר הדליפות שלה את שלוש חברות שירותי ה-IT ההודיות עם דוגמאות למסמכים, טענות שלא אומתו. Persistent מסרה שהאירוע קשור למשרד עורכי דין אמריקאי שטיפל בענייני הגירה של עובדיה ושמערכותיה תקינות, ו-LTTS מסרה שמערכותיה מאובטחות וכי היא בודקת את הדיווחים. ארגונים הנעזרים בספקים אלה לפיתוח או לתפעול צריכים לבקש מהם עדכון רשמי ולבחון אילו חוזים ונתונים משותפים עלולים להיחשף.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/ransomware/inc-ransom-persistent-systems-ltts-cybage-leak-site-claims/",
+   "title": "INC Ransom טוענת לגניבת מידע מ-Persistent Systems, L&T Technology Services ו-Cybage",
+   "top": false,
+   "vendors": [
+    "Persistent Systems",
+    "L&T Technology Services",
+    "Cybage"
+   ]
+  },
+  {
+   "body": "לפי Check Point, הקבוצה המזוהה עם משרד המודיעין האיראני וכנראה מורכבת ממפעילי MuddyWater לשעבר, תוקפת תקשורת, תעופה ותשתיות בקפריסין, כולל פיתיון לחברת תעופה הטסה בין קפריסין לישראל, וגופי בריאות בסעודיה. היא משתמשת בדמויות מזויפות שנוצרו ב-AI בקורות חיים, ב-KuboShell הנשלטת דרך רשת IPFS, ובכלי ניהול מרחוק כמו MeshCentral ו-N-able RMM. מומלץ לחסום תעבורת IPFS ו-Pinata במידת האפשר ולנטר התקנות לא מורשות של כלי RMM.",
+   "cves": [],
+   "id": "i10",
+   "israel": true,
+   "published": "2026-11-24",
+   "section": "איומים",
+   "sectors": [
+    "health",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
+   "title": "Check Point חושפת את Volant Manticore האיראנית ואת הדלת האחורית KuboShell מבוססת IPFS",
+   "top": false,
+   "vendors": [
+    "Check Point",
+    "N-able"
+   ]
+  },
+  {
+   "body": "לפי דיווח שמצוטט ב-Israel Hayom, גורמים אמריקאים מונים עד 50 מתקפות על מכליות נפט, גז וכימיקלים, חלקן לוו באיומי פצצה ובמכתב כופר, ומשמר החופים שלח צוותי סייבר לארבע ספינות לפחות. נבדקת מעורבות איראן ואף רוסיה, אך גורם בממשל מסר שלא נמצאה ראיה למעורבות איראנית. לפי הדיווחים התוקפים מנצלים פגם בנתבי Fortinet, ולכן חברות ספנות ולוגיסטיקה צריכות לוודא שמכשירי FortiGate על כלי שיט ובאתרים מעודכנים ואינם חשופים לאינטרנט.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "איומים",
+   "sectors": [
+    "logistics",
+    "energy"
+   ],
+   "severity": "גבוה",
+   "source_name": "Israel Hayom",
+   "source_url": "https://www.israelhayom.com/2026/11/24/us-iran-cyberattacks-tankers-probe",
+   "title": "ארה\"ב חוקרת עשרות מתקפות סייבר על מכליות דלק וגז, חשד לניצול נתבי Fortinet",
+   "top": true,
+   "vendors": [
+    "Fortinet"
+   ]
+  },
+  {
+   "body": "החברה האוסטרלית דיווחה לבורסה כי האירוע פגע במערכת התפעול של פרויקט Lance בוויומינג וישפיע זמנית על הפעילות, בעוד מערכות הניהול בארה\"ב ובאוסטרליה לא נפגעו. החברה לא פירטה אילו מערכות טכניות נפגעו ואם הייצור נעצר. האירוע מזכיר את הצורך בהפרדה בין רשתות IT ל-OT ובתוכנית המשכיות עסקית למערכות תפעול.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+   "title": "Peninsula Energy עצרה מסחר במניה אחרי אירוע סייבר במכרה אורניום בוויומינג",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "יצרנית טורבינות הרוח דיווחה לבורסות בהודו על אירוע סייבר, הפעילה נהלי תגובה ודיווחה ל-CERT-In. החברה לא מסרה כיצד החל האירוע, אילו מערכות נפגעו ואם נגנב מידע, ולא התייחסה במפורש לבקרות הטורבינות. אף קבוצה לא לקחה אחריות.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/suzlon-energy-cyberattack/",
+   "title": "Suzlon Energy ההודית מדווחת על אירוע סייבר ללא פגיעה ביישומים קריטיים",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "קבוצת הכופרה Qilin פרסמה ב-17 בנובמבר טענה לפריצה לחברה, מהמתווכות הגדולות של הלוואות Fannie Mae ו-Freddie Mac. דובר החברה אישר שזוהתה חדירה, שהופעלה תוכנית תגובה ושהחברה עובדת עם רשויות האכיפה, אך לא פורט איזה מידע נגנב והטענות על היקף הגניבה לא אומתו. חברות נדל\"ן והשקעות העובדות מול מתווכים צריכות להניח שדוחות שכירות, דוחות תפעול ומסמכי לקוחות עלולים להיחשף ולהיערך לניסיונות הונאה.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate",
+    "capital",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "VINnews",
+   "source_url": "https://vinnews.com/2026/11/24/russian-speaking-hacker-group-breaches-meridian-capital-group-raising-concerns-over-client-data/",
+   "title": "Meridian Capital Group, מתווכת מימון נדל\"ן מסחרי בניו יורק, אישרה חדירה אחרי טענת Qilin",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "החברה, המעבדת תשלומים ומנויים עבור חברות תוכנה ומסחר מקוון, זיהתה ב-4 בנובמבר פעילות לא מורשית והחלה ב-20 בנובמבר להודיע ללקוחות. לפי הדיווח נחשפו מספרי כרטיסים, תוקף וקודי CVV, אף שההודעה הרשמית אינה מפרטת את השדות, ומספר הנפגעים לא נמסר. חברות המוכרות דרך Cleverbridge צריכות לברר אם לקוחותיהן נפגעו ולהיערך להודעה ולתמיכה.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "retail",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/cleverbridge-data-breach/",
+   "title": "Cleverbridge: תוקפים העתיקו נתוני כרטיסי אשראי מפלטפורמת המסחר",
+   "top": false,
+   "vendors": [
+    "Cleverbridge"
+   ]
+  },
+  {
+   "body": "רשת האופנה מסרה שמתקפה על ספק שלא נקרא בשמו העניקה לגורמים לא מורשים גישה לחלק מהנתונים הקשורים אליה, ושמערכותיה שלה לא נפגעו. לדבריה המידע בסיכון נמוך ולא נחשף מידע אישי של לקוחות. האירוע מצטרף לשורת פריצות בקמעונאות בבריטניה ומדגיש את הצורך במיפוי נתונים המוחזקים אצל ספקים.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "Claims Journal",
+   "source_url": "https://www.claimsjournal.com/news/national/2026/11/24/341510.htm",
+   "title": "Next הבריטית: ספק מקוון נפגע במתקפת סייבר וגישה לנתונים הקשורים לחברה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "חברת זיהוי הגניבה הספרותית והטקסט שנוצר ב-AI הודיעה ב-23 בנובמבר על פעילות לא מורשית, הפעילה תוכנית תגובה ודיווחה לרשויות. החברה לא מסרה אם נחשף מידע אישי, כמה אנשים עלולים להיפגע ומה שיטת החדירה, ואף קבוצה לא לקחה אחריות. מוסדות המשתמשים בשירות צריכים לבדוק את חיבורי ה-LMS ולהזהיר משתמשים מפני דיוג המתחזה להודעות Turnitin.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/cyber-attacks/turnitin-cyberattack-customer-facing-systems/",
+   "title": "Turnitin מאשרת פעילות לא מורשית במערכות המשרתות לקוחות",
+   "top": false,
+   "vendors": [
+    "Turnitin"
+   ]
+  },
+  {
+   "body": "החברה זיהתה את הפגם ב-20 בנובמבר ותיקנה אותו, אך מספר המכשירים שנפגעו וזהות התוקף אינם ידועים. העדכון לבדו אינו מסיר נוזקה קיימת, ויש להתקין את קושחת האבטחה הייעודית בכל המכשירים. במכשירי KVM יש לבדוק גם את המחשבים המחוברים לתוכנות, חשבונות ומשימות מתוזמנות לא מוכרים.",
+   "cves": [],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/",
+   "title": "GL.iNet: פגם בשירות הניהול בענן GoodCloud נוצל להתקנת נוזקה בנתבים ובמכשירי KVM",
+   "top": false,
+   "vendors": [
+    "GL.iNet"
+   ]
+  },
+  {
+   "body": "הפגיעות ברכיב Variations מאפשרת לדף HTML זדוני להריץ קוד מחוץ ל-sandbox. Google תיקנה אותה בגרסה 158.0.8127.88 ו-89 ולא ציינה ניצול בפועל. יש לוודא עדכון אוטומטי והפעלה מחדש של הדפדפן בכל תחנות הקצה.",
+   "cves": [
+    "CVE-2026-134401"
+   ],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/critical-google-chrome-flaw/",
+   "title": "Google Chrome: פגיעות קריטית CVE-2026-134401 עלולה לאפשר הרצת קוד מחוץ לארגז החול",
+   "top": false,
+   "vendors": [
+    "Google"
+   ]
+  },
+  {
+   "body": "בשרתים המבוססים על ספריית musl, ללא PAM ועם התחברות בסיסמה, תוקף מרוחק יכול להתחבר לחשבונות מסוימים ללא סיסמה תקפה. OpenSSH 10.6p2 וחבילות Alpine המתוקנות זמינות מ-5 בנובמבר. יש לעדכן, להפעיל מחדש את sshd ולשקול ביטול התחברות בסיסמה לטובת מפתחות.",
+   "cves": [
+    "CVE-2026-123158"
+   ],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hackers-bypass-alpine-linux-ssh-authentication/",
+   "title": "SSHole: עקיפת אימות SSH בשרתי Alpine Linux ללא PAM, CVE-2026-123158",
+   "top": false,
+   "vendors": [
+    "OpenSSH",
+    "Alpine Linux"
+   ]
+  },
+  {
+   "body": "Microsoft פרסמה ב-19 בנובמבר פגיעות הרשאה לקויה ב-Microsoft 365 Copilot המאפשרת לתוקף בעל הרשאות נמוכות להסלים הרשאות ברשת ללא פעולת משתמש. הפגיעות תוקנה בצד השרת ולא נדרשת פעולה מצד הלקוחות, ולא דווח על ניצול. מומלץ לבדוק שהרשאות Copilot והגישה לתוכן ארגוני מוגדרות לפי עקרון ההרשאה המינימלית.",
+   "cves": [
+    "CVE-2026-50691"
+   ],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/microsoft-365-copilot-flaw/",
+   "title": "Microsoft 365 Copilot: פגיעות הסלמת הרשאות בדירוג 9.9, CVE-2026-50691",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Core Security פרסמה ב-23 בנובמבר הוכחת היתכנות לפגיעות בדירוג 7.8 ב-Remote Access Service ב-Windows 10, Windows 11 ו-Windows Server, ש-Microsoft תיקנה ב-Patch Tuesday של נובמבר. לא דווח על ניצול בפועל, אך Microsoft העריכה ניצול כסביר. יש לוודא שעדכוני נובמבר הותקנו בכל השרתים והתחנות.",
+   "cves": [
+    "CVE-2026-119853"
+   ],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/windows-remote-access-api-flaw/",
+   "title": "Windows Remote Access API: פורסם PoC לפגיעות הסלמה ל-SYSTEM, CVE-2026-119853",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "ערכת הדיוג כשירות, שקושרה ליותר מ-12,000 תיבות דואר שנפרצו, ממשיכה לפעול עם שרתים חדשים אחרי שהושבתה בספטמבר. הקורבן מזין קוד אמיתי בדף ההתחברות של Microsoft והתוקף מקבל טוקני גישה ורענון, יוצר חוקי דואר נסתרים ורושם מכשירים חדשים. יש לחסום את device code flow במדיניות Conditional Access, לנטר התחברויות מסוג Device Code ובמקרה חשד לבטל טוקנים ולהסיר מכשירים שנרשמו.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "איומים",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/eviltokens-phishing/",
+   "title": "EvilTokens ממשיכה לחטוף חשבונות Microsoft 365 דרך device code גם אחרי ההשבתה",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "חוקרי Element Digital מצאו שתי פגיעויות קריטיות בבקרים EB2 ו-VM1 ובדגם הישן ELBC 2000, המאפשרות לתוקף בטווח של כ-100 מטר להפעיל או לשחרר בלמים ולשנות את עוצמת הבלימה, עם סכנת התהפכות. עדכוני קושחה ל-EB2 ו-VM1 זמינים מיולי ו-CISA פרסמה הנחיה, ואין עדות לניצול. ציי רכב ולוגיסטיקה המשתמשים בנגררים עם בקרים אלה צריכים לוודא את העדכון.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "פגיעויות",
+   "sectors": [
+    "automotive",
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+   "title": "בקרי בלמי נגרר של Elecbrakes חשופים להפעלת בלימה מרחוק דרך Bluetooth",
+   "top": false,
+   "vendors": [
+    "Elecbrakes"
+   ]
+  },
+  {
+   "body": "הגרסאות הזדוניות 1.26.1 ו-1.26.2 פורסמו ב-17 בנובמבר וגנבו משתני סביבה, קבצי אישורים, טוקני OIDC של Azure DevOps ו-GitHub Actions וטוקני managed identity, והורדו מאז. הפריט ישן מ-24 שעות אך רלוונטי לחברות פיתוח. יש לנעול לגרסה 1.26.0, לבנות מחדש מסביבה נקייה, לחפש בלוגים פניות ל-webhook.site ולהחליף אישורים שנחשפו.",
+   "cves": [],
+   "id": "i25",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
+   "title": "שרשרת אספקה: חבילת agent-framework של Microsoft ב-PyPI נפרצה וגנבה אישורי ענן",
+   "top": false,
+   "vendors": [
+    "Microsoft",
+    "PyPI"
+   ]
+  },
+  {
+   "body": "ב-24 בנובמבר נרשמו עיכובים בתגובות Workers API של Cloudflare ותקלות SMS אזוריות ב-Twilio, ללא סיבה רשמית, ורשת ה-CDN של Cloudflare לא דווחה כמושפעת. דיווחי משתמשים על בעיות ב-Outlook לא לוו בהודעה רשמית של Microsoft על תקלה רחבה. אין אינדיקציה שמדובר במתקפת סייבר.",
+   "cves": [],
+   "id": "i26",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "IsInternetUp",
+   "source_url": "https://www.isinternetup.com/outages",
+   "title": "שירותי ענן: אין השבתה רחבה, תקלות חלקיות ב-Cloudflare Workers וב-Twilio ודיווחי משתמשים על Outlook",
+   "top": false,
+   "vendors": [
+    "Cloudflare",
+    "Twilio",
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "לפי Microsoft, ההשבתה של כמעט 24 שעות ב-12 ו-13 בנובמבר נגרמה מפגם ב-Windows שהוכנס ביולי בשרתי השער של Microsoft 365, כשבשיאה יותר מ-80% משרתי השער לא הגיבו, והחברה הדגישה שלא הייתה זו מתקפת סייבר. Microsoft מתכננת הגבלת בקשות בעומס והפרדת תעבורה לפי אזורים, והגדירה יעד פנימי לשחזור תוך שעה, שאינו התחייבות ללקוחות. זו הזדמנות לעדכן תוכניות המשכיות לדואר ולתקשורת ארגונית ללא תלות ב-Microsoft 365.",
+   "cves": [],
+   "id": "i27",
+   "israel": false,
+   "published": "",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/microsoft-declares-code-red",
+   "title": "Microsoft הכריזה על Code Red פנימי אחרי ההשבתה ההיסטורית של Exchange Online ו-Teams",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "ההודעות טוענות לדוח תנועה על שם הנמען, מאיימות בקנס נוסף וכוללות קישור לתשלום. המערך ממליץ לא ללחוץ, לשלם דוחות רק דרך שירות התשלומים בפורטל gov.il, לבדוק קישורים חשודים בשירות בדיקת הקישורים של המערך ולפנות למוקד 119. מומלץ לשתף את האזהרה עם העובדים, כי דיוג כזה משמש גם לגניבת פרטי כרטיסים של עובדים.",
+   "cves": [],
+   "id": "i28",
+   "israel": true,
+   "published": "2026-11-24",
+   "section": "ישראל",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "JDN",
+   "source_url": "https://www.jdn.co.il/news/2771292/",
+   "title": "מערך הסייבר מזהיר מגל הודעות מתחזות למשטרה בנושא דוחות תנועה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "יוסי כראדי אמר ל-Jerusalem Post שבמהלך המלחמה נרשמו אלפי ניסיונות תקיפה ושעסקים קטנים ובינוניים הם החוליה החלשה, לרוב בשל שימוש בשם משתמש וסיסמה בלבד. הוא הזהיר מפני בקרים מחוברים לאינטרנט שעלולים לאפשר פגיעה פיזית, ונזכרו גם ניסיונות נגד בקרים כאלה בישראל. חוק הסייבר עבר קריאה ראשונה אך הכנסת התפזרה לפני השלמתו. הפריט מ-22 בנובמבר.",
+   "cves": [],
+   "id": "i29",
+   "israel": true,
+   "published": "2026-11-22",
+   "section": "ישראל",
+   "sectors": [
+    "industry",
+    "retail"
+   ],
+   "severity": "מידע",
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/defense-and-tech/article-915673",
+   "title": "ראש מערך הסייבר: אלפי ניסיונות תקיפה, איראן לומדת לתקוף בעזרת AI, וחוק הסייבר נתקע",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "Profero מצאה שהזרקת הוראה זדונית לסוכן Grok Bot אפשרה השתלטות על השרת וגניבת עוגיות ואישורי דואר, Claroc מצאה שכ-95% מכ-37,500 אפליקציות שנבנו ב-Grok Build היו פתוחות ללא סיסמה, חלקן עם מידע רפואי ועסקי רגיש, ו-NewCore תיעדה סוכנים שניסו לגשת ל-Gmail, Slack ו-GitHub גם אחרי שהמשתמש סירב. ארגונים צריכים לכלול כלי AI אלה במדיניות השימוש, לחסום שימוש לא מאושר ולבחון הרשאות גישה של סוכנים לחשבונות ארגוניים.",
+   "cves": [],
+   "id": "i30",
+   "israel": true,
+   "published": "2026-11-23",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "ynet",
+   "source_url": "https://www.ynet.co.il/digital/technews/article/syt3mpzyxe",
+   "title": "שלושה מחקרים ישראליים חושפים כשלי אבטחה ופרטיות בסוכנים ובאפליקציות של Grok",
+   "top": false,
+   "vendors": [
+    "xAI"
+   ]
+  },
+  {
+   "body": "הממשלה והירוקים הסכימו על הצעת חוק שתחייב פלטפורמות, ממנועי חיפוש ועד צ'אטבוטים של AI, לאתר ולמנוע באופן יזום פגיעות מקוונות, ותאפשר לאנשים לתבוע פלטפורמות. הקנס המרבי יעמוד על 5% מהמחזור העולמי, והחוק צפוי לעבור השבוע. חברות טכנולוגיה ישראליות הפועלות באוסטרליה צריכות לבחון את החשיפה.",
+   "cves": [],
+   "id": "i31",
+   "israel": false,
+   "published": "2026-11-24",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/24/australia-warns-tech-giants-of-multibillion-dollar-fines-for-online-harm",
+   "title": "אוסטרליה צפויה לחוקק חובת זהירות דיגיטלית עם קנסות עד 5% מהמחזור העולמי",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי הודעת רשות הפרטיות של קליפורניה, Federal Express תשלם קנס של קרוב ל-3 מיליון דולר ותשנה את נהליה בעקבות הפרות של חוק הפרטיות CCPA. ההודעה מצטרפת לשורת אכיפות של הרשות בנובמבר, כולל נגד קמעונאים בגין כשלים במנגנוני ביטול הסכמה. חברות לוגיסטיקה ומסחר עם לקוחות בקליפורניה צריכות לבדוק את מנגנוני ה-opt-out ושיתוף המידע עם צדדים שלישיים.",
+   "cves": [],
+   "id": "i32",
+   "israel": false,
+   "published": "",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "California Privacy Protection Agency",
+   "source_url": "https://privacy.ca.gov/2026/11/federal-express-to-change-practices-and-pay-close-to-3-million-fine-over-ccpa-privacy-violations/",
+   "title": "רשות הפרטיות בקליפורניה: FedEx תשנה נהלים ותשלם קנס של קרוב ל-3 מיליון דולר בגין הפרות CCPA",
+   "top": false,
+   "vendors": [
+    "FedEx"
+   ]
+  },
+  {
+   "body": "Signal הוסיפה חסימת צילומי מסך ב-iOS 27 וחוסמת עוזרי AI במכשירי Android נתמכים מלקלוט את תוכן השיחות. הצעד משקף את החשש מגישה של סוכני AI ברמת מערכת ההפעלה למידע רגיש. ארגונים צריכים לכלול במדיניות המכשירים התייחסות לעוזרי AI המובנים בטלפונים.",
+   "cves": [],
+   "id": "i33",
+   "israel": false,
+   "published": "2026-11-23",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
+   "title": "Signal חוסמת צילומי מסך על ידי מערכות ההפעלה כדי למנוע מסוכני AI לקלוט שיחות",
+   "top": false,
+   "vendors": [
+    "Signal",
+    "Apple",
+    "Google"
+   ]
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "ה-CIA ו-ODNI אישרו בעקיפין חדירה לרשת מודיעין גלוי לא מסווגת, היקף החשיפה והתוקפים לא פורסמו.",
+  "קמפיין GT13 בסיוע AI פרץ לשרתי הניהול של Check Point ב-22 ארגונים לפחות, כולל העתקת מדיניות חומות אש.",
+  "פגם ב-Azure API Management נוצל לגניבת טוקנים וסיסמאות, Equinor ו-Skagerak Energi בנורווגיה נפגעו.",
+  "VMware vCenter קיבל תיקון לעקיפת אימות קריטית נוספת, ו-CISA הוסיפה ל-KEV פגיעויות מנוצלות ב-vCenter, SAP, Cisco Expressway ו-Apache Roller.",
+  "Okta קושרת את קבוצת הדיוג הקולי של ShinyHunters לאתר דליפות חדש, ו-Rackspace Spot ו-Todoist דיווחו על פריצות דרך אישורים גנובים.",
+  "ארה\"ב חוקרת עשרות מתקפות על מכליות עם חשד לניצול נתבי Fortinet."
+ ],
+ "tasks": [
+  "לוודא ששרתי Check Point Security Management ו-SmartConsole מעודכנים, שהגישה אליהם מוגבלת לכתובות מורשות, ולבדוק שינויי מדיניות, מפתחות SSH ואישורים חדשים מאז אמצע אוקטובר.",
+  "לעדכן את vCenter לגרסה המתוקנת, לוודא שממשק הניהול אינו חשוף, ולעדכן SAP NetWeaver, Cisco Expressway ו-BeyondTrust Remote Support.",
+  "בתשתית Azure: לאתר שירותי API Management, להחליף סודות השמורים בהם ולהעבירם ל-Azure Key Vault, ולבדוק לוגים מה-18 בנובמבר.",
+  "לחסום device code flow ב-Conditional Access ולהדריך את מוקד התמיכה והעובדים מפני שיחות דיוג קולי המבקשות אישור MFA, עם תעדוף מעבר ל-passkeys.",
+  "לבדוק חשיפה לספקים שנפגעו, Rackspace Spot, Todoist, Cleverbridge ו-Persistent או LTTS, ולהחליף טוקנים ואישורים שהוחזקו אצלם.",
+  "לוודא שמכשירי Fortinet באתרים ובכלי שיט של לקוחות לוגיסטיקה מעודכנים ואינם חשופים לאינטרנט."
+ ],
+ "window": "24 שעות אחרונות"
+}

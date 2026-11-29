@@ -1,0 +1,679 @@
+{
+ "date": "2026-11-22",
+ "deadlines": [
+  {
+   "date": "2026-11-23",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+   "title": "מועד CISA KEV לתיקון vCenter, Cisco Expressway, SAP NetWeaver ו-Apache Roller"
+  },
+  {
+   "date": "2026-12-01",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
+   "title": "מועד CISA KEV לתיקון Puppet CVE-2026-115731"
+  },
+  {
+   "date": "2026-12-02",
+   "source_url": "https://shattered.io/litellm-axis-redcap-synology-dsm-four-flaws-join-cisa-kev-nov-18",
+   "title": "מועד CISA KEV לתיקון LiteLLM CVE-2026-40217"
+  }
+ ],
+ "generated_at": "2026-11-22T04:49:05Z",
+ "headline": {
+  "body": "Mandiant חשפה שקבוצת Armory Castle ניצלה את CVE-2026-123890 כדי להשתלט על vCenter, לזייף אסימוני SAML ולגנוב את מפתח ההצפנה הראשי, לאחר חדירה ראשונית דרך BeyondTrust. Broadcom פרסמה תיקונים ב-19 בנובמבר ו-CISA קבעה מועד תיקון ל-23 בנובמבר. יש להתקין את העדכון מיד ולבצע ציד איומים בסביבת הווירטואליזציה.",
+  "source_name": "SecurityWeek",
+  "source_url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
+  "title": "VMware vCenter: קבוצה המקושרת לסין ניצלה zero-day קריטי לעקיפת אימות במשך יותר מחודשיים"
+ },
+ "items": [
+  {
+   "body": "Google ו-Mandiant דיווחו שקבוצת Armory Castle ניצלה את CVE-2026-123890 (CVSS 9.8) בשירות VMware Directory Service כדי לקבל הרשאות מנהל ללא אימות, לזייף אסימוני SAML ולגנוב את מפתח ההצפנה הראשי של vCenter. הגישה הראשונית הושגה דרך zero-day ב-BeyondTrust Remote Support. יש להתקין מיד את גרסאות 9.1.1.0200, 9.0.2.0200 או 8.0 U3m, לחפש חשבונות SSO חריגים ולתכנן החלפה של vCenter 7.0 שאין לו תיקון ציבורי.",
+   "cves": [
+    "CVE-2026-123890",
+    "CVE-2026-102764"
+   ],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-19",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive"
+   ],
+   "severity": "קריטי",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
+   "title": "VMware vCenter: פגיעות עקיפת אימות נוצלה כ-zero-day במשך יותר מחודשיים על ידי קבוצה המקושרת לסין",
+   "top": true,
+   "vendors": [
+    "VMware",
+    "Broadcom",
+    "BeyondTrust"
+   ]
+  },
+  {
+   "body": "הקטלוג עודכן בפגיעויות CVE-2026-123890 ב-vCenter, CVE-2026-76466 ב-Cisco Expressway, CVE-2025-42884 ב-SAP NetWeaver Enterprise Portal ו-CVE-2026-129448 ב-Apache Roller. המועד הפדרלי לתיקון הוא 23 בנובמבר 2026. ארגונים המפעילים אחד מהמוצרים צריכים לתעדף את התיקון השבוע.",
+   "cves": [
+    "CVE-2026-123890",
+    "CVE-2026-76466",
+    "CVE-2025-42884",
+    "CVE-2026-129448"
+   ],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+   "title": "CISA הוסיפה ל-KEV ארבע פגיעויות מנוצלות ב-vCenter, Cisco Expressway, SAP NetWeaver ו-Apache Roller עם מועד תיקון ב-23 בנובמבר",
+   "top": true,
+   "vendors": [
+    "VMware",
+    "Cisco",
+    "SAP",
+    "Apache"
+   ]
+  },
+  {
+   "body": "לפי F6, תוקפים פרצו לשני התקני Expressway חשופים לאינטרנט בארגון רוסי, עברו לשני צמתי אשכול פנימיים והשתמשו בסקריפטי Python לתנועה רוחבית ולגניבת פרטי גישה ממאגרי GitLab. הפגיעה (CVSS 9.8) תוקנה באוקטובר. יש לשדרג ל-X15.5.20, לבדוק את erlang.log למחרוזת wombat@127.0.0.1 ולהפריד את ההתקנים מהרשת הפנימית.",
+   "cves": [
+    "CVE-2026-76466"
+   ],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
+   "title": "Cisco Expressway: פגיעות CVE-2026-76466 נוצלה להרצת קוד כ-root זמן קצר אחרי פרסום PoC",
+   "top": true,
+   "vendors": [
+    "Cisco"
+   ]
+  },
+  {
+   "body": "JPMorgan מסרה שנתוני שיווק אצל ספקים נחשפו, ייתכן שכוללים שמות וכתובות דוא״ל, Mastercard אישרה חשיפת כתובות דוא״ל של חלק ממחזיקי כרטיס בתוכנית הטבות אחת, ו-Visa ציינה ספק באזור אסיה פסיפיק ואמרה שנתוני כרטיסים לא נפגעו. Reuters מצאה בקבצים שהודלפו יותר מ-16 אלף כתובות דוא״ל של לקוחות JPMorgan. יש לבחון את ספקי השיווק והקמפיינים של הארגון ולהתריע ללקוחות מפני פישינג ממוקד.",
+   "cves": [],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/",
+   "title": "JPMorgan, Visa ו-Mastercard מאשרות אירועים אצל ספקי צד שלישי אחרי טענות קבוצת N0n",
+   "top": true,
+   "vendors": [
+    "JPMorgan",
+    "Visa",
+    "Mastercard"
+   ]
+  },
+  {
+   "body": "Microsoft הודיעה ללקוחות שהתרחשה גישת קריאה לא מורשית למטא-דאטה של הדייר, כולל כתובות דוא״ל של אנשי קשר טכניים ומנהלים, מזהי דייר ומצב סנכרון. לפי Microsoft לא נחשפו סיסמאות, אסימונים או מפתחות, והתיקון בצד השרת הושלם ב-19 בנובמבר. יש לבדוק את Azure Service Health, להקשיח MFA עמיד לפישינג לחשבונות המנהלים שנחשפו ולהיזהר מהודעות מזויפות בשם Microsoft.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+   "title": "Microsoft: תוקפים ניצלו פגם ב-API של Entra Connect Health ושלפו מטא-דאטה של דיירים וכתובות מנהלים",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "לפי CNN ו-BleepingComputer, ה-FBI חוקר חדירה למאגר National Crime Information Center, שמחזיק רשומות על צווי מעצר, נעדרים, רכבים ונשק גנובים. לא ידוע אם מידע נגנב ולא דווח על ייחוס, וה-FBI לא אישר את האירוע בפומבי. זה האירוע השני ב-FBI בתוך חודשיים.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+   "title": "ה-FBI חוקר חדירה למאגר NCIC שמשמש את רשויות אכיפת החוק בארצות הברית",
+   "top": true,
+   "vendors": [
+    "FBI"
+   ]
+  },
+  {
+   "body": "המתקפה זוהתה ב-22 באוקטובר והנציבות השביתה כאמצעי זהירות מערכות כמו Sysper ו-MyPMO. הדובר אישר שהתוקפים השתמשו בכלי AI אך לא ציין את שמו, והנציבות טוענת שלא נמצאה עדות לדליפת מידע של עובדים, בעוד Politico דיווח שייתכן שנגנבו כמויות גדולות של מידע. אין ייחוס לקבוצה ולא ידוע על דרישת כופר.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
+   "title": "הנציבות האירופית מאשרת שמתקפת סייבר בסיוע כלי AI השביתה שירותים במשך יותר מעשרה ימים",
+   "top": true,
+   "vendors": [
+    "European Commission"
+   ]
+  },
+  {
+   "body": "Amazon Threat Intelligence דיווחה שמפעיל המקושר לסין ברמת ביטחון בינונית השתמש במסגרת Cairn להרצת סוכני AI כבודקי חדירות, והם ניצלו פגיעת path traversal בגרסה 0.8.5 ומטה (CVE-2026-133968, CVSS 9.8). המפעיל בחר יעדים והסוכנים בחרו את שיטות התקיפה בעצמם. אין עדיין גרסה מתוקנת ב-PyPI, ולכן יש לחסום גישה לא מהימנה לשרתים, להפעיל אימות ולהריץ את השירות בחשבון מוגבל.",
+   "cves": [
+    "CVE-2026-133968"
+   ],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "איומים",
+   "sectors": [
+    "health",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+   "title": "Amazon: סוכני AI אוטונומיים מצאו zero-day ב-MONAI Label והשיגו root בשרת אוניברסיטה",
+   "top": true,
+   "vendors": [
+    "MONAI",
+    "Amazon"
+   ]
+  },
+  {
+   "body": "Nissan אמרה שזיהתה גישה לא מורשית לחלק ממערכת אבחון שמשמשת סוכנויות בכל העולם, והמערכת מושבתת מאז 13 בנובמבר. סוכנויות לא יכולות לתכנת יחידות בקרה או שלטים חלופיים, ותיקונים אלקטרוניים מתעכבים, בעוד מערכת CONSULT-IV לא נפגעה. ארגוני רכב וסוכנויות צריכים לבדוק תלות בכלי אבחון מקוונים של היצרן ולהכין חלופות תפעוליות.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "גבוה",
+   "source_name": "DysruptionHub",
+   "source_url": "https://dysruptionhub.com/nissan-cyberattack-repairs-replacement-keys/",
+   "title": "Nissan השביתה את מערכת האבחון CONSULT-III plus של הסוכנויות בעולם בעקבות גישה לא מורשית",
+   "top": true,
+   "vendors": [
+    "Nissan"
+   ]
+  },
+  {
+   "body": "השיבוש החל ב-16 בנובמבר ונגע ללוגים, לסנכרון תיבות, לפורטל הניהול ולהסגר, אף שסינון הדואר המשיך לפעול. N-able מסרה שהאירוע הוגבל לשרת אינטרנט אחד וששמורים בו פרטי גישה מסוימים שאולי נחשפו, וביטלה אסימוני API ו-OAuth של לקוחות. ספקי MSP ולקוחות השירות צריכים ליצור מחדש אסימונים ולפעול לפי הנחיות הספק.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/",
+   "title": "N-able: מתקפת סייבר השביתה את Mail Assure ו-SpamExperts וייתכן שפרטי גישה נחשפו",
+   "top": false,
+   "vendors": [
+    "N-able"
+   ]
+  },
+  {
+   "body": "SonicWall קראה להחליף מיד את כל חומות האש Gen 6 (סדרות TZ, NSA, NSa, SuperMassive, NSsp ו-NSv) ולהוציא אותן מקצה הרשת, וציינה שהיא מצפה שהתקנים חשופים לאינטרנט יותקפו. עד ההחלפה יש לבטל ניהול מצד WAN, להגביל או לבטל SSL VPN, לאכוף MFA ולנטר כניסות ושינויי תצורה.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "logistics",
+    "realestate",
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
+   "title": "SonicWall: חומות האש מדור Gen 6 לא יקבלו עוד תיקוני אבטחה וצפויות להיות מותקפות",
+   "top": false,
+   "vendors": [
+    "SonicWall"
+   ]
+  },
+  {
+   "body": "Infoblox אישרה שהאקרים ניגשו למידע חברה דרך ספק העברת נתונים שנפרץ, ולפי The Register הקבצים כללו תמונות תצורה של NIOS של חלק מהלקוחות ופרטים אישיים של עובדים. החברה מסרה שהמוצרים, שירותי הענן ותהליכי הבנייה לא נפגעו. לקוחות Infoblox צריכים לברר מול הספק אם התצורה שלהם נחשפה ולהחליף סודות שעשויים להופיע בה.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/",
+   "title": "Infoblox: מידע נגנב דרך ספק צד שלישי להעברת נתונים, כולל קבצי תצורה של NIOS של לקוחות",
+   "top": false,
+   "vendors": [
+    "Infoblox"
+   ]
+  },
+  {
+   "body": "לפי דיווח החברה ל-SEC, האקרים ניגשו לפלטפורמה מקוונת שהיא מנהלת ולמאגרי מידע של לקוחות, ובאירוע נפרד גם לחשבונות מנהל בשירות ההזמנות Tribeau. המידע כולל פרטים אישיים, סיסמאות לקוחות, מידע על טיפולים ופרטי בנק ופנסיה של עובדים. ארגונים שמפעילים פורטלי לקוחות צריכים לבדוק אבטחת חשבונות מנהל אצל ספקי הזמנות חיצוניים.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "health"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/",
+   "title": "SBC Medical Group: מידע של יותר מ-2 מיליון בני אדם שקשורים למרפאות ביפן נפגע",
+   "top": false,
+   "vendors": [
+    "SBC Medical Group",
+    "Tribeau"
+   ]
+  },
+  {
+   "body": "החברה עבדה שבוע בנהלים חלופיים לעיבוד עסקאות בחנויות אחרי אירוע בסוף השבוע הקודם. קבוצת n0n רשמה אותה באתר ההדלפות שלה בתחילת נובמבר, טענה שלא אומתה, והחברה מסרה שלא נראה שנתוני תשלום של לקוחות נגנבו. הקבוצה פעילה במיוחד החודש מול חברות קמעונאות ופיננסים.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/container-store-restores-systems-cyberattack",
+   "title": "The Container Store שיחזרה מערכות אחרי מתקפת סייבר שהשביתה הזמנות מקוונות",
+   "top": false,
+   "vendors": [
+    "The Container Store"
+   ]
+  },
+  {
+   "body": "התוקפים ניגשו לאתר המשרד שמופעל על ידי ספק חיצוני ב-12 ו-13 בנובמבר, וצפו ברשומות עם שמות ופרטי קשר של עובדים בווינה ובנציגויות. המשרד דיווח לרשויות הסייבר והגנת המידע ולא ציין ייחוס. המקרה מדגים שוב את הסיכון בספקי אתרים ואחסון.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203680/hacking/cyberattack-on-austrian-foreign-ministry-exposes-diplomatic-staff-data.html",
+   "title": "משרד החוץ האוסטרי: חדירה דרך ספק חיצוני חשפה פרטי קשר של עובדים ונציגויות בחו״ל",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "האירוע החל ביום חמישי והיה עדיין פעיל ביום שישי, והגישה לחלק מהמערכות נחסמה זמנית בזמן החקירה עם מומחים חיצוניים. לפי הדוברת האירוע מוגבל למערכות בית המחוקקים, ולא נמסר אם מדובר בכופרה. אף קבוצה לא לקחה אחריות.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/west-virginia-legislature-cyberattack",
+   "title": "בית המחוקקים של מערב וירג'יניה מתמודד עם אירוע סייבר שהשבית את האתר ומערכות IT",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "Equinor עצרה מתקפה שזוהתה ב-17 בנובמבר במערכות IT מסוימות, ללא השפעה על הייצור וללא סימן לגניבת מידע. יום לאחר מכן דיווחה Skagerak Energi על פעילות שייתכן שהייתה ניסיון תקיפה, גם כן ללא פגיעה בתפעול. ארגוני אנרגיה ותשתיות צריכים לוודא הפרדה בין רשתות IT ו-OT.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/",
+   "title": "Equinor ו-Skagerak Energi בנורבגיה דיווחו על ניסיונות תקיפה במערכות IT ללא פגיעה בייצור",
+   "top": false,
+   "vendors": [
+    "Equinor",
+    "Skagerak Energi"
+   ]
+  },
+  {
+   "body": "הרישום הופיע באתר ההדלפות של Qilin ב-18 בנובמבר, כלומר לפני כארבעה ימים, ו-SOCRadar מגדירה את האירוע כנטען בלבד ללא אישור מהחברה. SOCRadar מצאה גם ארבע רשומות פרטי גישה של עובדים ביומני infostealer. חברות נדל״ן והשקעות צריכות לבדוק חשיפה של פרטי עובדים ביומני stealer ולאכוף MFA.",
+   "cves": [],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate",
+    "capital"
+   ],
+   "severity": "בינוני",
+   "source_name": "SOCRadar",
+   "source_url": "https://socradar.io/data-breach/meridian-capital-group-qilin-2026/",
+   "title": "קבוצת Qilin רשמה את חברת מימון הנדל״ן המסחרי Meridian Capital Group כקורבן, טענה שלא אומתה",
+   "top": false,
+   "vendors": [
+    "Meridian Capital Group"
+   ]
+  },
+  {
+   "body": "החוקרים מצאו ספרייה פתוחה בשרת בהולנד עם שלל המבצע, שכלל עקיפת הצפנה של Chrome, פיצוח כספות LastPass ושימוש חוזר בעוגיות Microsoft 365 לקבלת אסימוני Graph ללא MFA. נפגעו בנקים, חשבונות ממשלתיים ושני דיירי Microsoft 365. יש להגביל כלי גישה מרחוק כמו ScreenConnect ו-Level.io ולאכוף מדיניות Conditional Access שמגבילה שימוש חוזר בעוגיות.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "איומים",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203554/cyber-crime/hunt-io-uncovers-russian-speaking-credential-theft-operation-targeting-us-banks-and-government-accounts.html",
+   "title": "Hunt.io חשפה מבצע דובר רוסית לגניבת פרטי גישה שהדביק 603 מחשבים וגנב כספות סיסמאות",
+   "top": false,
+   "vendors": [
+    "Microsoft",
+    "LastPass",
+    "ConnectWise"
+   ]
+  },
+  {
+   "body": "הפגיעה מדורגת 8.8 על ידי צוות CVE של הליבה ומשפיעה רק על מארחי AMD שבהם וירטואליזציה מקוננת פעילה, שהיא ברירת המחדל. התיקון קיים בליבות 7.3.5, 6.18.64 ו-6.12.118, אך חלק מההפצות טרם הפיצו חבילה. ארגונים עם מארחי KVM צריכים לעדכן או לבטל את nested virtualization עד לתיקון.",
+   "cves": [
+    "CVE-2026-99312"
+   ],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
+   "title": "Linux KVM: פגיעות CVE-2026-99312 מאפשרת למכונה וירטואלית לקרוא זיכרון מארח בשרתי AMD עם וירטואליזציה מקוננת",
+   "top": false,
+   "vendors": [
+    "Linux",
+    "AMD"
+   ]
+  },
+  {
+   "body": "WhatsApp תיקנה שלוש פגיעויות בעדכון נובמבר, ובהן CVE-2026-23871 באימות כתובות בתגובות למודעות באנדרואיד, שייתכן ששימשה בהודעות הונאה לחשיפת כתובות IP. יש לוודא שמכשירי עובדים מעודכנים לגרסה האחרונה.",
+   "cves": [
+    "CVE-2026-23871"
+   ],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/",
+   "title": "WhatsApp תיקנה פגיעות שהתגלתה תוך שיבוש מערך הונאה ושימשה להצגת הודעות כלגיטימיות",
+   "top": false,
+   "vendors": [
+    "WhatsApp",
+    "Meta"
+   ]
+  },
+  {
+   "body": "החוקר Nightmare Eclipse פרסם טכניקה ללא תיקון שמאפשרת למי שיש לו גישה פיזית להריץ תוכנות ממחשב Windows 11 נעול, ו-ThreatLocker אישרה שהיא עובדת. נדרש לפחות חשבון אחד המקושר לחשבון Microsoft מקוון. עד לתיקון יש להקפיד על אבטחה פיזית של מחשבים ניידים והצפנת דיסק.",
+   "cves": [],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
+   "title": "FastUnlock: פגיעת zero-day חדשה ב-Windows שעוקפת את מסך הנעילה דרך Narrator",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "CVE-2026-129975 מופעלת על ידי מפתח עם מזהה משתמש ארוך במיוחד ועלולה לחשוף מידע של היישום. התיקון זמין בגרסאות GPGME העדכניות ולא דווח על ניצול. יש לעדכן מערכות שמעבדות מפתחות ממקורות חיצוניים.",
+   "cves": [
+    "CVE-2026-129975"
+   ],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+   "title": "GnuPG: פגיעת double-free קריטית ב-GPGME מופעלת על ידי מפתח OpenPGP זדוני",
+   "top": false,
+   "vendors": [
+    "GnuPG"
+   ]
+  },
+  {
+   "body": "משטרת אוקראינה פעלה יחד עם ה-FBI ועצרה ארבעה חשודים מרכזיים בכנופיה שהשיגה פרטי גישה או התקינה תוכנות גישה מרחוק בשיחות מתחזות. במקביל הוסגר אזרח קזחסטן מאיטליה לארצות הברית בחשד לחלק בקבוצת 8-Digits Team, שותפה של INC ו-Lynx. יש לחזק נוהלי אימות לשיחות מ-Helpdesk.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "איומים",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/",
+   "title": "אוקראינה עצרה ארבעה חברי כנופיית כופרה שהתחזו לתמיכת IT בשיחות בקול מבוסס AI",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי חוקרי Gambit Security, שדיווחו לחדשות 12, התוקפים גנבו כחצי מיליון קבצים, כולל דוחות כספיים ופרטי חשבונות בנק, וסוכן AI ניתח את מצבה הכספי של החברה, קבע דרישת כופר של 500 אלף דולר וניהל את המשא ומתן. הידיעה פורסמה ב-17 בנובמבר, לפני חלון הגיליון. החוקרים ממליצים על גיבויים יעילים שמאפשרים התאוששות בלי משא ומתן.",
+   "cves": [],
+   "id": "i25",
+   "israel": true,
+   "published": "2026-11-17",
+   "section": "ישראל",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "ערוץ 7",
+   "source_url": "https://www.inn.co.il/news/710957",
+   "title": "האקרים רוסים השתמשו בסוכן AI כדי לנהל סחיטה של חברה ישראלית גדולה",
+   "top": false,
+   "vendors": [
+    "Gambit Security"
+   ]
+  },
+  {
+   "body": "החברה, שנוסדה ב-2025 ויש לה משרדים בתל אביב ובניו יורק, גייסה סבב Seed בהובלת TLV Partners. המוצר AI Runtime Governor מנטר כלי AI וסוכנים בזמן ריצה וחוסם פעולות כמו גישה לא מורשית לפרטי גישה ו-prompt injection.",
+   "cves": [],
+   "id": "i26",
+   "israel": true,
+   "published": "2026-11-19",
+   "section": "ישראל",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Ynetnews",
+   "source_url": "https://www.ynetnews.com/business/article/sjhlifnamg",
+   "title": "Vero Security הישראלית גייסה 11 מיליון דולר להגנה על כלי AI וסוכנים בארגונים",
+   "top": false,
+   "vendors": [
+    "Vero Security",
+    "TLV Partners"
+   ]
+  },
+  {
+   "body": "Sean Cairncross הודח ו-Kirsten Davies, ה-CIO של משרד ההגנה, תמלא את התפקיד זמנית. ההסבר הרשמי לגל ההשבתות ב-Microsoft, בטיסות וברשת NSANet הוא תחזוקה ושינויים טכניים, ולא הוצגה עדות למתקפת סייבר מתואמת. מומחים שדיברו עם Reuters משערים שהסיבה היא התקנת תיקונים חפוזה, ולכן חשוב לבחון תוכניות rollback לעדכונים.",
+   "cves": [],
+   "id": "i27",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203581/intelligence/trumps-first-move-after-the-outages-fire-the-cyber-director.html",
+   "title": "הבית הלבן פיטר את ראש מערך הסייבר הלאומי אחרי גל ההשבתות, ההסבר הרשמי אינו מתקפת סייבר",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "לפי The Register, הבעיות החלו בסביבות 3:05 לפנות בוקר שעון החוף המערבי וכללו שגיאות הרשמה, אימות וקישוריות, ודף הסטטוס הכיר בתקלה רק אחרי 93 דקות. לא פורסמה סיבת שורש, ואין טענה שמדובר במתקפת סייבר. ארגונים התלויים ב-us-east-1 צריכים לוודא גישת חירום שאינה תלויה ב-IAM Identity Center.",
+   "cves": [],
+   "id": "i28",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Register",
+   "source_url": "https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511",
+   "title": "AWS: תקלה באזור us-east-1 ב-15 בנובמבר פגעה ב-IAM Identity Center ובשירותים נוספים",
+   "top": false,
+   "vendors": [
+    "AWS"
+   ]
+  },
+  {
+   "body": "ב-20 בנובמבר דווח על בעיות ביצועי רשת במרכז הנתונים MIA, וב-21 בנובמבר על תקלה שבה אירועי Event Subscription ב-Workers Queues לא הופקו. לא פורסמה סיבה ולא נטען שמדובר במתקפת סייבר. ארגונים שמשתמשים ב-Workers צריכים לבדוק אם אירועים אבדו בחלון התקלה.",
+   "cves": [],
+   "id": "i29",
+   "israel": false,
+   "published": "2026-11-21",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "IsInternetUp",
+   "source_url": "https://www.isinternetup.com/outages",
+   "title": "Cloudflare: בעיות ביצועים במרכז הנתונים במיאמי ותקלה ב-Workers Queues בסוף השבוע",
+   "top": false,
+   "vendors": [
+    "Cloudflare"
+   ]
+  },
+  {
+   "body": "מועצת האיחוד הטילה סנקציות על 30 אנשים ושתי ישויות בשל מניפולציות מידע ופעילות סייבר רוסית, ובמסגרת משטר סנקציות הסייבר נכללה גם NoName057(16), שלקחה אחריות על מתקפות DDoS נגד גופי ממשל, תשתיות וחברות. ארגונים באירופה צריכים לבדוק מחויבויות ציות לסנקציות מול ספקים וגורמים קשורים.",
+   "cves": [],
+   "id": "i30",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/",
+   "title": "האיחוד האירופי הטיל סנקציות סייבר על הקבוצה הפרו-רוסית NoName057(16)",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "לפי The Record, בית המשפט אישר את קיומה של ההודעה שנשלחה ל-Apple במסגרת סמכויות החקירה הבריטיות. הנושא רלוונטי לארגונים שמסתמכים על הצפנה מקצה לקצה בשירותי ענן של Apple.",
+   "cves": [],
+   "id": "i31",
+   "israel": false,
+   "published": "2026-11-19",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/apple-uk-encryption-notice",
+   "title": "בית משפט בבריטניה אישר שהממשלה שלחה ל-Apple הודעה חשאית בנושא הצפנה",
+   "top": false,
+   "vendors": [
+    "Apple"
+   ]
+  },
+  {
+   "body": "ראשי ועדות בבית הנבחרים פתחו בבדיקה ומתחו ביקורת על חברות שמשתמשות במודלים סיניים בעלי משקלים פתוחים. ארגונים צריכים למפות אילו מודלים פתוחים בשימוש אצלם ומאיזה מקור, ולכלול זאת בהערכת סיכוני ספקים ובמדיניות שימוש ב-AI.",
+   "cves": [],
+   "id": "i32",
+   "israel": false,
+   "published": "2026-11-20",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
+   "title": "יושבי ראש ועדות בבית הנבחרים מבקרים חברות אמריקאיות על שימוש במודלי AI סיניים בקוד פתוח",
+   "top": false,
+   "vendors": []
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "פגיעת עקיפת אימות ב-VMware vCenter נוצלה כ-zero-day על ידי קבוצה המקושרת לסין ונכנסה לקטלוג KEV יחד עם Cisco Expressway, SAP NetWeaver ו-Apache Roller.",
+  "JPMorgan, Visa ו-Mastercard אישרו אירועים אצל ספקי צד שלישי אחרי הדלפות של קבוצת N0n, שפעילה גם מול קמעונאים.",
+  "Microsoft הודיעה שתוקפים שלפו מטא-דאטה של דיירים וכתובות מנהלים דרך פגם ב-Entra Connect Health, וה-FBI חוקר חדירה למאגר NCIC.",
+  "מתקפות בסיוע AI מתרבות, מהנציבות האירופית ועד סוכנים אוטונומיים שמצאו zero-day לפי Amazon וסחיטה מבוססת AI של חברה ישראלית.",
+  "Nissan השביתה את מערכת האבחון הגלובלית של הסוכנויות אחרי גישה לא מורשית, וסוכנויות לא יכולות לתכנת שלטים ויחידות בקרה."
+ ],
+ "tasks": [
+  "להתקין את תיקוני Broadcom ל-vCenter ולבדוק חשבונות SSO חריגים, אסימוני SAML מזויפים ושינויים ב-ESXi, ולתכנן החלפת vCenter 7.0.",
+  "לוודא תיקון של Cisco Expressway, SAP NetWeaver ו-Apache Roller עד 23 בנובמבר בהתאם למועד KEV.",
+  "לבדוק ב-Azure Service Health הודעה על Entra Connect Health, ולהחיל MFA עמיד לפישינג על חשבונות המנהלים ואנשי הקשר הטכניים.",
+  "למפות חומות אש SonicWall Gen 6 ולתכנן החלפה מיידית, ובינתיים לבטל ניהול מ-WAN ולהגביל SSL VPN.",
+  "לבקש מספקי שיווק, דיוור ו-MSP אישור על היעדר חשיפה בעקבות אירועי N0n, N-able ו-Infoblox, ולהחליף אסימוני API ו-OAuth רלוונטיים.",
+  "לבחון נוהל תגובה לסחיטה ולוודא גיבויים מבודדים שמאפשרים התאוששות בלי משא ומתן."
+ ],
+ "window": "מיום חמישי בבוקר"
+}

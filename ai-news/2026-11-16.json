@@ -1,0 +1,619 @@
+{
+ "date": "2026-11-16",
+ "deadlines": [
+  {
+   "date": "2026-11-16",
+   "source_url": "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261115",
+   "title": "מועד יעד של CISA לסוכנויות פדרליות לתיקון CVE-2026-114713 ב-UnrealIRCd"
+  },
+  {
+   "date": "2026-11-20",
+   "source_url": "https://www.sherlockforensics.com/blog/2026-11-14-weekly-security-roundup.html",
+   "title": "מועד יעד של CISA לתיקון CVE-2026-19868 ב-SonicWall SSL-VPN"
+  },
+  {
+   "date": "2026-11-24",
+   "source_url": "https://www.sherlockforensics.com/blog/2026-11-14-weekly-security-roundup.html",
+   "title": "מועד יעד של CISA לתיקון CVE-2026-124194 ב-Outlook ו-CVE-2026-125350 ב-Chrome"
+  }
+ ],
+ "generated_at": "2026-11-16T04:49:40Z",
+ "headline": {
+  "body": "Maileva, שמפיקה ושולחת תלושי שכר, חשבוניות ומכתבים רשומים עבור ארגונים, נפרצה בספטמבר ושמות וכתובות של נמעני המסמכים נחשפו. החברה דיווחה ל-CNIL והגישה תלונה פלילית. האירוע מדגיש את סיכון שרשרת האספקה בספקי הפקת מסמכים ודיוור.",
+  "source_name": "Security Affairs",
+  "source_url": "https://securityaffairs.com/203126/data-breach/data-breach-at-la-poste-subsidiary-maileva-affects-22-million-people-in-france.html",
+  "title": "La Poste מאשרת: פריצה לספק המסמכים Maileva חשפה נתונים של כ-22 מיליון בני אדם בצרפת"
+ },
+ "items": [
+  {
+   "body": "Maileva, חברת בת של La Poste ו-Docaposte ששולחת תלושי שכר, חשבוניות ומכתבים רשומים עבור ארגונים, נפרצה באמצע ספטמבר והנתונים של נמעני המסמכים נחשפו, בהם לקוחות של חברות דיור ומעבדות רפואיות. החברה דיווחה ל-CNIL והגישה תלונה פלילית, ולדבריה פרטי בנק לא נפגעו. ארגונים שמוציאים הפקת מסמכים ודיוור לספק חיצוני צריכים לבדוק אילו נתונים עוברים אליו, לוודא סעיפי הודעה על אירוע בחוזה ולהיערך לפישינג ממוקד נגד הלקוחות.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-15",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate",
+    "health",
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203126/data-breach/data-breach-at-la-poste-subsidiary-maileva-affects-22-million-people-in-france.html",
+   "title": "La Poste מאשרת: פריצה ל-Maileva חשפה שמות וכתובות של כ-22 מיליון בני אדם בצרפת",
+   "top": true,
+   "vendors": [
+    "La Poste",
+    "Maileva",
+    "Docaposte"
+   ]
+  },
+  {
+   "body": "ב-15 בנובמבר כשלו התחברויות ל-AWS Console דרך IAM Identity Center, וכן Amazon Connect, Kiro, פתיחת חשבונות וחלק מ-Network Load Balancers, בין 3:05 ל-6:21 לפי שעון החוף המערבי. AWS לא פרסמה סיבת שורש מפורטת, ולא זוהתה מתקפת סייבר, כלומר מדובר באירוע זמינות. מומלץ לוודא שקיימת דרך גישת חירום לחשבונות AWS שאינה תלויה ב-Identity Center ושתוכנית ההמשכיות כוללת פריסה מחוץ ל-US-EAST-1.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "tech",
+    "finance",
+    "retail",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/aws-services-outage",
+   "title": "השבתה של יותר משלוש שעות ב-AWS US-EAST-1 פגעה בהתחברות IAM Identity Center ובשירותים נוספים",
+   "top": true,
+   "vendors": [
+    "AWS"
+   ]
+  },
+  {
+   "body": "ה-Garante קבע שאפליקציית Facebook לאנדרואיד ניגשה לתמונות, סרטונים ומטא-דאטה במכשירי משתמשים באיטליה ללא הסכמה ספציפית, עם הרשאה אחת שכיסתה כמה מטרות ותכונה שהופעלה כברירת מחדל. Meta טוענת שהמשתמש מאשר הרשאה ברמת המכשיר ושהרשות האירית הייתה צריכה לטפל בתיק. זהו תזכורת לכך שהרשאות מכשיר אינן תחליף להסכמה מדעת לכל מטרה, וכדאי לבחון אפליקציות ארגוניות שאוספות מידע מהמכשיר.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-15",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203174/laws-and-regulations/meta-fined-e805-million-in-italy-over-facebooks-default-photo-gallery-access.html",
+   "title": "רשות הפרטיות האיטלקית הטילה על Meta קנס של 805 מיליון אירו בשל גישה לגלריית התמונות באנדרואיד",
+   "top": true,
+   "vendors": [
+    "Meta"
+   ]
+  },
+  {
+   "body": "לפי Wiz ו-Sentra החדירה ל-Expedia בוצעה באמצעות מפתח ספק גנוב של Qubole, שותפה של Google Cloud, שסיפק נתיב מהימן לפלטפורמת הביג דאטה. הקבוצה n0n טוענת ליותר מ-830 מיליון רשומות מועדון נאמנות, 58 מיליון פרופילי נוסעים ו-333 מיליון רשומות חשבון, טענות שלא אומתו, ו-Expedia מאשרת רק חדירה דרך ספק פלטפורמת נתונים צד שלישי. ארגונים צריכים למפות מפתחות וחשבונות שירות שניתנו לספקי אנליטיקה ולהחליף אותם.",
+   "cves": [],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-14",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "retail",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203062/cyber-crime/extortion-group-claims-theft-of-nearly-one-billion-expedia-traveler-records.html",
+   "title": "עדכון Expedia: n0n טוענת לכמעט מיליארד רשומות, והחדירה יוחסה למפתח ספק שנגנב מ-Qubole",
+   "top": true,
+   "vendors": [
+    "Expedia",
+    "Qubole",
+    "Google Cloud"
+   ]
+  },
+  {
+   "body": "מפתח גישה ש-Cursor הנפיקה ל-Fireworks AI נחשף בפריצה ל-Fireworks, והתוקף העתיק מדלי אחסון עקבות של סשנים שכללו לעיתים פרטי גישה, ואז הציב בזיכרון המטמון של ה-Marketplace את הגרסאות 2.1.312 ו-2.1.313 של תוסף Claude Code שניסו להתקין דלת אחורית ב-SSH. לפי Cursor עד 5,000 משתמשים עשויים היו לקבל את הגרסה במשך כ-11 שעות ב-29 באוקטובר. מפתחים שהתקינו גרסאות אלה צריכים להתייחס לתחנה כפרוצה, לבדוק מפתחות SSH מורשים ולהחליף פרטי גישה.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-15",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
+   "title": "Cursor חושפת: מפתח שנגנב מ-Fireworks AI הוביל לגרסה נגועה של תוסף Claude Code ב-Marketplace",
+   "top": true,
+   "vendors": [
+    "Cursor",
+    "Fireworks AI",
+    "Anthropic"
+   ]
+  },
+  {
+   "body": "לפי ה-FBI, שחקני איום משתמשים מאז אוגוסט 2026 בכלי ARTEX, שמתחבר למודלי שפה חיצוניים ומבצע סריקה, ניצול, הסלמת הרשאות וגניבת נתונים, ובחלק מהחדירות הושגה גישה מוגברת בתוך פחות משלוש שעות. ההתרעה מקשרת את הכלי לתקיפת שרשרת האספקה על ConnectWise Cloud Backup ולתקיפות על בנקים בדרום קוריאה. ה-FBI ממליץ להקשיח אפליקציות חשופות, להגביל ממשקי ניהול ענן, לבחון הרשאות אפליקציות ולהגביל קצב בקשות ל-API רגישים.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-15",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "finance",
+    "tech",
+    "health",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+   "title": "FBI מפרסם התרעת FLASH על ARTEX: כלי תקיפה אוטונומי מבוסס סוכני AI בשימוש שחקנים רבים",
+   "top": true,
+   "vendors": [
+    "ARTEX",
+    "ConnectWise"
+   ]
+  },
+  {
+   "body": "עשר פגיעויות זיכרון בציון 9.3 עד 9.5 ב-NetScaler ADC ו-Gateway עלולות לגרום למניעת שירות, ו-CVE-2026-120869 מאפשרת לתוקף לא מאומת לעקוף אימות ב-NetScaler Console. Citrix מסרה שאינה מודעת לניצול. יש לעדכן ל-14.1-73.57 או 13.1-64.39 ומעלה, ל-Console 14.1-74.34 ומעלה, ולעדכן את Secure Access Client לחלונות ולינוקס.",
+   "cves": [
+    "CVE-2026-120868",
+    "CVE-2026-107412",
+    "CVE-2026-120869",
+    "CVE-2026-118268"
+   ],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html",
+   "title": "Citrix מתקנת 12 פגיעויות ב-NetScaler, כולל עקיפת אימות ב-NetScaler Console בציון 9.4",
+   "top": true,
+   "vendors": [
+    "Citrix"
+   ]
+  },
+  {
+   "body": "CVE-2026-0330 בציון CVSS 4.0 של 8.6 משפיעה על Panorama בגרסאות PAN-OS 10.2 עד 12.2, בעוד חומות אש עצמאיות, Cloud NGFW ו-Prisma Access אינן מושפעות. החברה לא מודעת לניצול ואין עקיפה, וההגנה דרך Threat Prevention חלקית ודורשת פענוח SSL. יש להתקין את גרסת התיקון המתאימה לענף ולהגביל את ממשק הניהול לכתובות מהימנות או לשרת קפיצה.",
+   "cves": [
+    "CVE-2026-0330"
+   ],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "industry"
+   ],
+   "severity": "גבוה",
+   "source_name": "GBHackers",
+   "source_url": "https://gbhackers.com/palo-alto-networks-patches-pan-os-vulnerability",
+   "title": "Palo Alto Networks: פגיעות הזרקת קוד ב-Panorama מאפשרת הרצת קוד בהרשאות root",
+   "top": true,
+   "vendors": [
+    "Palo Alto Networks"
+   ]
+  },
+  {
+   "body": "CVE-2026-121529 בציון 9.1 נובעת מתצורת CORS שגויה שמאפשרת לדף אינטרנט לשלוח בקשות לשירות מקומי של FortiClient שמריץ קוד של התוקף. מושפעות FortiClient ל-Windows ול-Mac בגרסאות 7.4.0 עד 7.4.7 ו-Windows 7.2.0 עד 7.2.14 כולל PAM. Fortinet מציינת שאין ניצול ידוע אך הפרטים הטכניים פומביים ואין תיקון וירטואלי, ולכן יש לשדרג ל-7.4.8 או 7.2.15 ומעלה בכל התחנות.",
+   "cves": [
+    "CVE-2026-121529"
+   ],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-11",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/fortinet2shell-vulnerability",
+   "title": "Fortinet2Shell: פגיעות ב-FortiClient מאפשרת הרצת קוד ללא אימות דרך ביקור באתר זדוני",
+   "top": true,
+   "vendors": [
+    "Fortinet"
+   ]
+  },
+  {
+   "body": "ב-13 בנובמבר עצר ה-FAA המראות בכל ארצות הברית למעלה מארבע שעות לאחר תקלת תקשורת במרכזי בקרת התנועה האווירית, ואלפי טיסות שובשו. לפי דיווחים התקלה באה אחרי עדכון לרשת תקשורת פרטית שמפעילה L3Harris, ולפי מקור של Bloomberg ה-FBI אינו סבור שמדובר במתקפת סייבר, אך לא פורסמה סיבת שורש רשמית. האירוע מדגיש את הצורך בבקרת שינויים ובתוכנית חזרה לאחור בעדכוני תשתית קריטית.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-14",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
+   "title": "עצירת טיסות ארצית של ה-FAA: אין סימני פריצה, ה-FBI בוחן עדכון תוכנה",
+   "top": true,
+   "vendors": [
+    "FAA",
+    "L3Harris"
+   ]
+  },
+  {
+   "body": "בזמן ההשבתה העולמית של Microsoft בין 12 ל-14 בנובמבר, מערכת התרעה על רמות כלור באזור הסאונה של מלון בעיר Brühl לא הצליחה לשלוח הודעות דוא״ל, 15 אורחים נפגעו וארבעה פונו לבית חולים. הכתבה לא מציינת סיבת שורש רשמית ואינה מייחסת את ההשבתה למתקפה. ארגונים צריכים לוודא שהתרעות בטיחות ו-OT אינן תלויות בערוץ ענן יחיד.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-15",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "industry",
+    "retail",
+    "realestate"
+   ],
+   "severity": "בינוני",
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/203189/security/the-microsoft-outage-left-15-hotel-guests-poisoned-by-chlorine.html",
+   "title": "השלכה של השבתת Microsoft 365: מערכת התרעות כלור במלון בגרמניה הסתמכה על דוא״ל, 15 אורחים נפגעו",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "מתקפת מניעת שירות מציפה את רשת Tor במעגלי לקוח ומעמיסה על הממסרים, והפרויקט הוציא ב-13 בנובמבר את הגרסה היציבה 0.4.9.17 עם תיקוני אבטחה, כולל טיפול ב-IPv6 במנגנוני ההגנה של הממסרים. הפרויקט עדיין בודק הגנות נוספות והשיבוש עשוי להימשך. ארגוני מודיעין איומים וצוותים שמסתמכים על Tor לניטור צריכים לצפות לזמינות חלקית.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/tor-ddos-attack",
+   "title": "מתקפת DDoS מתמשכת על רשת Tor, הפרויקט מוציא גרסה דחופה 0.4.9.17",
+   "top": false,
+   "vendors": [
+    "Tor Project"
+   ]
+  },
+  {
+   "body": "הפגיעות בציון 8.6 נובעת מבאג escaping בתג label של IRCv3 ומאפשרת לכל משתמש להזריק פקודות לתעבורה בין שרתים, והמתחזק כינה אותה החמורה ביותר ב-15 השנים האחרונות. CISA הוסיפה אותה לקטלוג ב-13 בנובמבר עם מועד תיקון פדרלי ב-16 בנובמבר. יש לעדכן ל-6.2.7.1 או להחיל את ה-hot-patch בכל שרת IRC פנימי או קהילתי.",
+   "cves": [
+    "CVE-2026-114713"
+   ],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-14",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
+   "title": "CISA הוסיפה ל-KEV את CVE-2026-114713 ב-UnrealIRCd, ניצול החל יום אחרי התיקון",
+   "top": false,
+   "vendors": [
+    "UnrealIRCd",
+    "CISA"
+   ]
+  },
+  {
+   "body": "CVE-2026-6460 בציון 8.8 היא פגיעות type confusion שמאפשרת למשתמש עם הרשאה ליצור אובייקטים להריץ קוד כמשתמש מערכת ההפעלה של מסד הנתונים, ו-32 מתוך 52 הפגיעויות דורגו 8.8. התיקונים זמינים בגרסאות 18.7, 17.12, 16.16, 15.20 ו-14.25, ו-PostgreSQL 14 הגיעה לסוף חייה. יש לעדכן שרתים מקומיים ולבדוק סטטוס עדכון אצל ספקי ענן מנוהלים.",
+   "cves": [
+    "CVE-2026-6460"
+   ],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
+   "title": "PostgreSQL מתקנת 52 פגיעויות, כולל באג בן 22 שנה שמאפשר הרצת קוד למשתמש מאומת",
+   "top": false,
+   "vendors": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "body": "CVE-2026-123710 בציון 9.8 מאפשרת לתוקף לשתול מפתח חתימה מהימן במאגר Quay ובכך לקרוא ולשכתב אימג׳ים פרטיים. מדובר בסיכון שרשרת אספקה ישיר לחברות פיתוח שמפיצות אימג׳ים מתוך Quay. יש לעדכן בהקדם, לבדוק מפתחות חתימה שנוספו לאחרונה ולאמת את שלמות האימג׳ים.",
+   "cves": [
+    "CVE-2026-123710"
+   ],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html",
+   "title": "פגיעות קריטית ב-Red Hat Quay מאפשרת לקרוא ולשכתב את כל אימג׳י הקונטיינרים הפרטיים",
+   "top": false,
+   "vendors": [
+    "Red Hat"
+   ]
+  },
+  {
+   "body": "החוקר Nightmare Eclipse פרסם קוד הוכחה שמנצל את מנגנון CLFS ואת Windows Defender ליצירת קבצים בתהליך האנטי-וירוס ולהסלמה מקומית ל-SYSTEM. Microsoft לא אישרה את הפגיעות ולא הוקצה לה CVE. עד לתיקון יש לחזק ניטור EDR להסלמות הרשאות מקומיות ולצמצם הרשאות מנהל מקומי.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/nightmare-eclipse-drops-windows-zero-day-exploit-signdrop/",
+   "title": "SignDrop: ניצול יום אפס פומבי ב-Windows מנצל את CLFS ו-Defender להשגת הרשאות SYSTEM",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "רשויות מגרמניה, הולנד, דנמרק וארצות הברית תפסו 235 שרתים ו-257 דומיינים, וה-BKA מסר כי נתפסו כ-6.4 מיליון פרטי התחברות של יותר מ-40 אלף קורבנות. לפי משרד המשפטים האמריקאי Gootloader שימש בלפחות 44 מתקפות כופרה מאז 2018. ארגונים צריכים לבדוק אם חשבונות העובדים מופיעים בנתוני גונבי מידע ולאלץ החלפת סיסמאות במקרה הצורך.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html",
+   "title": "Operation Endgame: תשתיות Gootloader, CastleRAT ו-StealC הושבתו ו-6.4 מיליון פרטי התחברות נתפסו",
+   "top": false,
+   "vendors": [
+    "Gootloader",
+    "CastleRAT",
+    "StealC"
+   ]
+  },
+  {
+   "body": "ה-FBI ייחס לצפון קוריאה את קמפיין FaceStealer, שבו נעשה שימוש בשיחות וידאו עם דיפפייק להנדסה חברתית, ותפס את תשתיותיו, ובמקביל הוקפאו כ-1.2 מיליארד דולר שנגנבו מ-Binance. הקמפיין מכוון לעובדים בחברות קריפטו ופינטק. יש להדריך עובדים לאמת זהות בערוץ נפרד לפני כל פעולה כספית או התקנת תוכנה שהתבקשה בשיחת וידאו.",
+   "cves": [],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "איומים",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html",
+   "title": "FBI: האקרים של צפון קוריאה גנבו יותר מ-400 מיליון דולר בקריפטו בשיחות וידאו מזויפות, 1.2 מיליארד דולר נתפסו",
+   "top": false,
+   "vendors": [
+    "Binance"
+   ]
+  },
+  {
+   "body": "TSMC הגישה הודעה ל-SEC ב-12 בנובמבר, ולדבריה מערכותיה לא נפרצו והנתונים שנגנבו תואמים נתונים שהוחזקו אצל ספק ענן שלא נקרא בשמו. האקר הציע בפורום 6.9GB של נתוני עובדים כולל פרטי זיהוי ובנק ודרש 3 ביטקוין. זו תזכורת שנתוני משאבי אנוש אצל ספקי SaaS הם יעד מועדף ושיש לכלול אותם בסקרי ספקים.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "industry",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider",
+   "title": "TSMC מאשרת דליפת נתוני עובדים דרך ספק שירותי ענן",
+   "top": false,
+   "vendors": [
+    "TSMC"
+   ]
+  },
+  {
+   "body": "תוקף ניצל פרטי גישה פרוצים כדי להשיג פרטי גישה נוספים ולגשת לחשבונות לקוחות של פלטפורמת ה-web scraping הצ׳כית, שיש לה כ-91 אלף לקוחות, בין 9 ל-10 בנובמבר. לפי הודעה שלקוח שיתף נחשפו בין היתר גיבובי סיסמאות, קודי שחזור 2FA ואסימוני התחברות של Google ו-GitHub, ו-Apify החליפה סודות פנימיים וביטלה חיבורי OAuth. ארגונים שמשתמשים ב-Apify צריכים להחליף סיסמאות, לאפס 2FA ולסובב סודות שמאוחסנים ב-Actors.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/apify-confirms-customer-data-accessed-in-cyberattack/",
+   "title": "Apify מאשרת גישה לנתוני לקוחות לאחר שימוש בפרטי גישה פרוצים",
+   "top": false,
+   "vendors": [
+    "Apify",
+    "GitHub",
+    "Google"
+   ]
+  },
+  {
+   "body": "עיריית אוסקה הודיעה שיותר ממיליון כתובות דוא״ל של תושבים נחשפו דרך Arara, ספק הדיוור של TKC Corporation, ולפי Arara המתקפה ב-2 בנובמבר חשפה 77 מיליון כתובות. התוקפים השתמשו בשירות כדי לשלוח הודעות זדוניות שהתחזו לחברות אשראי ומוסדות פיננסיים. ארגונים צריכים לבדוק את ספקי הדיוור שלהם, לאכוף DMARC ולהזהיר לקוחות מפני דיוג.",
+   "cves": [],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "retail",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/city-of-osaka-japan-email-data-breach",
+   "title": "פריצה לשירות הדיוור Arara ביפן חשפה 77 מיליון כתובות דוא״ל של כ-400 לקוחות, כולל עיריית אוסקה ו-Sega",
+   "top": false,
+   "vendors": [
+    "Arara",
+    "TKC",
+    "Sega"
+   ]
+  },
+  {
+   "body": "לפי רשות הביטחון הלאומית של נורווגיה הגישה הלא מורשית למערכת ההזמנות של Amadeus נסגרה ב-23 בספטמבר ונמשכה אולי שלוש שנים לפחות, ועשויים היו לדלוף מספרי דרכון, פרטי קשר ומסלולי נסיעה. SAS מעריכה ש-350,164 נוסעים עשויים להיות מושפעים ו-Finnair מדברת על כ-116 אלף הזמנות. הידיעה פורסמה ב-10 בנובמבר, וחברות תחבורה ותיירות צריכות לבחון את החשיפה דרך מערכות GDS ולהזהיר לקוחות מפני הונאות.",
+   "cves": [],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "Realtid",
+   "source_url": "https://www.realtid.se/it-tech/sas-tiger-om-datalackan-350-000-resenarer-far-inget-besked/",
+   "title": "פריצה ממושכת ל-Amadeus חשפה נתוני הזמנות של נוסעי SAS, Finnair ו-Norwegian",
+   "top": false,
+   "vendors": [
+    "Amadeus",
+    "SAS",
+    "Finnair",
+    "Norwegian"
+   ]
+  },
+  {
+   "body": "הקבוצה ניצלה ציוד תקשורת פרוץ ברשתות מפעילים כדי ליירט שיחות והודעות SMS, בעיקר של משתמשים בטייוואן. היכולת ליירט SMS מחלישה כל מנגנון אימות שמבוסס על קוד בהודעה. מומלץ להעביר חשבונות רגישים לאימות עמיד לדיוג כמו FIDO2 ולהפסיק להסתמך על SMS.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "איומים",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks/",
+   "title": "SilentAir: קבוצת ריגול ממלכתית השתלטה על ציוד ברשתות סלולר באסיה ויירטה קודי 2FA ב-SMS",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "ארנקים שנמכרו על ידי המשווק הכילו שתלים ששולחים את מילות השחזור דרך רשת סלולרית, וקושחה 2.13.1 חוסמת לכידות חדשות אך לא כאלה שכבר בוצעו. משתמשים שרכשו מהמשווק צריכים להעביר נכסים לארנק חדש שנרכש מערוץ רשמי. קרנות ופירמות השקעה שמחזיקות קריפטו צריכות לרכוש ציוד אחסון קר ישירות מהיצרן בלבד.",
+   "cves": [],
+   "id": "i24",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
+   "title": "Trezor מאשרת שתלי חומרה בארנקי Safe 5 שנמכרו דרך המשווק CryptoBilis",
+   "top": false,
+   "vendors": [
+    "Trezor",
+    "CryptoBilis"
+   ]
+  },
+  {
+   "body": "ה-ICO קיבל 1,371 דיווחים על אירועי סייבר ביולי עד ספטמבר 2026 ו-4,604 דיווחי אבטחת מידע בסך הכל, שיא לכל הזמנים, בעוד דיווחי כופרה ירדו. עם זאת נפתחו חקירות רק ב-18 מקרים ורובם נסגרו בטיפול לא פורמלי. הקבוצות הבולטות לפי Sophos הן Qilin, The Gentlemen ו-n0n.",
+   "cves": [],
+   "id": "i25",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "retail",
+    "industry",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/record-number-of-cyber-incidents-reported-to-uk-regulator",
+   "title": "רשות הפרטיות הבריטית רשמה מספר שיא של 1,371 אירועי סייבר ברבעון השלישי",
+   "top": false,
+   "vendors": [
+    "ICO"
+   ]
+  },
+  {
+   "body": "לפי דיווח בכלכליסט שצוטט ב-9 בנובמבר, Cyberstarts צפויה להשקיע כ-300 מיליון דולר בסבב, שיכפיל כמעט את השווי של 12 מיליארד דולר מיוני 2026. החברה לא אישרה את הנתונים והם עשויים להשתנות. הידיעה ממחישה את הביקוש לפתרונות אבטחת נתונים וסוכני AI.",
+   "cves": [],
+   "id": "i26",
+   "israel": true,
+   "published": "2026-11-09",
+   "section": "ישראל",
+   "sectors": [
+    "incubator",
+    "capital",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "ValueAdd VC",
+   "source_url": "https://valueaddvc.com/pulse/cyera-20b-round-advances-cyberstarts-300m-2026",
+   "title": "דיווח: Cyera הישראלית בשלבים מתקדמים של גיוס כ-800 מיליון דולר לפי שווי של כ-20 מיליארד דולר",
+   "top": false,
+   "vendors": [
+    "Cyera",
+    "Cyberstarts"
+   ]
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "פריצה ל-Maileva של La Poste חשפה שמות וכתובות של כ-22 מיליון בני אדם דרך ספק הפקת מסמכים.",
+  "השבתה של יותר משלוש שעות ב-AWS US-EAST-1 שיבשה התחברות דרך IAM Identity Center, ללא סימן למתקפה.",
+  "Meta נקנסה ב-805 מיליון אירו באיטליה על גישה לגלריית התמונות באנדרואיד ללא הסכמה ספציפית.",
+  "Expedia נפרצה דרך מפתח ספק של Qubole, ו-n0n טוענת לכמעט מיליארד רשומות, וב-Cursor התברר שמפתח שנגנב מ-Fireworks AI הוביל לתוסף נגוע.",
+  "ה-FBI מזהיר מפני ARTEX, כלי תקיפה אוטונומי מבוסס AI, ו-Citrix, Palo Alto ו-Fortinet פרסמו תיקונים קריטיים שיש להתקין."
+ ],
+ "tasks": [
+  "לעדכן NetScaler ADC, Gateway ו-Console לגרסאות המתוקנות של Citrix ואת Secure Access Client בתחנות.",
+  "לשדרג FortiClient ל-7.4.8 או 7.2.15 ומעלה בכל התחנות ולעדכן Panorama לגרסת התיקון של CVE-2026-0330.",
+  "למפות מפתחות API וחשבונות שירות שניתנו לספקי אנליטיקה, AI ופלטפורמות נתונים ולהחליף את אלה שאינם בשימוש או חשופים.",
+  "לוודא שקיימת גישת חירום לחשבונות AWS שאינה תלויה ב-IAM Identity Center ושהתרעות בטיחות אינן תלויות בדוא״ל ענן בלבד.",
+  "לבדוק אצל ספקי דיוור והפקת מסמכים אילו נתונים אישיים הם מחזיקים ומה מחויבות ההודעה שלהם על אירוע.",
+  "לבדוק בתחנות מפתחים התקנה של תוסף Claude Code בגרסאות 2.1.312 או 2.1.313 מ-Cursor Marketplace."
+ ],
+ "window": "24 שעות אחרונות"
+}

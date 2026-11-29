@@ -1,0 +1,338 @@
+{
+ "date": "2026-11-11",
+ "deadlines": [
+  {
+   "date": "2026-11-24",
+   "source_url": "https://securityonline.info/november-2026-patch-tuesday/",
+   "title": "מועד יעד פדרלי של CISA לתיקון CVE-2026-124194 ב-Outlook לאחר הוספתה ל-KEV"
+  }
+ ],
+ "headline": {
+  "body": "התביעה בפריז קבעה כי משמרות המהפכה עמדו מאחורי מתקפת 12 באוקטובר, שהעלתה את הטמפרטורה במקררים של כ-700 סופרמרקטים לכ-50 מעלות במשך כשש שעות. סוכנות הסייבר הצרפתית ANSSI ייחסה את המתקפה לקבוצת Shahid Kaveh, וצרפת זימנה את שגריר איראן ותבקש סנקציות ברמה האירופית. האירוע מגדיר מחדש את הסיכון לבקרי OT בשרשרת הקירור, גם בישראל.",
+  "source_name": "SecurityWeek (AP)",
+  "source_url": "https://www.securityweek.com/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/",
+  "title": "צרפת מייחסת לאיראן את מתקפת מערכות הקירור בסופרמרקטים ותדרוש סנקציות אירופיות"
+ },
+ "items": [
+  {
+   "body": "התביעה בפריז פתחה בחקירה פלילית וקבעה כי מתקפת 12 באוקטובר בוצעה בשירות איראן, ו-ANSSI ייחסה אותה לקבוצת Shahid Kaveh. הטמפרטורות הגיעו לכ-50 מעלות במשך כשש שעות, ורשת Intermarché דיווחה על הפסדים של עשרות מיליוני אירו ביום אחד. ארגונים המפעילים קירור מסחרי או מחסני קירור צריכים לנתק בקרים מגישה ישירה מהאינטרנט ולבחון את ערוצי הגישה של ספקי השירות.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek (AP)",
+   "source_url": "https://www.securityweek.com/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/",
+   "title": "צרפת: משמרות המהפכה האיראניים עמדו מאחורי השתלטות על מערכות הקירור בכ-700 סופרמרקטים",
+   "vendors": []
+  },
+  {
+   "body": "החוקרים Shubham Shah ו-Sam Curry הגיעו לקונסולת Apache Felix של OpenIDM שנותרה עם סיסמת ברירת המחדל, הריצו קוד על שרת הזהויות, השתלטו על חשבונות לקוחות ופתחו והתניעו רכב בדיקה מרחוק. לפי הדיווח, באוסטרליה נמצאו פרטי מנהל בקוד האפליקציה, והפגיעות בארצות הברית תוקנה כשעתיים לאחר הדיווח. יבואנים ויצרנים המפעילים PingIDM או ForgeRock צריכים לבדוק את הנתיב /system/console ולא להסתמך על כללי WAF להסתרת דפי ניהול.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "automotive"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/default-adminadmin-server-password.html",
+   "title": "דיפולט admin:admin בשרת ForgeRock אפשר השתלטות על חשבונות ורכבים של שני מותגי רכב",
+   "vendors": [
+    "ForgeRock",
+    "Ping Identity"
+   ]
+  },
+  {
+   "body": "לפי Wiz, בין 14 ל-26 באוקטובר תוקף השתמש בפרטי גישה של חשבון ה-AWS שבו משתמשת פלטפורמת Qubole כדי להיכנס לחשבונות של מספר לקוחות. רוב תפקידי ה-IAM שנוצלו כבר לא היו בשימוש, אך עדיין נתנו אמון בחשבון של Qubole. יש למפות תפקידי IAM שנותנים אמון לחשבונות צד שלישי, להסיר תפקידים לא פעילים ולבדוק אירועי AssumeRole חריגים.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html",
+   "title": "תוקף ניצל את הגישה המהימנה של Qubole לחשבונות AWS של לקוחות וגנב סודות ונתונים",
+   "vendors": [
+    "Qubole",
+    "AWS",
+    "Wiz"
+   ]
+  },
+  {
+   "body": "התוקפים פרסמו את bee-js 13.3.0 ואת Swarm Desktop 0.56.2 עם קוד שגונב את מפתח הארנק והסיסמה של צומת Swarm ומתקין דלת אחורית ב-Windows, macOS ו-Linux. הגרסאות הוסרו ופורסם עדכון נקי, אך ההסרה אינה מנקה מכונות שכבר נפגעו. צוותי פיתוח צריכים לבדוק תלויות, לנעול גרסאות ולהגביל הרשאות של צינורות השחרור האוטומטיים.",
+   "cves": [],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html",
+   "title": "מתקפת שרשרת אספקה: גרסאות זדוניות של bee-js ו-Swarm Desktop פורסמו דרך מנגנון השחרור של Ethersphere",
+   "vendors": [
+    "Ethersphere"
+   ]
+  },
+  {
+   "body": "הבנק הצרפתי אישר כי התוקפים השתמשו בפלטפורמה של אחד מספקיו ובחשבון של הבנק עצמו לביצוע העברות לבנקים אחרים, והשעה חלק מהפעולות. דיווחים מעריכים את הנזק בכ-118 מיליון אירו, והבנק מסר כי אינו יכול לאמת את הסכום וכי לקוחות לא נפגעו. הידיעה מלפני כשבוע ונכללת בשל רלוונטיות לגופים פיננסיים: יש לבחון הרשאות ספקים לחשבונות תפעוליים ובקרות כפולות על העברות.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-04",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider",
+   "title": "Crédit Mutuel Arkéa: תקיפה דרך ספק שירות אפשרה העברות כספים במאות מיליוני אירו",
+   "vendors": []
+  },
+  {
+   "body": "לפי SOCRadar, החברה הסקוטית לשירותי נדל״ן נוספה לפורטל הסחיטה של קבוצת TheGentlemen, ובדגימת יומני גונבי מידע הופיעו פאנל הניהול, פורטל הלקוחות ודף הכניסה הראשי שלה. מדובר בטענה של התוקפים שלא אומתה, והידיעה מלפני כשישה ימים. חברות נדל״ן וניהול נכסים צריכות לנטר דליפות פרטי גישה, לאכוף MFA בפורטלים ולהחליף סיסמאות שנחשפו.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-05",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "realestate"
+   ],
+   "severity": "בינוני",
+   "source_name": "SOCRadar",
+   "source_url": "https://socradar.io/data-breach/mcewan-fraser-legal-thegentlemen-ransomware-2026/",
+   "title": "סוכנות נדל״ן סקוטית McEwan Fraser Legal נרשמה באתר ההדלפות של TheGentlemen",
+   "vendors": []
+  },
+  {
+   "body": "היצרנית היפנית Iris Ohyama, מפעילת פלטפורמת Iris Plaza, דיווחה כי תוקפים פרצו לשירות ענן של צד שלישי שבו השתמשה. האירוע מצטרף לגל פריצות ביפן שהוביל להחלטת ממשלה על חבילת חירום. יש לכלול שירותי ענן חיצוניים בסקר הספקים ולבחון אילו נתוני לקוחות נשמרים אצלם.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/",
+   "title": "Iris Plaza: פריצה לשירות ענן חיצוני עלולה הייתה לחשוף מידע של כ-7.7 מיליון לקוחות",
+   "vendors": []
+  },
+  {
+   "body": "Microsoft תיקנה את CVE-2026-124194 ב-Outlook, שמנוצלת לגניבת גיבובי NTLMv2 כאשר המשתמש פותח קובץ הודעה זדוני, ו-CISA הוסיפה אותה לקטלוג KEV. בין התיקונים הקריטיים נמצאות גם Windows Search RCE (CVE-2026-116928) ו-LDAP RCE (CVE-2026-119958). יש לתעדף את Outlook, שרתי Exchange ושירותים חשופים, ולצמצם תעבורת NTLM יוצאת.",
+   "cves": [
+    "CVE-2026-124194",
+    "CVE-2026-116928",
+    "CVE-2026-119958"
+   ],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "קריטי",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
+   "title": "Patch Tuesday נובמבר: יותר מ-1,000 תיקונים ופגיעות Outlook מנוצלת בפועל",
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Google תיקנה את CVE-2026-125350, פגיעות use-after-free ברכיב ה-XML שמנוצלת בפועל, לצד שמונה פגיעויות נוספות. התיקון כלול בגרסאות 157.0.8103.50 ו-157.0.8103.51. יש לאכוף עדכון דפדפנים בארגון ולוודא הפעלה מחדש של הדפדפן.",
+   "cves": [
+    "CVE-2026-125350"
+   ],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-10",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/chrome-update-patches-exploited-xml-zero-day-eighth-this-year/",
+   "title": "Chrome: פגיעות Zero-Day שמינית השנה מנוצלת ברכיב XML",
+   "vendors": [
+    "Google"
+   ]
+  },
+  {
+   "body": "CVE-2026-19868 מאפשרת למשתמש עם פרטי גישה תקפים לשיטת אימות חלופית לעקוף את בקרות SAML, כולל MFA שנאכף דרך SAML. SonicWall בדקה דיווח על ניצול אפשרי, ו-CISA הוסיפה את הפגיעות לקטלוג KEV. יש לעדכן את חומות האש ולבטל שיטות אימות חלופיות שאינן בשימוש.",
+   "cves": [
+    "CVE-2026-19868"
+   ],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html",
+   "title": "SonicWall SonicOS: עקיפת SAML ו-MFA ב-SSL-VPN נוספה לקטלוג KEV",
+   "vendors": [
+    "SonicWall"
+   ]
+  },
+  {
+   "body": "CVE-2026-123158 פוגעת במערכות Linux המריצות OpenSSH על ספריית musl ללא PAM, כולל תצורת ברירת המחדל של Alpine Linux, ומאפשרת כניסה לחשבונות שהוגדרו ללא סיסמה שמישה. ניסיונות ניצול נצפו תוך שעות מהפרסום, בעיקר מבוטנטים וכורי מטבעות. יש לעדכן ל-OpenSSH 10.6p2 ולבדוק קונטיינרים ותמונות מבוססות Alpine.",
+   "cves": [
+    "CVE-2026-123158"
+   ],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/hackers-exploiting-sshole-authentication-bypass-in-openssh/",
+   "title": "SSHole ב-OpenSSH מנוצלת: כניסה לחשבונות ללא סיסמה במערכות musl",
+   "vendors": [
+    "OpenSSH",
+    "Alpine Linux"
+   ]
+  },
+  {
+   "body": "CVE-2026-119977 פוגעת בגרסאות 4.7 עד 7.1.3 ומאפשרת לתוקף ללא חשבון להריץ קוד דרך קובץ ההתקנה שנפרס זמנית בתיקייה wp-content/upgrade, ו-CISA אישרה ניצול. החוקר שגילה את הפגיעות ממליץ לחסום גישת רשת לתיקייה זו לפני ביצוע העדכון. יש לעדכן אתרי WordPress ארגוניים בחלון מבוקר.",
+   "cves": [
+    "CVE-2026-119977"
+   ],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
+   "title": "WordPress: פגיעות מנוצלת במהלך עדכון ליבה, גם התקנת התיקון עלולה לחשוף",
+   "vendors": [
+    "WordPress"
+   ]
+  },
+  {
+   "body": "תוקפים מנצלים שרשרת של ארבע פגיעויות ב-Plex Media Server על התקני QNAP NAS. QNAP קוראת לעדכן את Plex Media Server לגרסה האחרונה דרך App Center. יש לבדוק התקני NAS בארגון ולהסיר אפליקציות שאינן נחוצות.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/plex2shell-exploited-against-qnap-nas-users/",
+   "title": "Plex2Shell מנוצלת נגד התקני QNAP NAS",
+   "vendors": [
+    "QNAP",
+    "Plex"
+   ]
+  },
+  {
+   "body": "CISA, FBI, HHS, USDA ו-DOT הזהירו כי שחקני איום תוקפים בקרים חשופים לאינטרנט כדי לשנות הגדרות ולהכניס יחידות למחזורי חימום והפשרה, מה שעלול לגרום לאובדן מלאי ולסכנת שריפה. ההתרעה מצביעה על עקיפת אימות, הזרקת קוד ותצורות חלשות. מחסני קירור, חברות לוגיסטיקה ומפעלי מזון צריכים למפות בקרים חשופים, להחליף סיסמאות ברירת מחדל ולהוסיף התרעות טמפרטורה עצמאיות.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-09",
+   "section": "איומים",
+   "sectors": [
+    "logistics",
+    "retail",
+    "health"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html",
+   "title": "התרעה אמריקנית משותפת: תקיפה פעילה של בקרי קירור ומערכות ניטור שרשרת קירור",
+   "vendors": []
+  },
+  {
+   "body": "בעקבות המתקפות באירופה פנה מערך הסייבר לרשתות השיווק, לחברות המזון ולמרכזים הלוגיסטיים בישראל וביקש בדיקה מיידית של מערכות הקירור וההקפאה, בדגש על ממשקי גישה מרחוק לטכנאים ולספקים. ההנחיות כוללות הסרת חשיפה ישירה לאינטרנט, החלפת סיסמאות ברירת מחדל, MFA לכל גישה מרחוק והתרעות עצמאיות על שינויי טמפרטורה, ודיווח על פעילות חריגה למוקד 119. לקוחות בתחום הלוגיסטיקה והנדל״ן המסחרי צריכים לכלול גם בקרי HVAC ומערכות מבנה חכם בבדיקה.",
+   "cves": [],
+   "id": "i15",
+   "israel": true,
+   "published": "",
+   "section": "ישראל",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "severity": "גבוה",
+   "source_name": "כאן חדשות",
+   "source_url": "https://www.kan.org.il/content/kan-news/local/1115360/",
+   "title": "מערך הסייבר הלאומי לרשתות השיווק, חברות המזון והמרכזים הלוגיסטיים: בדקו מיד את מערכות הקירור",
+   "vendors": []
+  },
+  {
+   "body": "הממשלה תקים צוות מומחים במשרד הכלכלה עד סוף נובמבר, צוות חילוץ סייבר ציבורי ופרטי לתגובה ראשונית בחברות שנפגעו, וצוות נוסף לחיזוק חברות פגיעות. החבילה נשענת גם על סמכויות הגנה אקטיבית שאושרו באוקטובר. חברות ישראליות הפועלות ביפן או עם ספקים יפניים צריכות לעקוב אחר דרישות הדיווח והשיתוף שיתפתחו.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-06",
+   "section": "רגולציה בעולם",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "SecurityWeek (AP)",
+   "source_url": "https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks/",
+   "title": "יפן מאשרת חבילת חירום של 10 מיליארד ין לאבטחת סייבר לאחר גל פריצות",
+   "vendors": []
+  },
+  {
+   "body": "לפי Apiiro, בחירה באפשרות לאשר פקודה ולא לשאול שוב עלולה לשמור את הפקודה כולל סודות בקובץ .claude/settings.local.json, וקבצים כאלה נמצאו במאגרים ציבוריים. מחיקת הקובץ אינה מספיקה כי הוא נשאר בהיסטוריית git ובמזלגות. יש להוסיף את הקובץ ל-gitignore, לסרוק מאגרים ולהחליף כל סוד שהופיע בו.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-07",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+   "title": "קובץ ההרשאות של Claude Code חושף סיסמאות ומפתחות ב-1,122 מאגרים ציבוריים ב-GitHub",
+   "vendors": [
+    "Anthropic",
+    "GitHub",
+    "Apiiro"
+   ]
+  }
+ ],
+ "summary": [
+  "צרפת ייחסה רשמית לקבוצה של משמרות המהפכה האיראניים את מתקפת החבלה במערכות הקירור של כ-700 סופרמרקטים, והוכרז על מהלך לסנקציות אירופיות.",
+  "רשויות בארצות הברית פרסמו התרעה משותפת על תקיפה פעילה של בקרי קירור ומערכות ניטור שרשרת קירור, ומערך הסייבר הלאומי פנה לרשתות שיווק, חברות מזון ומרכזים לוגיסטיים בישראל לבדיקה מיידית.",
+  "עדכוני Microsoft לחודש נובמבר כוללים מעל 1,000 תיקונים ופגיעות Outlook מנוצלת בפועל (CVE-2026-124194) שנוספה לקטלוג KEV.",
+  "פגיעויות מנוצלות נוספות דורשות טיפול מהיר: Chrome (CVE-2026-125350), SonicWall SonicOS (CVE-2026-19868), OpenSSH SSHole (CVE-2026-123158) ו-WordPress (CVE-2026-119977).",
+  "אירועי שרשרת אספקה בעולם התוכנה: גישה אמינה של Qubole לחשבונות AWS של לקוחות נוצלה לגניבת סודות, וגרסאות זדוניות של bee-js ו-Swarm Desktop הופצו דרך מנגנון השחרור של הפרויקט.",
+  "חוקרים השתלטו על חשבונות לקוחות של שני מותגי רכב, ובכלל זה פתיחת דלתות והתנעה מרחוק, בגלל קונסולת ניהול ForgeRock שנותרה עם סיסמת ברירת מחדל."
+ ],
+ "tasks": [
+  "להפיץ ולהתקין את עדכוני Microsoft לנובמבר בעדיפות ל-Outlook (CVE-2026-124194) ולשרתי Exchange, ולחסום תעבורת SMB ו-NTLM יוצאת לאינטרנט.",
+  "לעדכן SonicWall SonicOS, Chrome לגרסה 157.0.8103.50 ומעלה, OpenSSH ל-10.6p2 ואתרי WordPress, ולאמת ביצוע בדוח סריקה.",
+  "אצל לקוחות לוגיסטיקה, קירור ונדל״ן מסחרי: למפות בקרי קירור ו-HVAC החשופים לאינטרנט, להחליף סיסמאות ברירת מחדל ולאכוף MFA על גישת ספקים, בהתאם להנחיית מערך הסייבר.",
+  "לבדוק תפקידי IAM בענן שנותנים אמון לחשבונות צד שלישי ולהסיר תפקידים לא פעילים, בעקבות אירוע Qubole.",
+  "לסרוק מאגרי קוד ארגוניים לאיתור הקובץ .claude/settings.local.json וסודות חשופים, ולהחליף כל סוד שנמצא.",
+  "אצל לקוחות רכב: לבדוק חשיפת קונסולות ניהול של מערכות זהות לקוחות (ForgeRock או PingIDM) וסיסמאות ברירת מחדל."
+ ],
+ "window": "24 שעות אחרונות",
+ "generated_at": "2026-11-11T04:50:00Z",
+ "reviewed_at": null
+}

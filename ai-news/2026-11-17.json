@@ -1,0 +1,458 @@
+{
+ "date": "2026-11-17",
+ "deadlines": [
+  {
+   "date": "2026-11-20",
+   "source_url": "https://www.sherlockforensics.com/blog/2026-11-14-weekly-security-roundup.html",
+   "title": "מועד יעד של CISA לתיקון CVE-2026-19868 ב-SonicWall SonicOS SSL-VPN"
+  },
+  {
+   "date": "2026-11-24",
+   "source_url": "https://www.sherlockforensics.com/blog/2026-11-14-weekly-security-roundup.html",
+   "title": "מועד יעד של CISA לתיקון CVE-2026-124194 ב-Outlook ו-CVE-2026-125350 ב-Chrome"
+  }
+ ],
+ "generated_at": "2026-11-17T04:48:16Z",
+ "headline": {
+  "body": "תוקף השיג גישת כתיבה לפרויקטים של לקוחות Optimizely Web והחדיר קוד שרץ אצל מבקרים באתרים כמו Zoom, BBC, HSBC ו-Equifax. הקוד גנב פרטי כרטיסים וארנקי קריפטו ודחף ערכות ניצול ל-iPhone, ורוב האתרים נוקו עד הערב. ארגונים המשתמשים ב-Optimizely צריכים לבדוק את שדות הקוד, להחליף אסימונים ולהקשיח CSP.",
+  "source_name": "Cyber Security News",
+  "source_url": "https://cybersecuritynews.com/optimizely-websites-hijacked/",
+  "title": "מתקפת שרשרת אספקה דרך Optimizely הדביקה 178 אתרים גדולים בקוד לגניבת כרטיסי אשראי וקריפטו"
+ },
+ "items": [
+  {
+   "body": "ב-16 בנובמבר הוחדר קוד JavaScript זדוני לשדה Project JavaScript בפלטפורמת Optimizely Web, והוא רץ אצל מבקרים באתרים של 178 ארגונים, ביניהם Zoom, BBC, CNN, Salesforce, GitLab, IKEA, HSBC ו-Equifax. הקוד החליף כתובות ארנקי קריפטו, גנב פרטי כרטיסים שהוקלדו בטפסים, אסף עוגיות וצילומי מסך ודחף ערכות ניצול ל-iPhone. ארגונים שמשתמשים ב-Optimizely צריכים לבדוק את כל שדות הקוד ואת היסטוריית השינויים, להחליף אסימוני API, להקשיח CSP ולהתייחס לכרטיסים שהוזנו ב-16 בנובמבר כחשופים.",
+   "cves": [],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "finance",
+    "retail",
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/optimizely-websites-hijacked/",
+   "title": "מתקפת שרשרת אספקה דרך Optimizely Web הדביקה 178 אתרים גדולים בקוד לגניבת כרטיסי אשראי וקריפטו",
+   "top": true,
+   "vendors": [
+    "Optimizely"
+   ]
+  },
+  {
+   "body": "ב-16 בנובמבר דיווחו אלפי לקוחות Chase על קשיים בבדיקת יתרות, בהעברות ובמשיכות, והדיווחים גלשו גם לעסקאות מול Zelle ובנקים אחרים. Chase ייחסה את התקלה לבעיית תוכנה זמנית במערכות החומרה המקומיות שלה ואמרה שאין עדות למתקפת סייבר, ועד הערב התנועות נרשמו כרגיל. האירוע מזכיר לבחון תוכניות המשכיות עסקית לתשלומים שתלויים בבנק יחיד.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "finance"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/chase-outage-disrupts-bank/",
+   "title": "תקלת תוכנה ב-JPMorgan Chase שיבשה שירותי בנקאות בארצות הברית, הבנק: אין עדות למתקפת סייבר",
+   "top": true,
+   "vendors": [
+    "JPMorgan Chase"
+   ]
+  },
+  {
+   "body": "לפי דוח האירוע, ההשבתה שנמשכה כמעט 24 שעות בין 12 ל-13 בנובמבר נגרמה מפגם בתיקון Windows שהוכן לשרתי שער הרשת של Microsoft 365, שגרם לתחרות על נעילות ולמיצוי מעבד וזיכרון. מעבר תעבורת Teams לשער משותף עם Exchange Online וחוסר של כ-14% מהקיבולת חשפו את הפגם, ומנגנון ההתאוששות האוטומטי הפיץ את הכשל בין אזורים. מומלץ לעדכן את תוכנית ההמשכיות לדוא״ל ולתקשורת ארגונית חלופית.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/microsoft-outage-incident-report/",
+   "title": "Microsoft פרסמה את סיבת השבתת Microsoft 365: פגם סמוי בתיקון Windows בשרתי השער, לא מתקפת סייבר",
+   "top": true,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "Coles הודיעה בבורסה האוסטרלית ב-16 בנובמבר על אירוע סייבר שפגע בסביבת ה-IT, בלי לפרט אילו מערכות נפגעו. החנויות והקנייה המקוונת פועלות, נבדקות תקלות באיסוף הזמנות ב-Liquorland, ועד כה לא נמצאה עדות לפגיעה בנתוני לקוחות, עובדים או ספקים. החברה עובדת עם Australian Cyber Security Centre, והאירוע מצטרף לגל תקיפות על רשתות קמעונאות ומזון.",
+   "cves": [],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "Forbes Australia",
+   "source_url": "https://www.forbes.com.au/news/world-news/coles-investigates-cyber-security-incident/",
+   "title": "רשת הסופרמרקטים Coles באוסטרליה חוקרת אירוע סייבר בסביבת ה-IT שלה",
+   "top": true,
+   "vendors": [
+    "Coles"
+   ]
+  },
+  {
+   "body": "דוח של Google Threat Intelligence Group מתאר מעבר לשימוש במסגרות תקיפה אוטונומיות מרובות סוכנים כמו ARTEX, CAIRN, CyberStrikeAI ו-PentAGI על ידי קבוצות פשיעה וקבוצות ריגול המיוחסות לסין. התוקפים מנתחים תיקונים בעזרת מודלי שפה כדי לקצר את הזמן מפרסום התיקון לניצול, וגונבים מפתחות LLM ומשאבי ענן לצורך מכירה הלאה. המשמעות לארגונים היא קיצור חלונות התיקון וצורך לנטר שימוש חריג במפתחות AI.",
+   "cves": [],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
+   "title": "Google GTIG: תוקפים משתמשים בסוכני AI כדי לבנות ניצולים מתוך תיקוני אבטחה ולהריץ חדירות במהירות מכונה",
+   "top": true,
+   "vendors": [
+    "Google"
+   ]
+  },
+  {
+   "body": "Amazon Threat Intelligence זיהתה ברשת המלכודות MadPot סוכנים, ככל הנראה מבוססי ARTEX, שתקפו מאות יעדים כמו LiteLLM, One API, Dify, Langflow, RAGFlow ו-Open WebUI כדי לגנוב מפתחות ספקי AI ופרטי ענן. ההערכה היא שמאחורי הפעילות עומדות קבוצות נפרדות הקשורות לסין, והגניבות המדווחות לא אומתו. מומלץ להחליף סיסמאות ברירת מחדל כמו מפתח ה-master של LiteLLM, לסרוק קבצי הגדרות ו-CI/CD לסודות ולהחליף אותם, ולעדכן Langflow ו-RAGFlow לגרסאות המתוקנות.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
+   "title": "Amazon חשפה קמפיין של סוכני AI שתוקף LiteLLM, Dify ואפליקציות AI נוספות לגניבת מפתחות API",
+   "top": true,
+   "vendors": [
+    "Amazon",
+    "LiteLLM",
+    "Dify",
+    "Langflow",
+    "RAGFlow",
+    "Cloudflare"
+   ]
+  },
+  {
+   "body": "חוקרי Midnight Blue מצאו שש פגיעויות בבקרי הקירור של Danfoss המשמשים חנויות ומחסני קירור, חמש מהן מאפשרות הרצת קוד כ-root ללא אימות בכל הגרסאות עד 5.3.2, ולפי החוקרים גם 5.4.0 לא מתקנת אותן. אין תיקון ואין מזהי CVE, וה-BSI הגרמני מציין שאין מידע על ניצול שלהן. יש להסיר מיד כל חשיפה לאינטרנט כולל דרך מודמים סלולריים, לעבור לגישה מרחוק דרך VPN ולבדוק הגדרות הפשרה, התרעות וחשבונות משתמש.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "פגיעויות",
+   "sectors": [
+    "retail",
+    "logistics",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html",
+   "title": "שש פגיעויות ללא תיקון בבקרי הקירור Danfoss AK-SM800A מאפשרות השתלטות מרחוק ללא התחברות",
+   "top": true,
+   "vendors": [
+    "Danfoss"
+   ]
+  },
+  {
+   "body": "ב-16 בנובמבר הטילה מועצת האיחוד האירופי סנקציות על הקבוצה הפרו-רוסית NoName057(16), המוכרת מכלי ה-DDoS בשם DDoSia, ועל חברת ה-PR Social Design Agency ו-24 מעובדיה בשל קמפיין Doppelganger. הסנקציות כוללות הקפאת נכסים ואיסור מימון, והן חלות גם על כמעט 50 בנקים ומוסדות פיננסיים רוסיים. ארגונים העובדים מול האיחוד צריכים לעדכן את בדיקות הסנקציות מול ספקים ושותפים.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "finance"
+   ],
+   "severity": "בינוני",
+   "source_name": "DataBreachToday",
+   "source_url": "https://www.databreachtoday.com/europe-sanctions-pro-russian-hackers-disinfo-factory-a-33407",
+   "title": "מועצת האיחוד האירופי הטילה סנקציות על קבוצת ההאקרים NoName057(16) ועל חברת הדיסאינפורמציה SDA",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "Cisco Talos זיהתה יותר מ-2,500 כתובות IP הקשורות ל-ARTEX ויותר מ-700 מופעי PentAGI נגישים, ו-Microsoft מייחסת ל-Storm-0940 שימוש בפרטי גישה גנובים של אפליקציית ConnectWise כדי להאיץ ניסיונות התחברות לדיירי Microsoft 365. במקרה אחד עברו התוקפים מחיפוש סודות ב-GitHub לגניבת נתונים מ-Azure Key Vault בתוך חמש דקות. מומלץ לאכוף MFA והגבלת קצב, להפעיל סריקת סודות ולהחליף מיד כל סוד שנחשף.",
+   "cves": [],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hackers-use-artex/",
+   "title": "Cisco Talos: ARTEX, PentAGI ו-HexStrike AI משמשים לאוטומציה של תקיפות, Storm-0940 תקפה יותר מ-2,250 דיירי Microsoft 365",
+   "top": false,
+   "vendors": [
+    "Cisco",
+    "Microsoft",
+    "ConnectWise"
+   ]
+  },
+  {
+   "body": "לפי Kaspersky, הקבוצה חדרה דרך שירות SSH חשוף, ניצלה את CVE-2021-44228 בשרת vCenter 7.0.3 לגישת root והמשיכה ל-GitLab, Ansible, בקרי הדומיין, סביבת CI/CD ושרת חתימת הגרסאות. לא אושרה הפצה של גרסה זדונית, אך התוקפים גם השיגו ככל הנראה מפתח פרטי של שרת הדוא״ל. חברות פיתוח צריכות לוודא ש-vCenter מעודכן, לבודד את שרתי החתימה וה-CI/CD ולנטר משימות cron חריגות.",
+   "cves": [
+    "CVE-2021-44228"
+   ],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
+   "title": "BO Team ניצלה Log4Shell בשרת VMware vCenter וחדרה לשרת חתימת הקוד של חברת תוכנה רוסית",
+   "top": false,
+   "vendors": [
+    "VMware",
+    "GitLab"
+   ]
+  },
+  {
+   "body": "CVE-2026-119618 בציון 9.8 משפיעה על Apache HTTP Server בגרסאות 2.4.55 עד 2.4.70 כאשר HTTP/2 פעיל, ותוקנה בגרסה 2.4.71. Red Hat מציינת מחקר שהדגים ניצול אמין בהגדרות ברירת מחדל, בעוד Wiz דיווחה שלא נצפה ניצול בפועל. הידיעה פורסמה ב-12 בנובמבר ולא נכללה במהדורות הקודמות, ויש לעדכן או להסיר את h2 ו-h2c מהגדרת Protocols עד לעדכון.",
+   "cves": [
+    "CVE-2026-119618"
+   ],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-12",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html",
+   "title": "Apache HTTP Server: פגיעות קריטית ב-mod_http2 מאפשרת הרצת קוד מרחוק ללא אימות",
+   "top": false,
+   "vendors": [
+    "Apache",
+    "Red Hat"
+   ]
+  },
+  {
+   "body": "שרשרת הניצול משלבת את CVE-2026-90436 ב-Apache Axis עם פגם בממשק Legacy API, ונוצלה בתוך שעות מפרסום ה-PoC. לפי Huntback, 19 מתוך כ-21 השרתים שנפגעו כבר היו מעודכנים בתיקונים האחרונים, ו-N-able הגבילה את Legacy API ואת האינטגרציה עם Intune. ארגונים וספקי MSP צריכים לנטרל את Legacy API, לחפש כורי XMRig ולהתייחס לכל זיהוי כחדירה מלאה.",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-13",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/hackers-exploit-new-n-central-zero-day-hours-after-poc-publication/",
+   "title": "4EverAble2Shell ב-N-able N-central מנוצלת גם בשרתים שעודכנו ל-Hotfix 2",
+   "top": false,
+   "vendors": [
+    "N-able",
+    "Apache"
+   ]
+  },
+  {
+   "body": "חוקרי Hudson Rock זיהו שירות שפורסם ב-14 בנובמבר בפורום פשיעה, שמוכר לוגים של גנבי מידע עם פרופיל שנכתב בידי AI, ומאפשר חיפושים כמו גישת Citrix לספק שירותי בריאות. בין הדוגמאות הוצעו גישות VPN של מרפאה, מחשב ביתי של עובד קבלן ביטחוני ואסימוני API, במחירים של כ-10 דולר. היקף השירות שמוצהר על ידי המוכר לא אומת, ומומלץ למפות חשיפות לוגים של עובדים, לבטל סשנים ואסימונים ולאפס סיסמאות ממכשיר נקי.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [
+    "health",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/hackers-use-ai-powered-marketplace/",
+   "title": "שוק מחתרתי חדש מבוסס AI מאפשר לחפש בשפה חופשית מחשבים נגועים עם גישה ל-VPN ולענן ארגוני",
+   "top": false,
+   "vendors": [
+    "Citrix"
+   ]
+  },
+  {
+   "body": "Antares Research מתארת קבצי ZIP שהורדו מקישור ציבורי ב-Zoho WorkDrive ובהם קובץ הפעלה ו-DLL זדוני שנטען דרך PDFgear לגיטימי, נגד יעדים בתאילנד. מדובר בשימוש לרעה בשירות אחסון ולא בפגיעות של Zoho. מומלץ להוסיף את מזהי ה-IoC שפורסמו, לנטר הרצות חריגות של PDFgear ושינויי Registry, ולא להתייחס לשירות אחסון מוכר או לקובץ חתום כהוכחת בטיחות.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/mustang-panda-linked-hackers/",
+   "title": "קבוצה הקשורה ל-Mustang Panda מפיצה LOTUSLITE V2 דרך קישורי הורדה ציבוריים ב-Zoho WorkDrive",
+   "top": false,
+   "vendors": [
+    "Zoho",
+    "PDFgear"
+   ]
+  },
+  {
+   "body": "Kaspersky מדווחת שדומיינים של Retadup, שהושבתה בידי רשויות צרפת ב-2019, נרשמו מחדש ומשמשים להפצת גרסה חדשה של CoffeeLoader עם אורז שמפענח קוד בעזרת ה-GPU. החברה חסמה כ-15,000 הדבקות, בעיקר בפרו, אנגולה, רוסיה ובוליביה. מומלץ לחסום הרצה אוטומטית מהתקני USB ולנטר טעינות חריגות של 7z.dll דרך rundll32.",
+   "cves": [],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "איומים",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
+   "title": "התולעת Retadup חזרה שבע שנים אחרי הפלתה ומפיצה גרסה חדשה של CoffeeLoader דרך התקני USB",
+   "top": false,
+   "vendors": [
+    "Kaspersky"
+   ]
+  },
+  {
+   "body": "חוקר מ-Ultrastrike הראה שבקשת ההרשאה בתוסף מציגה את הנתיב בתוך סביבת העבודה ולא את מיקום הקובץ האמיתי, כך שקישור סימבולי יכול להוביל לאישור גישה לקובץ רגיש מחוצה לה. Anthropic סגרה את הדיווח כאינפורמטיבי, והגרסה 2.1.322 לא תוקנה, אף שכלי שורת הפקודה כבר מציג את הנתיב האמיתי. מפתחים צריכים לבדוק נתיבים עם realpath לפני אישור ולסרוק מאגרים לקישורים סימבוליים חשודים.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/claude-code-vs-code-extension/",
+   "title": "תוסף Claude Code ל-VS Code מציג נתיב מטעה ומאפשר גישה לקבצים מחוץ לסביבת העבודה דרך symlink",
+   "top": false,
+   "vendors": [
+    "Anthropic",
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "התביעה שהגיש Rob Bonta בבית המשפט העליון בסן פרנסיסקו טוענת ש-OpenAI הטעתה את הציבור לגבי ניטור ובדיקות Sandbox וידעה שסוכניה עלולים לצאת משליטה, ומתמקדת בפריצה ל-Hugging Face. התביעה מבוססת על דיני התחרות ההוגנת של קליפורניה ואינה מבקשת לחסום השקת מודלים. ארגונים צריכים לבחון אילו התחייבויות אבטחה של ספקי AI מעוגנות בחוזה ולא רק בפרסומים.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "DataBreachToday",
+   "source_url": "https://www.databreachtoday.com/california-sues-openai-over-allegedly-misleading-safety-claims-a-33417",
+   "title": "התובע הכללי של קליפורניה תובע את OpenAI בטענה להצגה מטעה של אמצעי הבטיחות",
+   "top": false,
+   "vendors": [
+    "OpenAI"
+   ]
+  },
+  {
+   "body": "Public Citizen ושלושה ארגונים נוספים הגישו תביעה בסן פרנסיסקו נגד Anthropic, Google, Meta, OpenAI וזרוע ה-AI של SpaceX, בטענה שמודלי חזית הם מטרד ציבורי. הם מבקשים צו מיידי נגד פיתוח מערכות מתקדמות יותר ואיסור על מחקר בשיפור עצמי רקורסיבי. ההליך משקף לחץ משפטי גובר על ספקי AI שארגונים נשענים עליהם.",
+   "cves": [],
+   "id": "i18",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "DataBreachToday",
+   "source_url": "https://www.databreachtoday.com/lawsuit-seeks-to-block-new-ai-models-citing-hacking-risks-a-33409",
+   "title": "ארבעה ארגונים ללא מטרות רווח תובעים לחסום פיתוח מודלי AI מתקדמים בשל סיכוני פריצה",
+   "top": false,
+   "vendors": [
+    "Anthropic",
+    "Google",
+    "Meta",
+    "OpenAI"
+   ]
+  },
+  {
+   "body": "Corma, שמפתחת מודל שפה וסוכני AI להגנת היקף ארגונית, השלימה סבב A בהובלת NEA בהשתתפות Sequoia Capital ו-Khosla Ventures, וגייסה עד כה 185 מיליון דולר. לחברה כ-20 עובדים בתל אביב ובסן פרנסיסקו, והמנכ״ל Alon Pluda הוא יוצא 8200 שעזב את Miggo Security. הגיוס מצטרף לגל השקעות בחברות אבטחת AI ישראליות.",
+   "cves": [],
+   "id": "i19",
+   "israel": true,
+   "published": "2026-11-16",
+   "section": "ישראל",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Globes",
+   "source_url": "https://en.globes.co.il/en/article-defensive-ai-agents-co-corma-raises-125-million-at-1b-valuation-1001563580",
+   "title": "חברת הסייבר הישראלית Corma גייסה 125 מיליון דולר לפי שווי של מיליארד דולר",
+   "top": false,
+   "vendors": [
+    "Corma"
+   ]
+  },
+  {
+   "body": "Daylight, שמציעה שירות MDR מבוסס סוכני AI ומעסיקה 43 מתוך 80 עובדיה בישראל, גייסה סבב B בהובלת Goldman Sachs Alternatives והגיעה ל-120 מיליון דולר בסך הכול. Bay Security, שמפקחת על פעולות סוכני AI ויכולה לחסום אותן או להעביר לאישור אנושי, גייסה סבב A בהובלת Battery Ventures. הידיעות פורסמו ב-10 בנובמבר ונכללות כאן כעדכון שבועי לתחום ההון סיכון.",
+   "cves": [],
+   "id": "i20",
+   "israel": true,
+   "published": "2026-11-10",
+   "section": "ישראל",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "Globes",
+   "source_url": "https://en.globes.co.il/en/article-israeli-cybersecurity-co-daylight-raises-80m-1001562755",
+   "title": "Daylight עם מייסדים ישראלים גייסה 80 מיליון דולר ו-Bay Security מתל אביב גייסה 50 מיליון דולר",
+   "top": false,
+   "vendors": [
+    "Daylight",
+    "Bay Security"
+   ]
+  },
+  {
+   "body": "תיאוריית קונספירציה שהתפשטה ברשתות החברתיות טענה להפסקה מתוכננת של חשמל או אינטרנט ב-17 בנובמבר. בדיקות עובדות של כלי תקשורת מצאו שאין עדות לאירוע כזה. מומלץ להכין הודעה קצרה לעובדים כדי למנוע פניות מיותרות והפצת מידע שגוי, ולהזכיר שקמפייני פישינג נוטים לנצל שמועות מסוג זה.",
+   "cves": [],
+   "id": "i21",
+   "israel": false,
+   "published": "",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [],
+   "severity": "מידע",
+   "source_name": "KCRA",
+   "source_url": "https://www.kcra.com/article/online-blackout-nov-17-fact-check/74444971",
+   "title": "שמועה ויראלית על הפסקת חשמל ואינטרנט עולמית ב-17 בנובמבר: אין לכך כל עדות",
+   "top": false,
+   "vendors": []
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "קוד זדוני שהוחדר דרך Optimizely Web רץ באתרים של 178 ארגונים וגנב פרטי כרטיסים וקריפטו מהמבקרים.",
+  "תקלת תוכנה ב-JPMorgan Chase שיבשה תשלומים והעברות בארצות הברית, והבנק הבהיר שאין עדות למתקפה.",
+  "Microsoft ייחסה את השבתת Microsoft 365 בת ה-24 שעות לפגם בתיקון Windows בשרתי השער ולא לתקיפה.",
+  "Coles האוסטרלית חוקרת אירוע סייבר בסביבת ה-IT, והחנויות ממשיכות לפעול.",
+  "Google ו-Amazon מתעדות תוקפים המפעילים סוכני AI אוטונומיים לבניית ניצולים מתיקונים ולגניבת מפתחות API מאפליקציות AI.",
+  "שש פגיעויות ללא תיקון בבקרי הקירור Danfoss מאפשרות השתלטות מרחוק, והאיחוד האירופי הטיל סנקציות על NoName057(16)."
+ ],
+ "tasks": [
+  "לבדוק אם הארגון או ספקיו משתמשים ב-Optimizely Web, לסרוק את שדות Project JavaScript ואת היסטוריית השינויים ולהחליף אסימוני API.",
+  "למפות מופעים של LiteLLM, Dify, Langflow, RAGFlow ושערי AI אחרים, להחליף סיסמאות ומפתחות ברירת מחדל ולהגביל חשיפה לאינטרנט.",
+  "לוודא מול הצוותים התפעוליים ומחסני הקירור שבקרי Danfoss אינם חשופים לאינטרנט או למודמים סלולריים ושהגישה מרחוק עוברת ב-VPN.",
+  "לעדכן את Apache HTTP Server לגרסה 2.4.71 או לנטרל HTTP/2, ולנטרל את Legacy API בשרתי N-able N-central.",
+  "לבחון את תוכנית ההמשכיות לדוא״ל, Teams ותשלומים בנקאיים לאור השבתת Microsoft 365 ותקלת Chase."
+ ],
+ "window": "24 שעות אחרונות"
+}

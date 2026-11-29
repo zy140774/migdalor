@@ -1,0 +1,510 @@
+{
+ "date": "2026-11-18",
+ "deadlines": [
+  {
+   "date": "2027-02-02",
+   "source_url": "https://www.securityweek.com/google-project-zero-sets-course-for-30-day-disclosure-deadline/",
+   "title": "Google Project Zero מקצרת את חלון הגילוי ל-60 יום"
+  }
+ ],
+ "generated_at": "2026-11-18T04:48:38Z",
+ "headline": {
+  "body": "CVE-2026-114938 במפענח Base64 של HotSpot מאפשרת לתוקף לא מאומת להריץ קוד בשרתי Java על מעבדי x86-64 תומכי AVX-512 VBMI, והודגמה מול Keycloak, Jira, Jenkins ומוצרים נוספים. CISA קראה לעדכון מיידי של גרסאות Oracle מ-17 בנובמבר, ובמקביל נחשפה פריצה לחבילת agent-framework של Microsoft ב-PyPI שגנבה סודות Azure ו-GitHub.",
+  "source_name": "Cyber Security News",
+  "source_url": "https://cybersecuritynews.com/java4shell",
+  "title": "Java4Shell: פגיעות קריטית ב-OpenJDK מאפשרת הרצת קוד מרחוק ללא אימות, Oracle שחררה עדכונים"
+ },
+ "items": [
+  {
+   "body": "CVE-2026-114938 ב-HotSpot מאפשרת לתוקף לא מאומת להריץ קוד, להפיל את ה-JVM או לחשוף מידע מהזיכרון, במעבדי x86-64 עם תמיכת AVX-512 VBMI. חוקרי Calif הדגימו הרצת קוד בהתקנות בדיקה של Keycloak, Jira, Confluence, Artifactory, Jenkins ו-PingFederate, ו-CISA קראה לעדכון מיידי. יש להתקין את עדכוני Oracle מ-17 בנובמבר (למשל 17.0.21.1, 21.0.13.1, 25.0.5.1), ועד אז לשקול את דגל ה-JVM שמבטל את Base64 intrinsics ולהגביל גישה לא מאומתת.",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "id": "i1",
+   "israel": false,
+   "published": "2026-11-18",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "industry"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/java4shell",
+   "title": "Java4Shell: פגיעות קריטית במפענח Base64 של HotSpot ב-OpenJDK מאפשרת הרצת קוד מרחוק ללא אימות",
+   "top": true,
+   "vendors": [
+    "Oracle",
+    "OpenJDK",
+    "Atlassian",
+    "Jenkins",
+    "Keycloak",
+    "JFrog",
+    "Ping Identity"
+   ]
+  },
+  {
+   "body": "הגרסאות 1.26.1 ו-1.26.2 של החבילה הועלו ב-17 בנובמבר והוסרו תוך כשעה, אך הקוד הזדוני רץ בכל הפעלת Python דרך קובץ pth וגנב אסימוני Azure managed identity, אסימוני Azure DevOps, פרטי Git, קבצי env ובגרסה 1.26.2 גם אסימוני OIDC של GitHub Actions. Wiz ו-Socket ניתחו את המתקפה. יש לחפש את הגרסאות בקבצי lock, ברנרים ובאימג'ים, לבודד מכונות נגועות, לנעוץ את הגרסה 1.26.0 ולהחליף את כל הסודות שהיו נגישים מהסביבה.",
+   "cves": [],
+   "id": "i2",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package",
+   "title": "חבילת agent-framework של Microsoft ב-PyPI נפרצה והפיצה גונב סיסמאות ל-Azure ול-GitHub",
+   "top": true,
+   "vendors": [
+    "Microsoft",
+    "PyPI",
+    "GitHub"
+   ]
+  },
+  {
+   "body": "Equinor הודיעה כי היא מגיבה למתקפה על כמה ממערכות ה-IT שלה, וכי הפקת הנפט והגז לא שובשה ולא נמצאה עדות לגניבת מידע רגיש. לפי Reuters שובשו יישומים פנימיים ותקשורת, והדואר הפנימי לא היה זמין, ורשות הביטחון הלאומית של נורווגיה מסייעת. מקור המתקפה לא נמסר, וארגוני אנרגיה ותשתיות צריכים לבחון את מוכנות התגובה ואת הפרדת רשתות ה-IT מה-OT.",
+   "cves": [],
+   "id": "i3",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "severity": "גבוה",
+   "source_name": "Oilprice via Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/energy/articles/equinor-hit-cyberattack-oil-gas-013638673.html",
+   "title": "Equinor הנורבגית מתמודדת עם מתקפת סייבר מתמשכת על מערכות ה-IT, הדואר הפנימי הושבת",
+   "top": true,
+   "vendors": []
+  },
+  {
+   "body": "חברת האבטחה והרשתות Infoblox אישרה כי תוקפים ניגשו למידע של החברה דרך ספק מיגרציית נתונים שנפרץ, ולפי מקור אחד נלקח גם מידע רגיש של לקוחות. לדברי החברה אין סימן לפגיעה במוצרים, בשירותי הענן או בתהליכי הבנייה והעדכון. לקוחות Infoblox צריכים לעקוב אחרי עדכוני החברה, וארגונים צריכים לבדוק אילו ספקי מיגרציה קיבלו גישה ל-SharePoint ולבטל הרשאות שאינן נדרשות.",
+   "cves": [],
+   "id": "i4",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/11/16/cyber-giant-infoblox-confirms-security-incident-after-hackers-access-company-information/",
+   "title": "Infoblox מאשרת גישה לא מורשית למידע החברה דרך ספק צד שלישי להעברת נתוני SharePoint",
+   "top": true,
+   "vendors": [
+    "Infoblox",
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "ConnectWise השביתה את התוספים Labtech Plus, RMM Plus, RMM+ ודומיהם, ומזהירה כי מערכות On-Prem שלא עודכנו ממשיכות להיות מותקפות. ערכת SCKit מנצלת את CVE-2026-84869 (CVSS 9.9) כדי להתפשט ממכשירי לקוחות לעמדות טכנאים של ספקי MSP, ו-Huntress דיווחה על 205 מחשבים ב-41 ארגונים. יש לעדכן את ScreenConnect ואת לקוח הטכנאי לגרסה 26.6.5 ומעלה, להשבית את התוספים ולחקור מכשירים, כי העדכון אינו מסיר התמדה קיימת.",
+   "cves": [
+    "CVE-2026-84869"
+   ],
+   "id": "i5",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
+   "title": "ConnectWise סיימה את החקירה: מתקפות ScreenConnect נמשכות, חמישה תוספים הושבתו ב-400 סביבות שותפים",
+   "top": true,
+   "vendors": [
+    "ConnectWise"
+   ]
+  },
+  {
+   "body": "הרשת הפנימית המסווגת של ה-NSA סיפקה שירות לסירוגין ב-17 בנובמבר, והסוכנות הגדירה זאת תחזוקה שגרתית. מזכיר המדינה Marco Rubio אמר שאין כל מידע שהתקלות ב-Microsoft, ב-FAA, ב-JPMorgan Chase, ב-United וב-NSA קשורות זו לזו או לשחקן זדוני, והן יוחסו לשדרוגי רשת, לבאג תוכנה ולתחזוקה. לא מדובר במתקפת סייבר לפי הגורמים הרשמיים, אך הרצף מחייב בחינה של תוכניות המשכיות עסקית מול תלות בספק יחיד.",
+   "cves": [],
+   "id": "i6",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "finance",
+    "logistics"
+   ],
+   "severity": "בינוני",
+   "source_name": "Arab News",
+   "source_url": "https://www.arabnews.com/world/rubio-says-zero-information-that-us-outages-are-linked-or-caused-by-a-malign-actor-3012619",
+   "title": "רשת NSA Net המסווגת של ה-NSA שובשה, Rubio: אפס עדות שגל התקלות בארצות הברית קשור לגורם עוין",
+   "top": true,
+   "vendors": [
+    "Microsoft",
+    "JPMorgan Chase",
+    "United Airlines"
+   ]
+  },
+  {
+   "body": "ב-17 בנובמבר דיווח דף הסטטוס של Apple על תקלות בלפחות שישה שירותים, ובהם התחברות לחשבון iCloud, iCloud Mail, iCloud.com ו-Apple School Manager. Apple מסרה שהגורם אינו מתקפת סייבר, ובאותו יום תוקנה גם תקלת התחברות באתר ובאפליקציה של Marriott, שלפי החברה לא נבעה מאירוע סייבר. ארגונים שמסתמכים על Apple ID לניהול מכשירים צריכים לוודא שיש מסלול גיבוי לגישה.",
+   "cves": [],
+   "id": "i7",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "Fox Rochester",
+   "source_url": "https://foxrochester.com/news/nation-world/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft",
+   "title": "השבתה של שירותי Apple ובהם iCloud Sign In, iCloud Mail ו-AppleCare, ותקלה בהתחברות ל-Marriott Bonvoy",
+   "top": false,
+   "vendors": [
+    "Apple",
+    "Marriott"
+   ]
+  },
+  {
+   "body": "התוקף השתמש במפתח גישה תקף לענן, נגע בכעשרה חשבונות ענן והשאיר דלת אחורית באשכול Kubernetes, בחדירה שהתרחשה ב-1 וב-2 בנובמבר. Barracuda לא ייחסה את המתקפה, ו-Censys זיהתה כ-1,500 קונסולות ARTEX חשופות בתחילת נובמבר. יש לסרוק מאגרי קוד ולוגים אחר מפתחות ענן חשופים, לקצר תוקף מפתחות ולנטר שימוש חריג במפתחות תקפים.",
+   "cves": [],
+   "id": "i8",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/",
+   "title": "Barracuda נפרצה בחדירה של 44 שעות באמצעות מפתח גישה לענן שנחשף, על רקע גל מתקפות ARTEX",
+   "top": true,
+   "vendors": [
+    "Barracuda",
+    "Kubernetes"
+   ]
+  },
+  {
+   "body": "העדכון N-central 2026.4 HF3 מתקן את CVE-2026-129271 עד CVE-2026-129287, ובהן עקיפת אימות במכשיר MMS3, הרצת פקודות root דרך הזרקת syslog ו-path traversal שמוביל להרצת קוד. הפגיעויות הקודמות 4EverAble2Shell ו-Agent2Shell עדיין מנוצלות להתקנת כורי קריפטו. לקוחות On-Prem צריכים לשדרג מיד, וכל הלקוחות צריכים לשדרג גם Agents ו-Probes, שאחרת חשופים להתחזות.",
+   "cves": [
+    "CVE-2026-129272",
+    "CVE-2026-129273",
+    "CVE-2026-129286"
+   ],
+   "id": "i9",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "קריטי",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
+   "title": "N-able משחררת Hotfix 3 ל-N-central עם תיקון ל-17 פגיעויות וחסימה קבועה של ממשקי ה-API הישנים",
+   "top": false,
+   "vendors": [
+    "N-able"
+   ]
+  },
+  {
+   "body": "עדכון לאירוע שדווח בעבר: תוקפים השתמשו בפרטי גישה פנימיים שנגנבו מהספק כדי לגשת לסביבת אחסון ענן שיצרה Uber עבורו, וניגשו לתמונות רישיונות נהיגה, שמות, כתובות ותאריכי לידה. Uber ציינה שבגלל השימוש בפרטי גישה תקפים מערכות הניטור לא התריעו, והיא ניתקה את חיבורי הספק והחליפה פרטי גישה. ארגונים צריכים לבחון אילו סביבות ענן נפתחו לספקים ולהוסיף ניטור התנהגותי על חשבונות ספקים.",
+   "cves": [],
+   "id": "i10",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "אירועים בארגונים",
+   "sectors": [
+    "logistics",
+    "tech"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/uber-says-150000-impacted-third-party-breach",
+   "title": "Uber שלחה הודעות דליפה ל-149,346 נהגים בארצות הברית בעקבות פריצה אצל ספק צד שלישי",
+   "top": false,
+   "vendors": [
+    "Uber",
+    "Fireworks AI"
+   ]
+  },
+  {
+   "body": "לפי סיכום שפורסם ב-17 בנובמבר, הקבוצה טוענת לגניבת 140,838 רשומות עובדים מ-J.B. Hunt, 18.75 מיליון שורות נתונים מ-Ryder ונתוני הצעות מחיר מ-Echo, ודורשת כופר של 5 עד 20 מיליון דולר. הטענות לא אומתו באופן עצמאי, J.B. Hunt אישרה גישה לחלק מבודד במערכות ו-Ryder ו-Echo לא הגיבו. חברות לוגיסטיקה צריכות לבדוק שרתי Web חשופים ומערכות מורשת שהגיעו ברכישות.",
+   "cves": [],
+   "id": "i11",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "איומים",
+   "sectors": [
+    "logistics"
+   ],
+   "severity": "גבוה",
+   "source_name": "TrasportoEuropa",
+   "source_url": "https://www.trasportoeuropa.it/english/cyberattacks-hit-north-american-logistics/",
+   "title": "WhiteArmor ממשיכה לתקוף חברות לוגיסטיקה בצפון אמריקה: J.B. Hunt, Ryder ו-Echo Global Logistics ברשימה",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "Stormshield מייחסת ברמת ביטחון גבוהה את הקמפיין לאשכול הצפון קוריאני UNK_DeadDrop, עם פיתיונות של גיוס עובדים, הזמנות לכנסים ודפי מעקב משלוחים, וגם לסקטור הלוגיסטיקה. במקרה אחד נדחף commit מזויף למאגר antd-img-crop ב-GitHub שהריץ נוזקה דרך npm run build. יש להזהיר מפתחים מפני מבחני בית ומאגרים שנשלחים בתהליכי גיוס ולהריץ בנייה של קוד חיצוני רק בסביבה מבודדת.",
+   "cves": [],
+   "id": "i12",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "איומים",
+   "sectors": [
+    "tech",
+    "logistics",
+    "incubator"
+   ],
+   "severity": "גבוה",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
+   "title": "קמפיין Trigram מתחזה לכ-50 מותגי AI ובלוקצ'יין כדי להדביק מפתחים בגונבי מידע",
+   "top": false,
+   "vendors": [
+    "GitHub",
+    "npm"
+   ]
+  },
+  {
+   "body": "Kaspersky חשפה את Operation ShadowCloud נגד גופי ממשל באסיה ובאפריקה, שבו נעשה שימוש ב-MeshCentral Agent לגיטימי כדי להחדיר שתי דלתות אחוריות מודולריות. GitDoor משתמשת במאגרי GitHub לשליטה ו-GraphDoor משתמשת ב-SharePoint דרך Microsoft Graph API, מה שמקשה להבחין בתעבורה. יש לנטר גישה ל-Graph API מאפליקציות לא מוכרות, להגביל כלי ניהול מרחוק לא מאושרים כמו MeshCentral ולבדוק תעבורה ל-GitHub משרתים.",
+   "cves": [],
+   "id": "i13",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "איומים",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
+   "title": "GitDoor ו-GraphDoor: דלתות אחוריות חדשות מסתירות תקשורת שליטה בתוך GitHub ו-SharePoint",
+   "top": false,
+   "vendors": [
+    "GitHub",
+    "Microsoft",
+    "MeshCentral"
+   ]
+  },
+  {
+   "body": "חברת NebuSec הדגימה בשרת בדיקה ווידג'ט שעוקף את מסנן ה-seccomp החדש ומפעיל אפליקציה, אך לא פרסמה פרטים, CVE או גרסה מתוקנת. Pavel Durov אמר שאי אפשר להיפרץ רק מקבלת הודעה, ובמקביל Kaspersky דיווחה על חשד לניצול פגיעות בווידג'טים להפצת WebRAT. Kaspersky ממליצה לא להפעיל ווידג'טים ב-Telegram עד לתיקון, ומומלץ להעביר את ההנחיה לעובדים שמשתמשים באפליקציה במכשירים ארגוניים.",
+   "cves": [],
+   "id": "i14",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "פגיעויות",
+   "sectors": [],
+   "severity": "בינוני",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
+   "title": "חוקרים טוענים לשני ניצולי הרצת קוד שעוקפים את ההגנות החדשות של Telegram על ווידג'טים באנדרואיד",
+   "top": false,
+   "vendors": [
+    "Telegram"
+   ]
+  },
+  {
+   "body": "VulnCheck זיהתה ניסיונות ניצול של CVE-2026-124014 ו-CVE-2026-124010, שמאפשרות כתיבה לקובץ התצורה והרצת פקודות root ללא אימות, בבקרים שיצאו מתמיכה במרץ 2026. חמש מהפגיעויות קיימות גם בקושחה האחרונה ולא יתוקנו, וכמעט 2,000 בקרים חשופים לאינטרנט. רשתות קמעונאות, מחסנים ושרשראות קירור צריכות להוציא את הבקרים מגישה ישירה לאינטרנט, להעביר אותם מאחורי VPN ולתכנן מעבר ל-XWEB Pro.",
+   "cves": [
+    "CVE-2026-124014",
+    "CVE-2026-124010"
+   ],
+   "id": "i15",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "פגיעויות",
+   "sectors": [
+    "retail",
+    "logistics",
+    "industry"
+   ],
+   "severity": "גבוה",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+   "title": "ניסיונות ניצול נגד בקרי הקירור Copeland XWEB EVO פחות משעתיים אחרי פרסום 14 פגיעויות",
+   "top": false,
+   "vendors": [
+    "Copeland",
+    "Dixell"
+   ]
+  },
+  {
+   "body": "Roman Khlynovskiy מואשם בהונאת מחשבים, הלבנת הון, סחיטה וגניבת זהות כחבר ב-8-Digits Team שביצעה מתקפות כופרה עבור INC ו-Lynx. לפי התביעה הקבוצה גנבה כ-50 טרה-בייט מידע, כולל יותר מ-70 מיליון רשומות רפואיות, ודרשה כופר בהיקף של כ-500 מיליון דולר מבתי חולים, בתי ספר וחברות. מדובר בקבוצות פעילות, וכדאי לעדכן את חוקי הזיהוי לפי מאפייני התקיפה המוכרים שלהן.",
+   "cves": [],
+   "id": "i16",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "איומים",
+   "sectors": [
+    "health"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/kazakh-suspected-extradited-charges-8-digits-team-inc-lynx",
+   "title": "חשוד קזחי בפעילות כופרה עבור INC ו-Lynx הוסגר מאיטליה לארצות הברית",
+   "top": false,
+   "vendors": []
+  },
+  {
+   "body": "Workhorse Group דחתה את פרסום הדוח ושיחת המשקיעים מ-12 ל-16 בנובמבר בגלל ההשבתה, ולפי הסקירה סוכנויות הרכב נפגעו במידה משתנה לפי מערך הטכנולוגיה שלהן. Microsoft ייחסה את התקלה לשדרוג קיבולת רשת ולשינוי רשת, וקבעה שלא הייתה מתקפת סייבר. יש לוודא שלתהליכי דיווח לשוק ולמשקיעים יש ערוץ חלופי שאינו תלוי ב-Microsoft 365.",
+   "cves": [],
+   "id": "i17",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "זמינות ושירותי ענן",
+   "sectors": [
+    "automotive",
+    "capital"
+   ],
+   "severity": "מידע",
+   "source_name": "The Auto Wire",
+   "source_url": "https://theautowire.com/2026/11/17/microsoft-outage-auto-industry-dealers/",
+   "title": "השבתת Microsoft 365 גרמה ליצרנית המשאיות Workhorse לדחות את דוח הרבעון, סוכנויות הרכב נפגעו פחות",
+   "top": false,
+   "vendors": [
+    "Microsoft"
+   ]
+  },
+  {
+   "body": "פריט מלפני שלושה ימים: ההודעה מבקשת להוריד אפליקציה כדי להשלים הזמנה ומשלוח, ומובילה לאתר שמחקה חנות אפליקציות עם דירוגים ומספרי הורדות. מערך הסייבר בוחן את האפליקציה, ויד2 מסרה שהקישור והדומיין נחסמו. כדאי לרענן לעובדים, ובמיוחד בתחומי הנדל\"ן והרכב, שאין להתקין אפליקציות ממקור לא מוכר.",
+   "cves": [],
+   "id": "i18",
+   "israel": true,
+   "published": "2026-11-15",
+   "section": "ישראל",
+   "sectors": [
+    "realestate",
+    "automotive",
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "ynet",
+   "source_url": "https://www.ynet.co.il/news/article/bj2swldagx",
+   "title": "מערך הסייבר הלאומי מתריע: הודעה מתחזה ל-יד2 מפנה להורדת אפליקציה זדונית",
+   "top": false,
+   "vendors": [
+    "Yad2"
+   ]
+  },
+  {
+   "body": "לפי ה-CPPA, Hertz, הבעלים של Dollar ו-Thrifty, לא עיבדה אותות opt-out אוטומטיים, הוסיפה חיכוך לתהליך הביטול ולא כיבדה בקשות להפסקת שיתוף מידע. החברה הסכימה לקנס ולבדיקות רבעוניות של תאימות ה-opt-out ושל טכנולוגיות מעקב חדשות. חברות רכב והשכרה שפועלות מול צרכנים בקליפורניה צריכות לבדוק תמיכה ב-Global Privacy Control באתרים.",
+   "cves": [],
+   "id": "i19",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "automotive",
+    "retail"
+   ],
+   "severity": "בינוני",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/california-fines-hertz-state-data-privacy-law",
+   "title": "הרשות להגנת הפרטיות בקליפורניה קנסה את Hertz ב-1.55 מיליון דולר על כשלים במנגנוני ביטול ההסכמה",
+   "top": false,
+   "vendors": [
+    "Hertz"
+   ]
+  },
+  {
+   "body": "ה-DPC קבעה שכלי Download My Data לא מסר למשתמשים את כל המידע האישי, השמיט קטגוריות ומסר אחרות רק כסיכום, בניגוד לזכות העיון ב-GDPR. החקירה נמשכה כמעט שש שנים והחברה נדרשה להתאים את הכלי תוך שלושה חודשים. ארגונים צריכים לבדוק שתהליכי מענה לבקשות עיון מחזירים את כל קטגוריות המידע, דרישה שקיימת גם בדין הישראלי.",
+   "cves": [],
+   "id": "i20",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/ireland-tinder-privacy-fine",
+   "title": "רשות הפרטיות האירית תטיל על Match קנס של 11 מיליון אירו על כלי הורדת המידע של Tinder",
+   "top": false,
+   "vendors": [
+    "Match Group",
+    "Tinder"
+   ]
+  },
+  {
+   "body": "כלל של BIS שנכנס לתוקף מיד מחייב מרכזי נתונים מחוץ לארצות הברית שמשרתים חברות ממדינות כמו סין, רוסיה ואיראן לזהות את משתמשי הקצה, ומחיל רישוי פרטני על מכירות לאינדונזיה, מלזיה, סינגפור, תאילנד וברזיל. חברות טכנולוגיה וקרנות שמשקיעות בתשתיות AI צריכות לבחון חשיפה לדרישות זיהוי הלקוח החדשות.",
+   "cves": [],
+   "id": "i21",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "רגולציה בעולם",
+   "sectors": [
+    "tech",
+    "capital"
+   ],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/trump-administration-moves-to-block-china-from-indirect-access-to-american-ai-technology/",
+   "title": "משרד המסחר האמריקאי מגביל גישה מרחוק לשבבי AI מתקדמים כדי לחסום שימוש עקיף של סין",
+   "top": false,
+   "vendors": [
+    "Nvidia"
+   ]
+  },
+  {
+   "body": "תקופת החסד של 30 יום בוטלה החל מ-13 בנובמבר, ופרטי פגיעויות יפורסמו 90 יום אחרי הדיווח גם אם לא שוחרר תיקון, ולפגיעויות שמנוצלות בפועל יישאר חלון של 7 ימים. Google מסבירה שהשינוי נובע מגילוי וניצול פגיעויות בסיוע AI. צוותי ניהול פגיעויות צריכים לקצר את יעדי זמן ההטמעה של עדכונים בהתאם.",
+   "cves": [],
+   "id": "i22",
+   "israel": false,
+   "published": "2026-11-16",
+   "section": "פגיעויות",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/google-project-zero-sets-course-for-30-day-disclosure-deadline/",
+   "title": "Google Project Zero מקצרת את חלון הגילוי: 60 יום מפברואר 2027 ו-30 יום מינואר 2028",
+   "top": false,
+   "vendors": [
+    "Google"
+   ]
+  },
+  {
+   "body": "בגרסת הבטא macOS 27.3 beta 2 פוצלה ההרשאה Device Control and Data Access ל-System & App Protection Override ול-Accessibility, ונוסף מחוון שקיפות כאשר אפליקציה אחת שולטת באחרת. משתמשים יוכלו לתת גישה רק לתיקיות או לאפליקציות מסוימות או לבחור שתתבקש הרשאה בכל פעם. ארגונים שמאפשרים סוכני AI על מחשבי Mac צריכים לעדכן את מדיניות ה-MDM ולצמצם הרשאות Full Disk Access.",
+   "cves": [],
+   "id": "i23",
+   "israel": false,
+   "published": "2026-11-17",
+   "section": "פרטיות ובינה מלאכותית",
+   "sectors": [
+    "tech"
+   ],
+   "severity": "מידע",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
+   "title": "Apple מהדקת הרשאות אפליקציות ב-macOS על רקע סיכוני סוכני AI",
+   "top": false,
+   "vendors": [
+    "Apple"
+   ]
+  }
+ ],
+ "reviewed_at": null,
+ "summary": [
+  "Java4Shell ב-OpenJDK (CVE-2026-114938) מאפשרת הרצת קוד מרחוק ללא אימות ודורשת עדכון Java מיידי בכל השרתים.",
+  "חבילת agent-framework של Microsoft ב-PyPI נפרצה ושתי גרסאות נגועות גנבו אסימוני Azure, Azure DevOps ו-GitHub Actions.",
+  "Equinor מתמודדת עם מתקפת סייבר מתמשכת על מערכות IT, ו-Infoblox ו-Barracuda אישרו חדירות דרך ספקים ומפתחות ענן.",
+  "ConnectWise השביתה תוספים ב-400 סביבות שותפים ומזהירה ממתקפות ScreenConnect נמשכות, ו-N-able שחררה תיקון ל-17 פגיעויות.",
+  "גל תקלות ב-NSA, Apple ו-Marriott הצטרף לתקלות של Microsoft ו-JPMorgan, והממשל האמריקאי מסר שאין עדות למתקפה."
+ ],
+ "tasks": [
+  "לאתר את כל שרתי Java ו-GraalVM בארגון ובספקים, להתקין את עדכוני Oracle מ-17 בנובמבר ולתעדף מערכות חשופות כמו Jira, Confluence, Jenkins ו-Keycloak.",
+  "לסרוק קבצי lock, ברנרים ואימג'ים אחר agent-framework בגרסאות 1.26.1 או 1.26.2, ובמקרה של ממצא להחליף את כל סודות Azure ו-GitHub.",
+  "לוודא מול ספקי ה-MSP שהם השביתו את תוספי ScreenConnect שזוהו, שדרגו לגרסה 26.6.5 ומעלה ועדכנו את N-central ל-HF3 כולל Agents ו-Probes.",
+  "למפות ספקים שקיבלו גישה לסביבות ענן או ל-SharePoint לצורכי מיגרציה, לבטל הרשאות שאינן בשימוש ולהפעיל ניטור התנהגותי על חשבונות ספקים.",
+  "לבדוק שבקרי קירור ומערכות OT במחסנים ובנכסים מסחריים אינם חשופים לאינטרנט, כולל Copeland XWEB EVO, ולהעביר גישה מרחוק דרך VPN עם MFA."
+ ],
+ "window": "24 שעות אחרונות"
+}
