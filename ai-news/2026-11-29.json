@@ -1,0 +1,593 @@
+{
+ "date": "2026-11-29",
+ "window": "מיום חמישי בבוקר",
+ "headline": {
+  "title": "מתקפת סייבר מכוונת על משרד העבודה והפנסיות הבריטי השביתה שירותים מקוונים",
+  "body": "ה-DWP, המשרד הממשלתי בעל התקציב הגדול בבריטניה, אישר כי האירוע שזוהה ביום חמישי בלילה היה ניסיון מכוון לגישה בלתי מורשית למערכותיו, וחלק מהשירותים עדיין מנותקים. התשלומים לציבור נמשכים והחקירה מתבצעת עם NCSC, ובמקביל הותקפו בסוף השבוע גם AFP, 1Password ו-SAP.",
+  "source_name": "CBS News",
+  "source_url": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/"
+ },
+ "summary": [
+  "משרד העבודה והפנסיות הבריטי DWP הוריד שירותים מקוונים לאחר מתקפה מכוונת שזוהתה ביום חמישי בלילה.",
+  "1Password ו-SAP חוו פריצות דרך חשבונות GitHub ואסימונים של עובדים, עם גניבת נתוני לקוחות וקוד מקור ב-1Password ושינוי קוד ב-SAP.",
+  "פגיעות שנוצלה ב-Azure API Management Classic חשפה סודות ומפתחות API ונקשרה למתקפות על Equinor, וכל לקוח צריך להחליף אישורים.",
+  "סוכנות הידיעות AFP הורידה את פלטפורמת התוכן שלה ו-College Board אישרה פריצה שבוצעה בעזרת כלי AI.",
+  "Hex.pm ספגה ניצול פגיעות CVSS 10.0, ופורסמה פגיעות zero-day לא מתוקנת ב-Cacti עם PoC ציבורי.",
+  "בישראל, האקרים איראנים פרצו לחברת תעופה קפריסאית שטסה לישראל ורשות שוק ההון מחדדת את אחריות הדירקטוריון לסיכוני סייבר מ-AI."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "משרד העבודה והפנסיות הבריטי DWP הוריד שירותים מקוונים בעקבות מתקפת סייבר",
+   "body": "ה-DWP, המשרד הממשלתי בעל התקציב הגדול בבריטניה, זיהה ביום חמישי בלילה ניסיון לגישה בלתי מורשית למערכותיו ואישר כי מדובר במתקפה מכוונת. חלק מהשירותים הוסרו מהרשת כצעד זהירות והמשרד עובד עם NCSC ועם GC3, תשלומי הקצבאות והפנסיות נמשכים ולפי הדיווחים לא נמצאה עדות לפגיעה בפרטים אישיים. ארגונים שעובדים מול גופי ממשל בריטיים צריכים להיערך להודעות פישינג שמנצלות את האירוע ולוודא נהלי המשכיות מול ממשקים ממשלתיים.",
+   "severity": "קריטי",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "CBS News",
+   "source_url": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "1Password: תוקף השתמש בחשבון GitHub של עובד וגנב נתוני לקוחות וקוד מקור",
+   "body": "1Password החלה לחקור ב-19 בנובמבר סימנים לפריצה לחשבון GitHub ארגוני של עובד, שדרכו נדחף קוד זדוני לשירותי backend. הועתקו שמות, כתובות דוא\"ל, מזהי חשבון, חותמות זמן של התחברות ואסימוני הזמנה ושחזור, ולפי חלק מהדיווחים גם קוד מקור פנימי, אך לפי החברה הכספות, הסיסמאות ומפתחות ה-Secret Key לא נחשפו. לקוחות ארגוניים צריכים להיערך לפישינג ממוקד בשם 1Password, לבדוק הזמנות ושחזורי חשבון חריגים ולהקשיח הרשאות GitHub של עובדים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "1Password",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+   "published": "2026-11-26"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "SAP אישרה אירוע אבטחה לאחר פעילות חשודה ב-GitHub",
+   "body": "SAP אישרה כי נקטה צעדים דחופים לאחר שזיהתה פעילות חשודה בסביבת ה-IT שלה. לפי מקורות שצוטטו, התוקף גנב אסימוני הזדהות של עובדים והשתמש בהם כדי להעתיק ולשנות קוד מקור של SAP ב-GitHub, והחברה מסרה שלא נמצאה עדות לגישה לנתוני לקוחות עסקיים. לקוחות SAP צריכים לעקוב אחר הודעות אבטחה רשמיות, לבחון עדכונים ורכיבי קוד פתוח של SAP לפני פריסה ולוודא סבב אסימונים במערכות שמתחברות ל-SAP.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "industry",
+    "retail",
+    "logistics"
+   ],
+   "vendors": [
+    "SAP",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+   "published": ""
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "סוכנות הידיעות AFP הורידה את פלטפורמת התוכן שלה בעקבות מתקפת סייבר",
+   "body": "סוכנות הידיעות הצרפתית AFP זיהתה חדירה בסביבות 01:30 שעון פריז ביום חמישי ובודדה את פלטפורמת AFP Forum, שבה לקוחות מורידים תוכן. הסוכנות הפעילה הסדרים חלופיים להעברת תוכן למנויים, החקירה מתבצעת בסיוע מומחים חיצוניים ובשלב זה אין מידע על זהות התוקפים. גופי מדיה ולקוחות של AFP צריכים לאמת כל ערוץ חלופי לקבלת תוכן ולהיזהר מהודעות מתחזות.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [
+    "AFP"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/27/global-news-agency-afp-reports-cyberattack-shuts-down-content-platform",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "i5",
+   "section": "פגיעויות",
+   "title": "פגיעות שנוצלה ב-Azure API Management Classic אפשרה גניבת סודות ומפתחות API של לקוחות",
+   "body": "Microsoft אישרה כי תוקפים ניצלו פגיעות בשכבות Classic של Azure API Management כדי לגשת לאישורי API, סודות ומפתחות מנוי, והרשות הנורווגית NSM קשרה אותה למתקפות על Equinor ועל Skagerak Energi. לפי הדיווחים הפגיעות זוהתה ב-18 בנובמבר ונחסמה יום לאחר מכן, אך התיקון אינו מבטל אישורים שכבר נחשפו (דווח ב-24 בנובמבר). כל לקוח APIM Classic צריך להחליף מיד את כל הסודות והמפתחות, לבדוק פעילות חריגה במערכות שאליהן הם מעניקים גישה ולתכנן מעבר משכבות Classic.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "energy",
+    "finance"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Security Boulevard",
+   "source_url": "https://securityboulevard.com/2026/11/microsoft-fixes-azure-flaws-exploited-by-bad-actors-to-steal-secrets/",
+   "published": "2026-11-24"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "College Board אישרה פריצה לאחר שינויי סיסמה לא מורשים בחג ההודיה",
+   "body": "תלמידים דיווחו על שינויי סיסמה בלתי צפויים ו-College Board מסרה שהתוקפים השתמשו בכלים מבוססי AI כדי לאתר פגיעות בדף ההרשמה לחשבונות מקצועיים. החדירה אפשרה איפוס סיסמאות לחלק מהמשתמשים וחשפה פרטי הרשמה בסיסיים, ולפי הארגון מאגר ציוני המבחנים והשאלות לא נפגע. ארגונים צריכים לבחון את זרימות ההרשמה ואיפוס הסיסמה שלהם מול ניצול אוטומטי ולהפעיל התראות על שינויי סיסמה חריגים.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [
+    "College Board"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "i7",
+   "section": "זמינות ושירותי ענן",
+   "title": "Microsoft מאשרת תקלות הזדהות לאחר עדכוני נובמבר",
+   "body": "Microsoft מסרה כי שינויי האבטחה החדשים בעדכוני נובמבר עלולים לגרום לכשלי הזדהות במכשירים שעודכנו. מדובר בתקלה שנגרמה מעדכון ולא במתקפת סייבר. צוותי IT צריכים לעקוב אחר רשימת הבעיות הידועות של Microsoft, לבדוק עדכונים בקבוצת פיילוט לפני הפצה רחבה ולהכין תוכנית חזרה לאחור.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "פגיעות CVSS 10.0 ב-Hex.pm נוצלה לפריצה לשישה שרתי מאגר החבילות",
+   "body": "תוקף ניצל פגיעת הרצת קוד מרחוק במאגר החבילות Hex.pm של אקוסיסטם Erlang ו-Elixir והריץ פקודות על שישה שרתים. הצוות אינו יכול לשלול שהתוקף קרא נתוני חשבונות כמו כתובות דוא\"ל וגיבובי סיסמאות, בעוד ש-23 הגרסאות שפורסמו בזמן התקיפה תואמות את יומן הביקורת (פורסם ב-25 בנובמבר). מפתחים צריכים להחליף סיסמאות ומפתחות API של Hex ולנעול גרסאות תלויות עם בדיקת hash.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Hex.pm"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "פריצה לאפליקציית myColorado: כ-100 אלף איש עלולים להיפגע",
+   "body": "תוקפים פרצו ל-myColorado, אפליקציית התעודה הדיגיטלית ואחסון המסמכים של מדינת קולורדו, וגישו לקבצים שהעלו המשתמשים. המדינה מעריכה שכ-100 אלף איש עלולים להיפגע, מידע תשלום לא נחשף והאפליקציה עדיין מנותקת. ארגונים שמקבלים מסמכי זיהוי דיגיטליים צריכים לחזק אימות זהות ולהיזהר משימוש במסמכים גנובים להונאה.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "myColorado"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "i10",
+   "section": "פגיעויות",
+   "title": "פגיעות zero-day לא מתוקנת ב-Cacti עם PoC ציבורי מאפשרת הרצת קוד",
+   "body": "פורסמה פגיעות zero-day בפלטפורמת ניטור הרשת Cacti יחד עם קוד הוכחת היתכנות, שמאפשרת לתוקף לא מאומת להזריק SQL ולהריץ פקודות על השרת. החוקר בדק את הניצול מול Cacti Core 1.2.31 ולא ברור אם גרסאות קודמות פגיעות. עד לתיקון יש להוציא ממשקי Cacti מגישה מהאינטרנט, להגביל גישה ל-VPN או לרשת ניהול ולנטר לוגים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "industry",
+    "energy"
+   ],
+   "vendors": [
+    "Cacti"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+   "published": ""
+  },
+  {
+   "id": "i11",
+   "section": "פגיעויות",
+   "title": "פגיעות קריטית ב-Erlang/OTP מאפשרת התחזות לשרת TLS 1.3",
+   "body": "פגיעות CVE-2026-89422 ברכיב ssl של Erlang/OTP מאפשרת לצד זדוני שעונה לחיבור TLS 1.3 של לקוח להתחזות לשרת המבוקש, בשל טיפול שגוי בחידוש סשן. הציון הוא CVSS 4.0 של 9.3, הפגיעות משפיעה מ-OTP 22.2 ואילך ולקוחות שמוגבלים ל-TLS 1.2 אינם מושפעים. יש לעדכן ל-OTP 27.3.4.18, 28.5.0.7 או 29.1.1 ולבדוק מוצרים מבוססי Erlang כמו RabbitMQ.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "Erlang"
+   ],
+   "cves": [
+    "CVE-2026-89422"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "Tenable",
+   "source_url": "https://www.tenable.com/cve/CVE-2026-89422",
+   "published": ""
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה 10 פגיעויות מנוצלות לקטלוג KEV, כולל Mitel MiCollab ו-Juniper",
+   "body": "ב-25 בנובמבר הוסיפה CISA עשר פגיעויות שנוצלו בפועל, חמש מהן ב-Mitel MiCollab והשאר ב-Danfoss AK-SM 800A, ב-HPE Juniper Session Smart וב-Vates Xen Orchestra. לרוב הרשומות נקבע לסוכנויות הפדרליות מועד תיקון קצר במיוחד. ארגונים שמפעילים מוצרים אלה צריכים לתקן מיד ולבדוק סימני חדירה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "industry",
+    "energy",
+    "retail"
+   ],
+   "vendors": [
+    "Mitel",
+    "HPE",
+    "Juniper",
+    "Danfoss",
+    "Vates"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "i13",
+   "section": "פגיעויות",
+   "title": "ניצול פגיעות בספריית Idunno.AntiCsrf ל-ASP.NET ופגיעות ב-Drupal Core נוספו ל-KEV",
+   "body": "CISA הוסיפה ב-24 בנובמבר את CVE-2026-131914 בספריית Idunno.AntiCsrf, שמאפשרת הרצת קוד מרחוק ללא אימות בציון CVSS של 9.3, וכן את CVE-2026-132165 ב-Drupal Core ופגיעות ב-Optimizely Web Experimentation. לספריית ה-ASP.NET אין תיקון רשמי וההמלצה היא להפסיק להשתמש בה. צוותי פיתוח צריכים לסרוק תלויות NuGet ולהסיר את הספרייה ולעדכן אתרי Drupal.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Drupal",
+    "Optimizely",
+    "Idunno"
+   ],
+   "cves": [
+    "CVE-2026-131914",
+    "CVE-2026-132165"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-11-24"
+  },
+  {
+   "id": "i14",
+   "section": "פגיעויות",
+   "title": "סריקות ממשיכות לנצל את פגיעות Ivanti Connect Secure CVE-2026-104935",
+   "body": "F5 Labs פרסמה ב-25 בנובמבר נתונים על 46 ניסיונות ניצול של פגיעות עקיפת האימות CVE-2026-104935 ב-Ivanti Connect Secure, שציונה 8.6 ונכללת בקטלוג KEV. הפגיעות פורסמה באוקטובר ונוצלה כ-zero-day, וההתקפות נמשכות מול מכשירים שלא עודכנו. ארגונים שמפעילים Ivanti Connect Secure צריכים לוודא גרסה מתוקנת ולהריץ בדיקת שלמות לאיתור חדירה קודמת.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "vendors": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-104935"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "F5 Labs",
+   "source_url": "https://www.f5.com/labs/articles/ivanti-connect-secure-zero-day-cve-2026-104935-post-disclosure-scanning-confirmed",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "דליפה מ-Lolipop של GMO Pepabo: 516,564 רשומות לקוחות כולל סיסמאות גלויות",
+   "body": "GMO Pepabo היפנית חשפה ב-27 בנובמבר כי גישה בלתי מורשית ל-Lolipop Rental Server ולשלושה שירותים קשורים הדליפה מידע לקוחות מ-516,564 רשומות, כולל סיסמאות בטקסט גלוי. החברה אילצה איפוס סיסמאות ופנתה ללקוחות בדוא\"ל. ארגונים שמשתמשים בשירותי אחסון כאלה צריכים להחליף סיסמאות, לבדוק שימוש חוזר בסיסמאות ולוודא שהספקים שלהם אינם שומרים סיסמאות בטקסט גלוי.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "GMO Pepabo"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Privacy Guides",
+   "source_url": "https://www.privacyguides.org/news/2026/11/27/data-breach-roundup-nov-20-26-2026/",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "Todoist: תוקף עם אישורים גנובים הגיע למערכת ניהול הגרסאות ולנתוני לקוחות",
+   "body": "Todoist מסרה כי פרטים של כ-6% מהלקוחות נגנבו, ובהם כתובות דוא\"ל, גיבובי סיסמאות ותאריכי פתיחת חשבון. לפי החברה התוקף השתמש באישורים גנובים כדי לגשת למערכת ניהול הגרסאות ולקוד המקור בין 22 ל-23 בנובמבר. משתמשים ארגוניים צריכים להחליף סיסמאות ולהפעיל אימות דו שלבי, ולבחון את הסיכון בכלי SaaS שמחזיקים מידע עסקי.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Todoist"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Privacy Guides",
+   "source_url": "https://www.privacyguides.org/news/2026/11/27/data-breach-roundup-nov-20-26-2026/",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "i17",
+   "section": "אירועים בארגונים",
+   "title": "Korea Investment Savings Bank: פרטים אישיים של 86,433 לקוחות נחשפו",
+   "body": "הבנק הקוריאני מסר ב-24 בנובמבר כי המידע האישי של 86,433 לקוחות נחשף לאחר גישה חיצונית חריגה לאתר המובייל שלו (פריט מתוך 7 הימים האחרונים). האירוע ממחיש את הסיכון בממשקי מובייל וווב של גופים פיננסיים. בנקים וגופי אשראי צריכים לבדוק את אבטחת ה-API של אפליקציות המובייל ולהפעיל ניטור לחריגות בשליפת נתונים.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Korea Investment Savings Bank"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "iZOOlogic",
+   "source_url": "https://izoologic.com/threat-advisory/weekly-threat-intelligence-report-20-to-27-november-2026/",
+   "published": "2026-11-24"
+  },
+  {
+   "id": "i18",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת n0n טוענת לפריצה לסוכנות הנדל\"ן Buyers Advisors",
+   "body": "קבוצת הכופרה n0n פרסמה ב-25 בנובמבר טענה לפריצה ל-Buyers Advisors, סוכנות המייצגת רוכשי נדל\"ן. מדובר בטענה מאתר הדלפות של התוקפים שלא אומתה על ידי החברה (פריט מתוך 7 הימים האחרונים). חברות נדל\"ן צריכות לחזק הגנה על מסמכי עסקאות ופרטי לקוחות ולהזהיר לקוחות מהונאות העברה בנקאית.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/n0n-breaches-buyers-advisors-in-ransomware-attack/",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "i19",
+   "section": "איומים",
+   "title": "נמלים ואוניות משא בארה\"ב סופגים אלפי ניסיונות תקיפה ביום",
+   "body": "לפי דיווח שמבוסס על Financial Times, מנהלי נמל Corpus Christi בטקסס אומרים שהרשתות שלהם סופגות מאות ולעיתים אלפי ניסיונות פריצה ביום, וארה\"ב בודקת מעורבות אפשרית של איראן במתקפות על מכליות אנרגיה (פריט מתוך 7 הימים האחרונים). לפי הדיווחים הניסיונות בנמלים גדולים נבלמו עד כה, אך ה-AI מאיץ את הסריקות. חברות לוגיסטיקה ושינוע צריכות לחזק הפרדה בין רשתות IT ו-OT ולתרגל המשכיות עסקית מול שבתת מערכות נמל.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "energy"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Newsweek",
+   "source_url": "https://www.newsweek.com/cyber-attacks-bombard-us-ports-hacks-12755704",
+   "published": "2026-11-23"
+  },
+  {
+   "id": "i20",
+   "section": "אירועים בארגונים",
+   "title": "דיווח: מתקפה על תוכנת האבחון של Nissan משביתה תיקונים בחלק מהרכבים",
+   "body": "לפי דיווח יחיד, מתקפה על תוכנת האבחון Consult-III של Nissan מונעת ביצוע חלק מהתיקונים והתכנותים ברכבים, בעיקר בארה\"ב, ולא דווח עד כה על גניבת מידע אישי. Nissan לא אישרה את פרטי האירוע במקורות שנבדקו ולכן יש להתייחס אליו כמידע ראשוני. סוכנויות רכב ומוסכים צריכים לוודא נהלי עבודה חלופיים ולהוריד כלי אבחון רק מערוצים רשמיים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "Nissan"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Car Revs Daily",
+   "source_url": "https://www.car-revs-daily.com/2026/11/28/cyberattacks-how-they-can-also-affect-your-car/",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "i21",
+   "section": "אירועים בארגונים",
+   "title": "Peninsula Energy עצרה מסחר במניה לאחר אירוע סייבר במכרה אורניום בארה\"ב",
+   "body": "החברה הרשומה באוסטרליה דיווחה כי אירוע סייבר בפרויקט Lance בוויומינג הביא לפריצה למערכת התפעול, בעוד שהמערכות המנהליות בארה\"ב ובאוסטרליה לא נפגעו (פריט מתוך 7 הימים האחרונים). החברה לא פירטה אילו מערכות טכניות נפגעו והאם הייצור הופסק. חברות תעשייה ואנרגיה צריכות לבחון את הפרדת רשתות ה-OT ואת חובות הדיווח לבורסה על אירועי סייבר.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "Peninsula Energy"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+   "published": ""
+  },
+  {
+   "id": "i22",
+   "section": "ישראל",
+   "title": "האקרים איראנים פרצו לחברת תעופה קפריסאית המפעילה קווים לישראל",
+   "body": "לפי דיווח ב-mako, האקרים איראנים פרצו לחברת תעופה קפריסאית שמפעילה טיסות לישראל ופעלו גם נגד מטרות נוספות בקפריסין. לדברי גיל מסינג מ-Check Point, ההתקפות נועדו להעביר מסר ולאסוף מודיעין. חברות תעופה, תיירות ולוגיסטיקה שעובדות עם ישראל צריכות להעלות כוננות, לבדוק גישת ספקים ולהיערך לפישינג ממוקד.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [
+    "Check Point"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "mako",
+   "source_url": "https://www.mako.co.il/news-world/2026_q4/Article-00e43e44c9e02a1027.htm",
+   "published": ""
+  },
+  {
+   "id": "i23",
+   "section": "ישראל",
+   "title": "Palo Alto Networks במגעים לרכישת חברת הסייבר הישראלית Terra Security",
+   "body": "לפי כלכליסט, Palo Alto Networks מנהלת מגעים לרכישת Terra Security הישראלית, בעסקה שעשויה לחצות את רף חצי מיליארד הדולר (פריט מתוך 7 הימים האחרונים). המהלך מצטרף לגל רכישות של חברות סייבר ישראליות בידי ענקיות אמריקאיות. ארגונים שמשתמשים במוצרי חברות נרכשות צריכים לעקוב אחר שינויי מפת דרכים, תמיכה ותנאי חוזה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "incubator",
+    "capital"
+   ],
+   "vendors": [
+    "Palo Alto Networks",
+    "Terra Security"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "כלכליסט",
+   "source_url": "https://www.calcalist.co.il/calcalistech/article/rkwo68lyxe",
+   "published": "2026-11-22"
+  },
+  {
+   "id": "i24",
+   "section": "ישראל",
+   "title": "מערך הסייבר הלאומי מזהיר מגל התחזויות למשטרה, לרשות המסים ולדואר ישראל",
+   "body": "מערך הסייבר הלאומי הזהיר מהודעות וואטסאפ ו-SMS שמתחזות לרשות המסים, למשטרה ולדואר ישראל, ומפנות לאפליקציות אנדרואיד זדוניות ולאתרים שגונבים פרטי אשראי בזמן אמת. המערך ממליץ לא ללחוץ על קישורים, להיכנס לאתרים ישירות ולדווח למוקד 119. ארגונים צריכים לשתף את האזהרה עם העובדים ולחסום התקנת אפליקציות מחוץ לחנויות רשמיות במכשירים ארגוניים.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ערוץ 7",
+   "source_url": "https://www.inn.co.il/news/711558",
+   "published": ""
+  },
+  {
+   "id": "i25",
+   "section": "רגולציה בישראל",
+   "title": "רשות שוק ההון: הנחיה למנהלי סייבר בגופים מוסדיים על סיכוני סייבר מ-AI",
+   "body": "רשות שוק ההון פרסמה הנחיה למנהלי הסייבר בגופים המוסדיים בנושא היערכות לסיכוני סייבר הנובעים מהתפתחות הבינה המלאכותית, ולפי פרשנות בענף ההנחיה מעבירה את האחריות לסיכון הסייבר להנהלה ולדירקטוריון. במקביל הרשות מקדמת חוזר AI מקיף לכל הגופים המוסדיים. גופים מוסדיים ונותני שירות להם צריכים לעדכן את מסמך ניהול סיכוני הסייבר ולהציג לדירקטוריון את תרחישי ה-AI.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "אנשים ומחשבים",
+   "source_url": "https://www.pc.co.il/featured/457077/",
+   "published": ""
+  },
+  {
+   "id": "i26",
+   "section": "רגולציה בעולם",
+   "title": "רשות הגנת המידע ביוון קנסה את Teleperformance Greece ב-100 אלף אירו",
+   "body": "הרשות היוונית להגנת מידע הטילה ב-25 בנובמבר קנס של 100 אלף אירו על Teleperformance Greece בגין הפרות GDPR, ובאירלנד הטילה ה-DPC קנס של 11 מיליון אירו על MTCH בשל הטיפול בבקשות מידע של משתמשי Tinder. האכיפה מתמקדת גם בספקי שירות ומוקדי שירות לקוחות. ארגונים שמעבירים מידע של לקוחות אירופיים למוקדים חיצוניים צריכים לוודא הסכמי עיבוד ובקרות מתאימים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Teleperformance"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "overview.legal",
+   "source_url": "https://overview.legal/enforcement/2026",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "i27",
+   "section": "רגולציה בעולם",
+   "title": "EDPB: טיוטת הנחיות 04/2026 קובעת שברירת המחדל באכיפת GDPR היא קנס",
+   "body": "טיוטת ההנחיות 04/2026 של EDPB מגדירה הליך של חמישה שלבים שרשויות הפיקוח צריכות לעבור לפני החלטה על קנס מנהלי, ולפי פרשנים ברירת המחדל עוברת להטלת קנס. ההתייעצות הציבורית נסגרה ב-13 בנובמבר וההנחיות עדיין אינן סופיות. ארגונים הכפופים ל-GDPR צריכים להניח סיכון גבוה יותר לקנסות ולתעד היטב את צעדי התיקון שלהם.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance",
+    "health"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Crowell",
+   "source_url": "https://www.crowell.com/en/insights/client-alerts/to-fine-or-not-to-fine-edpb-confirms-default-position-in-gdpr-enforcement-should-be-to-fine",
+   "published": ""
+  },
+  {
+   "id": "i28",
+   "section": "רגולציה בעולם",
+   "title": "הנציבות האירופית הציעה Quantum Act וקרן הון לטכנולוגיות ריבוניות",
+   "body": "ב-25 בנובמבר הציעה הנציבות האירופית Quantum Act וקרן הון ריבונית לטכנולוגיה, שלפי הדיווחים תכוון להשקעות של עד 50 מיליארד אירו בקוונטים, AI וטכנולוגיות קריטיות. מדובר בהצעה ולא בחוק שאושר. קרנות הון סיכון וחברות טכנולוגיה ישראליות הפועלות באירופה צריכות לעקוב אחר תנאי הזכאות והשלכות הריבונות על שותפויות.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CASRAI",
+   "source_url": "https://casrai.org/news/european-commission-50-billion-sovereign-tech-equity-fund-quantum-act-2026",
+   "published": "2026-11-25"
+  }
+ ],
+ "tasks": [
+  "לבדוק אם הארגון משתמש ב-Azure API Management בשכבת Classic ואם כן להחליף מיד את כל הסודות ומפתחות ה-API ולבחון לוגים.",
+  "לבצע סקירת הרשאות GitHub לעובדים ולספקים, לבטל אסימונים ישנים ולאכוף SSO ו-MFA בעקבות האירועים ב-1Password וב-SAP.",
+  "להוציא ממשקי Cacti מגישה מהאינטרנט ולעדכן Erlang/OTP במערכות שתלויות בו, כולל RabbitMQ.",
+  "לוודא תיקון של המוצרים שנוספו ל-KEV השבוע, ובהם Mitel MiCollab, Juniper Session Smart ו-Ivanti Connect Secure.",
+  "להפיץ לעובדים אזהרה על פישינג בשם 1Password, AFP וגופי ממשל ועל התחזויות למשטרה ולרשות המסים.",
+  "בגופים מוסדיים, להציג לדירקטוריון את תרחישי סיכון הסייבר מ-AI בהתאם להנחיית רשות שוק ההון."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-02",
+   "title": "מועד התיקון הפדרלי שקבעה CISA לפגיעות LiteLLM בקטלוג KEV",
+   "source_url": "https://letsdatascience.com/news/cisa-adds-four-exploited-flaws-including-litellm-to-kev-cata-4eb52bab"
+  },
+  {
+   "date": "2027-03-31",
+   "title": "הגשת Register of Information לפי DORA לגופים בפיקוח BaFin",
+   "source_url": "https://www.versio.io/en/cybersecurity-regulation-timetable.html"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-11-29T11:21:51Z"
+}
