@@ -1,0 +1,329 @@
+{
+ "date": "2026-11-30",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "האקרים פרצו לפלטפורמת הענן Cloud One של חיל האוויר האמריקאי",
+  "body": "לפי Reuters, תוקפים ניצלו פגם תוכנה כדי להגיע למישור הבקרה של Cloud One, הפלטפורמה שמארחת יישומי כוח אדם, לוגיסטיקה ומעקב תחמושת של חיל האוויר האמריקאי. Cyber Command מעורב בחקירה, עדכונים והגירות הוקפאו, וזהות התוקפים והיקף הגניבה עדיין לא ידועים.",
+  "source_name": "Military Times (Reuters)",
+  "source_url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/"
+ },
+ "summary": [
+  "חיל האוויר האמריקאי חוקר פריצה למישור הבקרה של פלטפורמת הענן Cloud One, וזהות התוקפים לא ידועה.",
+  "Radware חשפה שממשק ניהול פנימי של Cloud WAF היה נגיש מהאינטרנט ללא אימות, ולקוחות נדרשים להחליף אישורי ייצוא לוגים.",
+  "FIFA ו-College Board מדווחות על גניבת מידע בעקבות התחזות לעובדים וניצול תהליכי חשבון, ופורטל הסיוע של College Board עדיין מושבת.",
+  "פריצה לשירות KARTE של PLAID ביפן חשפה מיליוני רשומות לקוחות של New Balance Japan, J.League ו-Infomart.",
+  "פגיעויות GeoServer שנוספו ל-KEV מנוצלות בקמפיין WeaveLotus, ו-ShinyHunters טוענת שחזרה לפעילות.",
+  "לא נמצאו השבתות ענן רחבות, ובישראל צה\"ל ומערך הסייבר מדווחים על אלפי ניסיונות תקיפה וזינוק בדיוג."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "האקרים פרצו לפלטפורמת הענן Cloud One של חיל האוויר האמריקאי",
+   "body": "לפי Reuters, תוקפים ניצלו פגם תוכנה והגיעו למישור הבקרה שמשמש לניהול משאבי הענן של Cloud One, שמארחת יישומי כוח אדם, שכר, לוגיסטיקה ומעקב תחמושת ונשענת על AWS, Azure, Google Cloud ו-Oracle Cloud. Cyber Command הוזעק להערכת הנזק, עדכוני יישומים והגירות הוקפאו, ועדיין לא ידוע מי התוקפים והאם נגנב מידע, בעוד מקור אחר טוען שמדובר בהטרדה קלה שלא פגעה במערכות מסווגות. ארגונים המפעילים סביבות ענן מרובות ספקים צריכים לבדוק הרשאות ונתיבי גישה למישור הבקרה ולוודא ניטור על פעולות ניהול.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "logistics"
+   ],
+   "vendors": [
+    "AWS",
+    "Microsoft",
+    "Google",
+    "Oracle",
+    "Leidos"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Military Times (Reuters)",
+   "source_url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: College Board עדיין מחזיקה את פורטל הסיוע הכלכלי CSS Profile מושבת",
+   "body": "College Board, המפעילה את מבחני SAT ו-AP, מסרה שתוקפים, ככל הנראה בסיוע AI, ניצלו את תהליך יצירת החשבונות, צפו בפרטי חשבון בסיסיים של חלק מהמשתמשים ויזמו איפוסי סיסמה. הארגון השעה יצירת חשבונות חדשים, פורטל הסיוע הכלכלי נותר מושבת גם ביום ראשון, והוא בקשר עם ה-FBI ולדבריו אין עדות לגישה למאגר הציונים. ארגונים צריכים לבדוק תהליכי הרשמה ואיפוס סיסמה בפורטלים ציבוריים ולהגביל קצב ואימות בתהליכים אלה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "College Board"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "ABC News",
+   "source_url": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i3",
+   "section": "ישראל",
+   "title": "עדכון: Radware פרסמה ניתוח שורש, ממשק ניהול פנימי של Cloud WAF היה חשוף לאינטרנט ללא אימות",
+   "body": "לפי ניתוח שורש הבעיה של Radware, ב-19 בנובמבר גורם לא מורשה ניגש לממשק API פנימי לניהול Cloud WAF שהיה נגיש מהאינטרנט ללא אימות, והחדירה זוהתה כעשר שעות לאחר מכן. ייתכן שנחשפו פרטי קשר של לקוחות ואישורי ייצוא לוגים לאחסון AWS S3, Azure Blob ו-SFTP, ולפי החברה תעבורת ה-WAF, התעודות ושירותי ה-DDoS לא נחשפו. לקוחות Radware Cloud WAF צריכים להחליף מפתחות ואסימוני ייצוא לוגים ולבדוק יומני גישה לאחסון לפחות מ-19 בנובמבר.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "Radware",
+    "AWS",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "FIFA אישרה מתקפת סייבר פלילית שבה נגנב מידע אישי ועסקי",
+   "body": "FIFA הודיעה שתוקפים ניגשו לכמות מוגבלת של מידע אישי ועסקי, ולפי מקור בארגון הגישה הושגה בהתחזות לעובדים ולא בכשל טכני. קבוצה בשם Handsome Boy Hacking Club טוענת לאחריות, טענה שלא אומתה, ו-FIFA לא מסרה כמה אנשים נפגעו ומתי אירעה המתקפה. ארגונים צריכים לחזק תהליכי אימות מול מוקדי תמיכה ובקשות המגיעות בשם עובדים.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "FIFA"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/sports/2026/11/26/fifa-says-personal-and-business-information-stolen-in-cyberattack",
+   "published": "2026-11-26"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "פריצה לשירות KARTE של PLAID: New Balance Japan מדווחת על עד 3.74 מיליון רשומות לקוחות",
+   "body": "New Balance Japan מסרה שעד 3.74 מיליון רשומות לקוחות מהחנות המקוונת שלה נחשפו לאחר שתוקף השיג גישה לא מורשית לשירות KARTE של חברת PLAID, נתון שהוא הערכה עליונה. האירוע ב-KARTE זוהה ב-13 בנובמבר ופגע בשורת חברות יפניות נוספות, ובהן J.League עם 2,383,073 רשומות ו-Infomart עם עד 2,735,267 רשומות, ולפי PLAID סיסמאות כניסה לא נשלחו לשירות. ארגונים צריכים למפות אילו שירותי צד שלישי לשיווק ומעורבות לקוחות מקבלים מידע אישי ולצמצם את הנתונים המועברים אליהם.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "PLAID",
+    "KARTE",
+    "New Balance"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Cybersecurity News",
+   "source_url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+   "published": ""
+  },
+  {
+   "id": "i6",
+   "section": "איומים",
+   "title": "ShinyHunters טוענת שחזרה לפעילות אחרי מעצרי ה-FBI ומשתמשת במפתחות PGP ישנים כהוכחה",
+   "body": "קבוצה המזוהה עם מבצע הסחיטה ShinyHunters חזרה לפרסם הודעות בנובמבר וחתמה עליהן במפתחות PGP ישנים של הקבוצה, אף שלפי BleepingComputer חתימה כזו לבדה אינה מוכיחה שמדובר באותם אנשים. הקבוצה טוענת שפעילותה לא נפגעה מהמעצרים בהולנד ובירדן ומכחישה את טענות ה-FBI. ארגונים צריכים להמשיך להיערך להתקפות דיוג קולי והנדסה חברתית נגד מוקדי תמיכה ומערכות SaaS, שאפיינו את פעילות הקבוצה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
+   "published": ""
+  },
+  {
+   "id": "i7",
+   "section": "פגיעויות",
+   "title": "GeoServer: שתי פגיעויות נוספו ל-KEV ומנוצלות בקמפיין WeaveLotus, מועד התיקון הפדרלי חל היום",
+   "body": "לפי Cloud Security Alliance, CISA הוסיפה ב-27 בנובמבר את CVE-2026-120705 ואת CVE-2026-129243 ב-GeoServer לקטלוג KEV עם מועד תיקון ל-30 בנובמבר, והן משורשרות להרצת קוד מרחוק בקמפיין בשם WeaveLotus. GeoServer משמש להצגת מידע גאוגרפי ונפוץ בגופי תשתית, תחבורה ולוגיסטיקה. ארגונים המפעילים GeoServer צריכים לעדכן מיד, לחסום חשיפה ישירה לאינטרנט ולחפש סימני ניצול.",
+   "severity": "קריטי",
+   "sectors": [
+    "logistics",
+    "energy",
+    "realestate"
+   ],
+   "vendors": [
+    "OSGeo GeoServer"
+   ],
+   "cves": [
+    "CVE-2026-120705",
+    "CVE-2026-129243"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Cloud Security Alliance",
+   "source_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-geoserver-kev-rce-chains-20261129-csa-styl",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "מנהל הסיסמאות pCloud Pass אישר מתקפה שחשפה כתובות דוא\"ל של משתמשים",
+   "body": "pCloud Pass אישרה שמתקפת סייבר חשפה מספר קטן של כתובות דוא\"ל של משתמשים והובילה לניסיונות התחברות שהפעילו התראות אבטחה אוטומטיות, גם אצל משתמשים עם אימות דו שלבי. לפי החברה תוכן הכספות לא נפגע. ארגונים המאפשרים שימוש במנהלי סיסמאות צרכניים צריכים להנחות עובדים להחליף סיסמה ראשית ולהיזהר מהודעות דיוג בעקבות האירוע.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "pCloud"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cybersecurity News",
+   "source_url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+   "published": ""
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "מערכת לניהול נכסים מושכרים ביפן: 6,901 רשומות של שוכרים ובעלי נכסים נגנבו",
+   "body": "מפעילת מערכת ניהול השכירות At Home, המשמשת חברות נדל\"ן, אישרה בדיווח שני מ-25 בנובמבר שגורם שלישי השיג 6,901 רשומות של שוכרים, בעלי נכסים ושותפים עסקיים, כולל שמות, תאריכי לידה, טלפונים, כתובות ופרטי חוזים. האירוע התרחש ב-9 בנובמבר והדיווח בן חמישה ימים. חברות ניהול נכסים צריכות לבדוק את אבטחת מערכות הצד השלישי שבהן מאוחסנים חוזים ופרטי שוכרים.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SmartScope",
+   "source_url": "https://smartscope.blog/en/blog/home-rental-management-system-potential-leak-6-901-2026/",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "i10",
+   "section": "ישראל",
+   "title": "ראש חטיבת ההגנה בסייבר בצה\"ל: אלפי ניסיונות לשבש מערכות קריטיות סוכלו בשלוש שנות המלחמה",
+   "body": "ראש חטיבת ההגנה בסייבר בצה\"ל מסר שבמהלך שלוש שנות המלחמה נעשו אלפי ניסיונות לשבש מערכות קריטיות וכולם לא הצליחו, אך לא פירט באילו מערכות מדובר. הדברים מצטרפים לאזהרות קודמות של מערך הסייבר הלאומי על עלייה במתקפות איראניות. ארגונים בישראל צריכים להמשיך לתרגל תרחישי שיבוש ולוודא גיבויים מנותקים.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "The Times of Israel",
+   "source_url": "https://www.timesofisrael.com/liveblog_entry/idf-says-thousands-of-cyberattacks-on-critical-systems-foiled-over-past-3-years/",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i11",
+   "section": "ישראל",
+   "title": "קבוצת ההאקטיביסטים DarkStorm טוענת שתקפה מוסדות בנקאות בישראל",
+   "body": "לוח המעקב של SOCRadar על הסכסוך בסייבר בין איראן לישראל מדווח שקבוצת DarkStorm תקפה מוסדות בנקאות ישראליים, ושישראל מהווה יותר מ-70% מטענות התקיפה של קבוצות האקטיביסטים. מדובר בטענות של התוקפים שלא אומתו, ובדרך כלל מתקפות כאלה הן מתקפות מניעת שירות. גופים פיננסיים בישראל צריכים לוודא שהגנות DDoS פעילות ושנוהלי הסלמה מול ספק ההגנה מעודכנים.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "SOCRadar",
+   "source_url": "https://socradar.io/iran-israel-cyber-conflict-dashboard/",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i12",
+   "section": "ישראל",
+   "title": "מערך הסייבר הלאומי: זינוק של כ-145% בניסיונות הדיוג בישראל לעומת אשתקד",
+   "body": "מערך הסייבר הלאומי דיווח על עלייה של כ-145% בניסיונות הדיוג לעומת השנה הקודמת, עם יותר מ-26 אלף דיווחים על אירועים חשודים. הדיווח פורסם לפני כשבוע. ארגונים צריכים לרענן הדרכות דיוג לקראת עונת המבצעים ולאכוף אימות רב שלבי עמיד לדיוג.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Yeshiva World News",
+   "source_url": "https://www.theyeshivaworld.com/news/israel-news/2626930/cyber-surge-phishing-attacks-in-israel-jump-145-more-than-26000-suspected-incidents-reported.html",
+   "published": "2026-11-23"
+  },
+  {
+   "id": "i13",
+   "section": "איומים",
+   "title": "Cyber Monday: אזהרות מחנויות מזויפות, דיוג בהודעות ונוכלים המתחזים לסוכני קנייה מבוססי AI",
+   "body": "לקראת Cyber Monday, החל היום, Aura מזהירה שנוכלים כבר הקימו חנויות מזויפות והודעות דיוג, ושישה בנקים גדולים ובהם Bank of America ו-Capital One התריעו מפני נוכלים שעלולים להתחזות לסוכני קנייה מבוססי AI. לפי מחקר שצוטט, 76% מאתרי הדיוג משתמשים כיום בתוכן שנוצר ב-AI, ולכן ניסוח תקין כבר אינו סימן לאמינות. קמעונאים וגופי תשלום צריכים לנטר דומיינים מתחזים ולהזהיר לקוחות מראש.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Aura",
+   "source_url": "https://www.aura.com/learn/black-friday-cyber-monday-scams",
+   "published": ""
+  },
+  {
+   "id": "i14",
+   "section": "זמינות ושירותי ענן",
+   "title": "שירותי ענן: לא נמצאו השבתות רחבות של Microsoft 365, AWS או Cloudflare ב-24 השעות האחרונות",
+   "body": "בבדיקת דיווחים לא אותרו השבתות רחבות של Microsoft 365, Outlook, Azure, AWS או Cloudflare בסוף השבוע, ואתרי מעקב מציגים מצב תקין ל-Microsoft 365. ההשבתה הגדולה האחרונה הייתה של Exchange Online ו-Teams ב-12 עד 14 בנובמבר, שלפי Microsoft נבעה מפגם תוכנה ברכיבי שער הרשת ולא ממתקפה. מומלץ להמשיך לעקוב אחר דפי הסטטוס הרשמיים ולוודא נוהלי המשכיות לדוא\"ל ולתקשורת.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft",
+    "AWS",
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Global Outage Map",
+   "source_url": "https://globaloutagemap.com/provider/microsoft-365",
+   "published": ""
+  },
+  {
+   "id": "i15",
+   "section": "רגולציה בעולם",
+   "title": "AI Act: ב-2 בדצמבר נכנסים לתוקף האיסורים החדשים שנוספו ב-Digital Omnibus",
+   "body": "לפי סיכומי CMS, האיסורים החדשים שנוספו ל-AI Act במסגרת ה-Digital Omnibus on AI, ובהם יצירת תמונות אינטימיות ללא הסכמה וחומרי פגיעה מינית בילדים, חלים מ-2 בדצמבר 2026. המקורות חלוקים לגבי מועד חובת סימון תוצרי AI לפי סעיף 50(2), 2 בדצמבר 2026 או 2 בפברואר 2027 למערכות שהושקו לפני 2 באוגוסט 2026. ארגונים ישראליים המספקים שירותי AI לשוק האירופי צריכים לבדוק מול הנוסח הסופי אילו חובות חלות עליהם השבוע.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CMS",
+   "source_url": "https://cms.law/en/gbr/publication/the-eu-s-digital-omnibus-on-ai-what-the-provisional-agreement-really-changes",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לקוחות Radware Cloud WAF: להחליף מפתחות ואסימוני ייצוא לוגים ל-S3, Azure Blob ו-SFTP ולבדוק יומני גישה מ-19 בנובמבר.",
+  "לעדכן שרתי GeoServer נגד CVE-2026-120705 ו-CVE-2026-129243 ולהסיר חשיפה ישירה לאינטרנט.",
+  "לבדוק תהליכי הרשמה, איפוס סיסמה ואימות פניות לתמיכה בפורטלים ובמוקדי שירות מול התחזות לעובדים.",
+  "למפות ספקי שיווק ומעורבות לקוחות מסוג KARTE ולצמצם מידע אישי המועבר אליהם.",
+  "לרענן הנחיות דיוג לעובדים וללקוחות לקראת Cyber Monday ולנטר דומיינים מתחזים למותג.",
+  "לוודא הגנות DDoS ונוהלי הסלמה פעילים בגופים פיננסיים לנוכח טענות האקטיביסטים."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-02",
+   "title": "כניסה לתוקף של האיסורים החדשים ב-AI Act לפי Digital Omnibus",
+   "source_url": "https://cms.law/en/gbr/publication/the-eu-s-digital-omnibus-on-ai-what-the-provisional-agreement-really-changes"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "מועד התיקון הפדרלי שקבעה CISA לפגיעות LiteLLM בקטלוג KEV",
+   "source_url": "https://letsdatascience.com/news/cisa-adds-four-exploited-flaws-including-litellm-to-kev-cata-4eb52bab"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-11-30T04:40:22Z"
+}
