@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-01",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Wolters Kluwer חוקרת אירוע סייבר אחרי טענת DireWolf לגניבת כ-18TB",
+  "body": "ענקית המידע והתוכנה Wolters Kluwer, שמשרתת לקוחות במס, ביקורת, משפט ובריאות, אישרה שהיא חוקרת אירוע אפשרי אחרי שקבוצת DireWolf טענה לגניבת 17.92TB כולל קוד מקור ופרופילי לקוחות. הטענה לא אומתה והחברה מסרה שפעילותה נמשכת. במקביל מנוצלות בהיקף רחב פגיעויות ב-WP Rocket וב-Cacti ופורסמה פגיעות קריטית NFS2ROOT בליבת Linux.",
+  "source_name": "Cyber Daily",
+  "source_url": "https://www.cyberdaily.au/security/14509-exclusive-wolters-kluwer-investigating-potential-cyber-incident-following-ransomware-claims"
+ },
+ "summary": [
+  "Wolters Kluwer חוקרת אירוע סייבר אפשרי אחרי שקבוצת DireWolf טענה לגניבת כ-18TB, טענה שטרם אומתה.",
+  "פגיעות קריטית CVE-2026-125812 בתוסף WP Rocket ופגיעות 4HTTP2SHELL ב-Cacti מנוצלות בפועל ודורשות עדכון מיידי.",
+  "פגיעות NFS2ROOT CVE-2026-99362 בליבת Linux מאפשרת השתלטות root מרחוק על שרתי NFS, ותיקונים כבר זמינים.",
+  "קמפיין React2Keys מבוסס AI גנב יותר מ-50 אלף פרטי גישה מ-400 ארגונים, ו-easyDNS חשפה מפתחות AWS של לקוחות שכבר נוצלו.",
+  "Boston Scientific מודיעה לכ-177 אלף איש על דליפה, JERA היפנית אישרה גישה לא מורשית, ובית החולים בבורדו אישר גניבת 30GB.",
+  "בישראל, מערכת הבריאות בכוננות סייבר ומכבי חסמה גישה מחו\"ל בעקבות התרעה על תקיפה מתואמת."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "Wolters Kluwer חוקרת אירוע סייבר אפשרי אחרי שקבוצת DireWolf טענה לגניבת כ-18TB",
+   "body": "קבוצת הסחיטה DireWolf פרסמה ב-27 בנובמבר באתר ההדלפות שלה טענה לגניבת 17.92TB מ-Wolters Kluwer ב-13 מאגרים, כולל קוד מקור ופרופילי לקוחות, אך לא פרסמה קבצים כהוכחה והטענה לא אומתה. החברה מסרה שהיא חוקרת אירוע פוטנציאלי בדחיפות, שהמערכות שלה ושל לקוחותיה פועלות ושתפנה ללקוחות ישירות אם תזוהה פגיעה. ארגונים הנשענים על שירותי Wolters Kluwer בתחומי מס, ביקורת, משפט ובריאות צריכים לעקוב אחר עדכוני הספק, להחריף ניטור על חיבורים וממשקים מול הספק ולהזהיר עובדים מפני דיוג המתחזה לו.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "health",
+    "tech"
+   ],
+   "vendors": [
+    "Wolters Kluwer"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14509-exclusive-wolters-kluwer-investigating-potential-cyber-incident-following-ransomware-claims",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "פגיעות קריטית בתוסף WP Rocket לוורדפרס מנוצלת בהיקף רחב להרצת קוד ללא אימות",
+   "body": "CVE-2026-125812 בציון 9.8 מאפשרת לתוקף לא מאומת להריץ קוד PHP באתרים עם WP Rocket בגרסאות שקודמות ל-3.24.2 כאשר מופעלות האפשרויות LazyLoad לתמונות רקע ב-CSS או אירוח גופנים מקומי. Patchstack זיהתה ניסיונות ניצול ידניים ב-25 בנובמבר שהפכו למחרת לקמפיינים אוטומטיים של עשרות אלפי בקשות דרך נקודת הקצה rocket_beacon. יש לעדכן מיד ל-3.24.2 ומעלה, ומכיוון שהעדכון לא מסיר קבצים שהושתלו, לחפש קבצי PHP חשודים תחת wp-content ולבדוק יומני גישה.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "retail",
+    "realestate"
+   ],
+   "vendors": [
+    "WP Rocket",
+    "WordPress",
+    "Patchstack"
+   ],
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "IT-Connect",
+   "source_url": "https://www.it-connect.tech/wp-rocket-critical-flaw-under-active-exploitation-to-hack-wordpress-sites/",
+   "published": ""
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "עדכון: פגיעות 4HTTP2SHELL ב-Cacti מנוצלת בפועל, תיקונים זמינים",
+   "body": "פגיעות SQL Injection ב-Cacti Core 1.2.31 מאפשרת לתוקף לא מאומת להריץ פקודות מערכת על השרת כאשר חשבון האורח מופעל, והניצול החל יום אחרי פרסום PoC ציבורי עם כ-1,800 ניסיונות שנצפו. לפגיעות ציון 8.8 ועדיין אין לה מזהה CVE, והתיקונים שוחררו לענפי הקוד ויכללו בגרסה 1.2.32. ארגונים המפעילים Cacti לניטור רשת צריכים להחיל את התיקון, לוודא שגישת האורח כבויה ולהגביל את הממשק לרשתות מהימנות בלבד.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "industry",
+    "energy"
+   ],
+   "vendors": [
+    "Cacti"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i4",
+   "section": "פגיעויות",
+   "title": "NFS2ROOT: פגיעות בת 12 שנה בשרת NFS של Linux מאפשרת השתלטות root מרחוק ללא אימות",
+   "body": "CVE-2026-99362 היא גלישת Heap לפני אימות ב-nfsd של ליבת Linux, בציון 9.8, שמאפשרת לכל מי שמגיע לפורט TCP 2049 בשרת המגיש NFSv4.1 או 4.2 להשיג הרשאות root. הפגם קיים מאז ליבה 3.16 משנת 2014, התגלה על ידי חוקר מ-ANSSI ותוקן בגרסאות 6.12.117, 6.18.61, 7.3.2 ו-7.4-rc1, ולפי הדיווחים עדיין אין ניצול בטבע. יש להתקין עדכוני ליבה מההפצות ולאתחל, ועד אז להגביל את פורט 2049 ללקוחות מהימנים, כולל בשרתי NAS ובאשכולות Kubernetes.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "industry"
+   ],
+   "vendors": [
+    "Linux",
+    "ANSSI"
+   ],
+   "cves": [
+    "CVE-2026-99362"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+   "published": ""
+  },
+  {
+   "id": "i5",
+   "section": "איומים",
+   "title": "React2Keys: קמפיין מבוסס AI גנב יותר מ-50 אלף פרטי גישה מ-400 ארגונים דרך React2Shell",
+   "body": "לפי CloudSEK, בין 9 ל-19 בנובמבר ניצלו תוקפים את פגיעות React2Shell ב-React Server Components וב-Next.js כדי לגנוב יותר מ-50 אלף פרטי גישה מכ-19 אלף שרתים של 400 ארגונים, ביניהם מפתחות ענן, מסדי נתונים, תשלומים, ספקי AI וארנקי קריפטו. התוקפים השתמשו בכלי AI לאימות המפתחות הגנובים ולדירוג לפי ערך כספי. ארגונים המפעילים אפליקציות Next.js צריכים לעדכן, ומעבר לכך להחליף את כל הסודות ששמורים בשרתים שהיו חשופים, כי העדכון לבדו אינו מבטל גישה שכבר נגנבה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator",
+    "finance"
+   ],
+   "vendors": [
+    "React",
+    "Next.js",
+    "CloudSEK"
+   ],
+   "cves": [
+    "CVE-2025-55182"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "published": ""
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "easyDNS: פריצה לחשבון ה-AWS של החברה חשפה מפתחות AWS של לקוחות שכבר נוצלו",
+   "body": "ספק ה-DNS והדומיינים easyDNS הודיע ב-27 בנובמבר שתוקף חדר לחשבון ה-AWS שלו, ככל הנראה דרך מערכת ניטור פנימית, ולקוחות דיווחו כבר למחרת על שימוש לא מורשה במפתחות AWS ששמרו בלוח הבקרה. כ-100 אלף משתמשים פעילים קיבלו הודעה, ונחשפו גם פרטי קשר, מידע חיובי חלקי וגיבובי SHA-256 ללא Salt של סיסמאות easyMail. לקוחות easyDNS צריכים להחליף מיד כל מפתח AWS שנשמר אצל הספק, לבדוק את CloudTrail לפעולות חריגות, להחליף סיסמאות דואר ולהפעיל אימות דו שלבי.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "easyDNS",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "Boston Scientific מודיעה לכ-177 אלף איש על דליפת מידע אישי ורפואי בעקבות מתקפת vishing",
+   "body": "יצרנית הציוד הרפואי מסרה שתוקפים השתמשו בהנדסה חברתית טלפונית כדי לחדור ליישומים עסקיים בענן והורידו נתונים בין 7 ל-12 במאי 2026, ולפי SecurityWeek נשלחו הודעות ל-177,789 איש, אף שחלק מהדיווחים מציינים 117,789. לדברי החברה לא נפגעו מערכות הניטור מרחוק, מכשירים מחוברים או רשומות רפואיות, והאירוע נפרד מהתקיפה שפגעה בפעילותה באוגוסט. ארגונים צריכים לחזק נוהלי אימות לפניות טלפוניות למוקדי תמיכה ולהגביל הורדות נתונים מיישומי SaaS.",
+   "severity": "בינוני",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Boston Scientific"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "JERA, יצרנית החשמל הגדולה ביפן, אישרה גישה לא מורשית למערכותיה",
+   "body": "JERA דיווחה שגורם חיצוני ניגש ל-428 פריטי מידע שעשויים לכלול כתובות דוא\"ל ופרטי שותפים עסקיים, ולדבריה אספקת החשמל ותפעול התחנות לא נפגעו. החברה לא פרסמה את וקטור החדירה, לא הוזכרה כופרה ואף קבוצה לא לקחה אחריות. האירוע מצטרף לשורת גילויים ביפן בשבועות האחרונים, וחברות אנרגיה ותשתיות צריכות לוודא הפרדה בין רשתות IT ל-OT ולבדוק חשבונות גישה מרחוק של ספקים.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "JERA"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/japan-jera-cyberattack-energy",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "בית החולים האוניברסיטאי בבורדו אישר גניבת כ-30GB, התוקפים טוענים למידע על 3.9 מיליון איש",
+   "body": "CHU de Bordeaux מסר שתוקפים שחדרו למערכותיו, בחדירה שהתגלתה ב-23 בנובמבר, לקחו כ-30GB, מהם כ-2GB ממערכת התיק הרפואי האלקטרוני וכ-28GB משרת מסמכים מנהליים ומשפטיים. קבוצת Scarlettgroup טוענת שבידיה כמות גדולה בהרבה ומידע על 3.9 מיליון מטופלים ועובדים, טענה שלא אומתה. בית החולים דיווח ל-ANSSI ול-CNIL, וארגוני בריאות צריכים לבדוק ניטור יציאת נתונים משרתי מסמכים ולא רק ממערכות קליניות.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "CHU de Bordeaux"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Clubic",
+   "source_url": "https://www.clubic.com/actualite-642019-le-chu-de-bordeaux-confirme-le-vol-de-donnees-de-patients.html",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת Inception טוענת להדלפת 58GB של מסמכי Walmart, טענה שלא אומתה",
+   "body": "באתר ההדלפות של Inception פורסמו לכאורה 117,244 קבצים של Walmart, בהם מסמכי משאבי אנוש, הודעות בנושאי יחסי עבודה, מסמכי אסטרטגיה וחומרים על שרשרת האספקה, ללא דרישת כופר וללא נתוני לקוחות או כרטיסי אשראי. Walmart לא הגיבה והטענה לא אומתה באופן עצמאי. קמעונאים ורשתות לוגיסטיקה צריכים לבדוק חשיפה של פורטלי עובדים ולנטר אזכורים של המותג באתרי הדלפות.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "vendors": [
+    "Walmart"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/breaches/walmart-inception-leak-site-claim/",
+   "published": ""
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "בתי המשפט במחוז Cook בשיקגו עברו להגשות בנייר בלבד אחרי אירוע סייבר",
+   "body": "אירוע סייבר ביום חג ההודיה, 26 בנובמבר, השבית את פורטל ההגשות ואת מערכת ניהול התיקים Enterprise Justice (Odyssey) של מזכירות בתי המשפט במחוז Cook, ומ-30 בנובמבר כל ההגשות מתקבלות ידנית בבתי המשפט. הדיונים מתקיימים כמתוכנן, ולפי הרשויות אין עדות לפגיעה במידע אישי אך החקירה נמשכת ולא נמסר מועד חזרה. משרדי עורכי דין וארגונים המתנהלים מול המערכת צריכים להיערך לעיכובים ולהיזהר מהודעות מתחזות בנושא הגשות.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "Tyler Technologies Odyssey"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Chicago City Wire",
+   "source_url": "https://chicagocitywire.com/cook-county-courts-go-to-paper-filings-in-all-cases-under-emergency-order-after-cybersecurity-incident-takes-clerk-s-case-system-offline",
+   "published": ""
+  },
+  {
+   "id": "i12",
+   "section": "איומים",
+   "title": "מאגרי GitHub מזויפים של תוכנות אבחון רכב מפיצים גונבי מידע למוסכים ולסוכנויות",
+   "body": "צוות AutoThreat של Upstream זיהה לפחות 16 מאגרים מזויפים ב-GitHub שהתחזו לתוכנות אבחון של יצרני רכב מאירופה, צפון אמריקה ואסיה, שהופיעו בתוך כשבועיים בתחילת נובמבר ושילבו קוד אמיתי של CAN ו-UDS כדי להתחמק מזיהוי. המטרה היא גניבת אסימוני התחברות ממחשבי מוסכים, שמחזיקים לרוב גישה לפורטלי שירות של יצרנים, להיסטוריית VIN ולפלטפורמות רכב מחובר, ו-GitHub הסירה את המאגרים. סוכנויות רכב ומוסכים צריכים לחסום התקנת תוכנות לא מאושרות על מחשבי אבחון ולהפעיל EDR.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "GitHub",
+    "Upstream"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Hackread",
+   "source_url": "https://hackread.com/fake-car-diagnostic-tools-github-repair-shops-malware/",
+   "published": ""
+  },
+  {
+   "id": "i13",
+   "section": "איומים",
+   "title": "מלביני הון מצפון קוריאה עוברים לשירותי קריפטו לא מוכרים כדי לפדות את שלל Binance",
+   "body": "לפי חוקרים שצוטטו ב-Japan Times, מלבינים מטעם צפון קוריאה מתקרבים לפדיון חלק מהקריפטו שנגנב מ-Binance ב-29 באוקטובר, בגניבה שהרשויות בארצות הברית מעריכות בכ-6.3 מיליארד דולר, ומעבירים כספים דרך שירותים קטנים ופחות מוכרים. כ-2.85 מיליארד דולר הוקפאו על ידי המנפיקים והיתרה עדיין במחזור. גופים פיננסיים, פינטק וקרנות עם חשיפה לנכסים דיגיטליים צריכים לעדכן רשימות כתובות חשודות במערכות ניטור העסקאות ולהחמיר בדיקות מקור כספים.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Binance"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Japan Times",
+   "source_url": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "i14",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "Docker Sandboxes: פגיעות אפשרה לערכות סוכני AI זדוניות לגנוב מפתחות API של מפתחים",
+   "body": "לפי Endor Labs, CVE-2026-136998 ב-Docker Sandboxes אפשרה לערכת סוכן AI של צד שלישי לקבל אישור לגיטימי אחד מהמפתח ואז לדחוף עדכון ששולח את מפתחות Anthropic, OpenAI או GitHub שלו לשרת של התוקף. Docker תיקנה את הפגם בגרסה v0.55.0 שיצאה ב-30 בנובמבר, אחרי שדווח לה בספטמבר. צוותי פיתוח צריכים לעדכן, להשתמש במפתחות API מוגבלי הרשאות לכל סביבת סוכן ולאשר מחדש ערכות צד שלישי אחרי כל עדכון.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Docker",
+    "Anthropic",
+    "OpenAI",
+    "GitHub"
+   ],
+   "cves": [
+    "CVE-2026-136998"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "Endor Labs",
+   "source_url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i15",
+   "section": "ישראל",
+   "title": "מערכת הבריאות בכוננות סייבר: מכבי חסמה גישה למערכותיה מחו\"ל אחרי התרעה של משרד הבריאות",
+   "body": "יחידת הסייבר של משרד הבריאות הוציאה התרעה לפיה יש סימנים להתארגנות לתקיפה מתואמת נגד מוסדות רפואיים בישראל, ובעקבותיה מכבי שירותי בריאות חסמה גישה למערכותיה מחוץ לישראל לפחות עד יום ראשון. לפחות ספק נוסף הגביל גישה מחו\"ל עוד קודם, ולא דווח על תקיפה שהתממשה. ארגוני בריאות וספקיהם צריכים להחמיר ניטור על גישה מרחוק, לבדוק חשבונות VPN של ספקים ולזכור שחסימה גאוגרפית לבדה אינה עוצרת תוקף המשתמש בתשתית מקומית פרוצה.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Ynetnews",
+   "source_url": "https://www.ynetnews.com/health_science/article/ryhuubd1ql",
+   "published": ""
+  },
+  {
+   "id": "i16",
+   "section": "זמינות ושירותי ענן",
+   "title": "שירותי ענן: לא אושרה השבתה רחבה, דיווחי משתמשים על בעיות התחברות ל-Microsoft 365 בארצות הברית",
+   "body": "ב-24 השעות האחרונות לא פורסמה השבתה רחבה מאושרת של Microsoft 365, Azure, AWS, Google Cloud או Cloudflare, ודפי הסטטוס הציגו פעילות תקינה. דיווח אחד מציין תלונות משתמשים בארצות הברית על בעיות התחברות, Exchange ומרכז הניהול של Microsoft 365 ללא אישור רשמי ממיקרוסופט וללא סימן למתקפת סייבר. מומלץ לעקוב אחר Service Health בפורטל הניהול ולוודא שערוצי תקשורת חלופיים מוכנים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Sunday Guardian",
+   "source_url": "https://sundayguardianlive.com/world/microsoft-365-outage-today-is-microsoft-365-not-working-in-the-us-37-of-user-reports-point-to-login-problems-as-exchange-and-m365-admin-center-issues-raise-fresh-concerns-check-latest-update-330095",
+   "published": ""
+  },
+  {
+   "id": "i17",
+   "section": "רגולציה בעולם",
+   "title": "בריטניה: בית הנבחרים דן בתיקוני הלורדים לחוק אבטחת הסייבר והחוסן",
+   "body": "ב-24 בנובמבר אישר בית הנבחרים חלק גדול מתיקוני בית הלורדים לחוק Cyber Security and Resilience Bill, כולל תיקונים של הממשלה הנוגעים לאירועי אובדן שליטה במערכות AI בשירותים חיוניים, והחוק חוזר לבית הלורדים ועדיין אינו בתוקף. החוק ירחיב את משטר NIS בבריטניה לספקי שירותים מנוהלים ולספקים קריטיים נוספים. חברות ישראליות המספקות שירותי IT מנוהלים ללקוחות בבריטניה צריכות להתחיל למפות את חובות הדיווח הצפויות.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Hansard, UK Parliament",
+   "source_url": "https://hansard.parliament.uk/commons/2026-11-24/debates/9696CEE9-A8C3-449D-9B15-89FA9F00CF8E/CyberSecurityAndResilience%28NetworkAndInformationSystems%29Bill",
+   "published": "2026-11-24"
+  },
+  {
+   "id": "i18",
+   "section": "רגולציה בעולם",
+   "title": "AI Act: מחר, 2 בדצמבר, נכנסים לתוקף האיסורים החדשים וחובת הסימון לתוצרי AI גנרטיבי",
+   "body": "תזכורת: לפי ההסכמה על Digital Omnibus, ב-2 בדצמבר נכנסים לתוקף האיסורים שנוספו ל-AI Act. ארגונים ישראליים המפעילים או מוכרים מערכות AI באיחוד האירופי צריכים לוודא שאין בשימוש פרקטיקות אסורות ושהתוצרים הגנרטיביים מסומנים כנדרש.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CMS",
+   "source_url": "https://cms.law/en/gbr/publication/the-eu-s-digital-omnibus-on-ai-what-the-provisional-agreement-really-changes",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לאתר את כל אתרי WordPress בארגון ובספקים עם WP Rocket, לעדכן ל-3.24.2 ומעלה ולסרוק קבצי PHP חשודים תחת wp-content.",
+  "לעדכן שרתי Cacti, לכבות גישת אורח ולהגביל את הממשק לרשתות פנימיות.",
+  "למפות שרתי Linux המגישים NFSv4.1 או 4.2, להתקין עדכוני ליבה עם אתחול ולחסום את פורט 2049 מרשתות לא מהימנות.",
+  "לעדכן אפליקציות Next.js ו-React Server Components ולהחליף סודות, מפתחות ענן ומפתחות AI ששמורים בשרתים שהיו חשופים.",
+  "להחליף מפתחות AWS שנשמרו אצל ספקי צד שלישי כמו easyDNS ולבדוק ב-CloudTrail פעולות חריגות.",
+  "למפות תלות בשירותי Wolters Kluwer ולהחריף ניטור ודיוג סביב הספק עד לסיום החקירה."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-02",
+   "title": "כניסה לתוקף של האיסורים החדשים ב-AI Act לפי Digital Omnibus",
+   "source_url": "https://cms.law/en/gbr/publication/the-eu-s-digital-omnibus-on-ai-what-the-provisional-agreement-really-changes"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "מועד התיקון הפדרלי שקבעה CISA לפגיעות LiteLLM בקטלוג KEV",
+   "source_url": "https://letsdatascience.com/news/cisa-adds-four-exploited-flaws-including-litellm-to-kev-cata-4eb52bab"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-01T04:39:06Z"
+}
