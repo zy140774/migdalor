@@ -1,0 +1,473 @@
+{
+ "date": "2026-12-02",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "קנדה מזהה חדירה בסיוע AI לרשתות הממשלה, ו-CISA מאשרת גל מתקפות דומות בארצות הברית",
+  "body": "ממשלת קנדה הודיעה שזוהתה במשך שבועות פעילות לא מורשית ברשתותיה באמצעות כלי AI, ואישרה פריצה למערכת היתרי הייצוא NEXCOL. במקביל CISA אישרה שהיא מטפלת במתקפות רבות על סוכנויות פדרליות ומדינתיות שבוצעו בפלטפורמות תקיפה אוטונומיות, ובבריטניה ראש הממשלה ייחס ל-AI את המתקפה על DWP.",
+  "source_name": "Help Net Security",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/"
+ },
+ "summary": [
+  "קנדה זיהתה חדירה בסיוע AI לרשתות הממשלה ואישרה פריצה למערכת היתרי הייצוא NEXCOL.",
+  "CISA מאשרת טיפול במתקפות רבות על גופי ממשל בעזרת מסגרות תקיפה אוטונומיות כמו ARTEX ו-Cairn, ובבריטניה המתקפה על DWP יוחסה ל-AI.",
+  "פגיעות קריטית ב-Rejetto HFS נוספה ל-KEV ונוצלה כממסר לתקיפת שרתי Check Point Security Management.",
+  "יוון מייחסת בזהירות לקבוצה סינית חדירה למשרדי החוץ והמשפטים, ו-SAP החליפה מפתחות חתימת קוד אחרי הפריצה ל-GitHub.",
+  "בישראל סוכל ניסיון השתלטות על מערכות קירור ברשת מזון, ומהיום חלים האיסורים החדשים ב-AI Act."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "קנדה: ממשלת קנדה זיהתה חדירה בסיוע כלי AI לרשתות הממשלה, ומערכת היתרי הייצוא NEXCOL נפרצה",
+   "body": "משרד ה-CIO של ממשלת קנדה הודיע ב-1 בדצמבר שזוהתה במשך מספר שבועות פעילות לא מורשית ברשתות הממשלה, ככל הנראה באמצעות כלים מבוססי AI, ושחלק מהאתרים הציבוריים עשויים לרדת זמנית בזמן התקנת תיקונים. בנוסף אושרה פריצה למערכת NEXCOL להנפקת היתרי ייצוא של משרד החוץ, שזוהתה ב-25 בנובמבר והוחזרה לפעולה. ארגונים העובדים מול גופי ממשל בקנדה צריכים להיערך להשבתות זמניות ולהקשיח ניטור גישה לפורטלים חיצוניים.",
+   "severity": "גבוה",
+   "sectors": [
+    "industry",
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i2",
+   "section": "איומים",
+   "title": "CISA מאשרת שהיא מטפלת במתקפות רבות על סוכנויות פדרליות ומדינתיות שבוצעו בפלטפורמות תקיפה מבוססות AI",
+   "body": "CISA אישרה שהגיבה למספר רב של מתקפות שבוצעו בעזרת פלטפורמות חדירה מבוססות AI ופרסמה התרעה קצרה על מסגרות תקיפה אוטונומיות כגון ARTEX ו-Cairn. זה קורה אחרי שהפנטגון, משרד האוצר וגופים פדרליים נוספים דיווחו על פריצות בשבועות האחרונים. מומלץ לבדוק חשיפה של שירותים לאינטרנט, לחייב MFA עמיד לדיוג ולחפש בלוגים סריקות מהירות ורועשות שמאפיינות כלים אלה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "ARTEX",
+    "Cairn"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "Rejetto HFS: פגיעות קריטית נוצלה כדי לתקוף שרתי Check Point Security Management, ו-CISA הוסיפה אותה ל-KEV",
+   "body": "CISA הוסיפה לקטלוג KEV את CVE-2026-61500 ב-Rejetto HFS, שמאפשרת לתוקף לא מאומת לזייף עוגיית סשן של מנהל ולהריץ קוד, וכן פגיעות בדרגה בינונית ב-TYPO3. לפי GreyNoise, שחקן שהיא מכנה GT13 השתלט על שרת HFS והפך אותו לממסר לתקיפת שרתי Check Point Security Management. יש לעדכן את HFS לגרסה 3.2.1 ומעלה, להסיר שרתי HFS חשופים ולבדוק בשרתי הניהול של Check Point גישות חריגות ממקורות פנימיים.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Rejetto",
+    "Check Point",
+    "TYPO3"
+   ],
+   "cves": [
+    "CVE-2026-61500",
+    "CVE-2026-125160"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "יוון: קבוצה סינית ככל הנראה חדרה לרשתות משרד החוץ ומשרד המשפטים",
+   "body": "ראש רשות הסייבר הלאומית ביוון, Michalis Bletsas, אמר שהעקבות מצביעים על קבוצה סינית מוכרת, אך הדגיש שהייחוס אינו ודאי. לפי מקור שצוטט ב-Reuters החדירה נראתה חמורה והגיעה לרשתות פנימיות של משרד החוץ, והאירוע התגלה על ידי חברת סייבר פרטית שאיתרה קבצים ברשת. אתונה לא פרסמה מה נגנב, וארגונים בקשר עם משרדי ממשלה ביוון צריכים להיות ערניים להודעות דיוג המתחזות אליהם.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Neos Kosmos",
+   "source_url": "https://neoskosmos.com/en/2026/12/02/news/greece/chinese-group-likely-behind-greek-ministries-hacking-official/",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "בריטניה: ראש הממשלה אומר שהמתקפה על משרד העבודה והפנסיות DWP בוצעה בסיוע AI",
+   "body": "ראש ממשלת בריטניה Andy Burnham אמר לוועדה פרלמנטרית שהמתקפה שהשביתה את השירותים המקוונים של DWP בוצעה בסיוע בינה מלאכותית. השירותים עדיין לא חזרו לפעולה מלאה והממשלה לא נקבה בשם חשוד. זהו עדכון לאירוע שדווח בסוף השבוע, ומחזק את המגמה של מתקפות מבוססות AI על גופי ממשל במערב.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: SAP הגבילה גישה ל-GitHub, השהתה תהליכי פיתוח אוטומטיים והחליפה מפתחות חתימת קוד",
+   "body": "לפי Der Spiegel תוקפים השיגו טוקנים של עובדי SAP והשתמשו בהם כדי להעתיק ולשנות קוד ב-GitHub, וייתכן שנעזרו בסוכני AI. לפי Handelsblatt החברה הגבילה גישה ל-GitHub, עצרה תהליכים אוטומטיים והחליפה מפתחות חתימת קוד, ו-SAP מסרה שלא נמצאה גישה לנתונים עסקיים של לקוחות. אין דיווח שקוד ששונה הגיע ללקוחות, אך מומלץ לוודא חתימות של עדכוני SAP ולעקוב אחר הודעות החברה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "industry",
+    "retail",
+    "finance"
+   ],
+   "vendors": [
+    "SAP",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i7",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "Anthropic פרסמה מחקרים על הצפנת סריג, וקריפטוגרפים מבהירים שאין איום מעשי על ההצפנה הקיימת",
+   "body": "Anthropic פרסמה ארבעה מאמרים תיאורטיים על קריפטוגרפיה מבוססת סריג, והפרסום עורר שמועות שגויות כאילו מודל AI שבר את RSA-2048. פאנל קריפטוגרפים קבע שהממצאים לא מספקים דרך חדשה למחשבים רגילים לשבור הצפנה מבוססת סריג בשימוש נרחב, והחברה ספגה ביקורת על אופן התקשורת. אין צורך בפעולה מיידית, אך כדאי להמשיך בתוכנית המעבר להצפנה פוסט קוונטית ולהיזהר מהונאות שמנצלות את השמועה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Anthropic"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "NH Investment & Securities הקוריאנית: מתקפת סייבר חשפה מידע אישי של כ-5,100 עובדים ולקוחות",
+   "body": "בית ההשקעות הדרום קוריאני NH Investment & Securities דיווח ב-1 בדצמבר על מתקפה שבה נחשף מידע אישי של כ-5,100 עובדים ולקוחות. החברה חסמה גישה חיצונית מיד עם זיהוי החריגות ודיווחה לרגולטורים הפיננסיים. זהו אירוע נוסף בגל הפריצות לגופים פיננסיים בדרום קוריאה, וגופי שוק ההון צריכים לבדוק ניטור חריגות בפורטלי לקוחות וחשבונות עובדים.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Korea Times",
+   "source_url": "https://koreatimes.co.kr/business/companies/20261201/nh-investment-securities-hit-by-cyberattack-data-of-some-5100-employees-clients-leaked",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "פריצה לספק הביקורות Bazaarvoice חשפה פרטים אישיים של לקוחות רשת dm",
+   "body": "נתוני לקוחות של רשת הפארם dm ושל Noel Leeming נחשפו דרך פריצה לספק פלטפורמת הביקורות Bazaarvoice. לפי הדיווח, סיסמאות ונתוני תשלום לא נפגעו. קמעונאים צריכים למפות אילו נתוני לקוחות עוברים לספקי SaaS שיווקיים ולצמצם אותם למינימום הנדרש.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Bazaarvoice"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i10",
+   "section": "איומים",
+   "title": "KELA חשפה 818 דומייני דיוג נגד יותר מ-170 בנקים ואגודות אשראי בארצות הברית",
+   "body": "חברת המודיעין KELA זיהתה 818 דומיינים מתחזים שמכוונים ללקוחות של יותר מ-170 בנקים ואגודות אשראי אמריקאיים, וקישרה שרת של אחד הקמפיינים למפעיל מסוים, בין היתר בזכות נוזקה שנמצאה על מחשביו. בנקים וחברות פינטק צריכים להפעיל ניטור של רישומי דומיינים דומים למותג ותהליך הסרה מהיר.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i11",
+   "section": "איומים",
+   "title": "TZRat: נוזקת אנדרואיד מפעילה מצב מפתחים ומשדרת את מסך הקורבן לתוקפים",
+   "body": "ESET חשפה נוזקת אנדרואיד חדשה בשם TZRat שמפעילה את ניפוי הבאגים האלחוטי במכשיר, מצמדת אותו לעצמה ומזרימה את המסך למפעילים. הנוזקה מאפשרת צפייה בקודי אימות ובאפליקציות בנקאיות. מומלץ לחסום במערכת ה-MDM הפעלת אפשרויות מפתחים במכשירים ארגוניים.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "WhatsApp תחייב משתמשי iPhone לעדכן את iOS על רקע התפשטות מתקפות מבוססות אתרים",
+   "body": "WhatsApp הודיעה שתחייב משתמשי iPhone בגרסאות iOS ישנות לעדכן את מערכת ההפעלה, בעקבות ערכות ניצול כמו Coruna ו-DarkSword שתוקפות מכשירים לא מעודכנים דרך תוכן אינטרנט זדוני. ארגונים צריכים לאכוף במערכת ה-MDM גרסת iOS מינימלית ולחסום מכשירים שאינם מתעדכנים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "WhatsApp",
+    "Apple"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i13",
+   "section": "פגיעויות",
+   "title": "USB2Shell: פגיעות בליבת Linux מאפשרת להתקן USB זדוני לקבל root ללא התחברות",
+   "body": "חוקרים פרסמו פרטים על פגיעות בליבת Linux שמאפשרת להתקן USB זדוני להשיג הרשאות root בלי שהמשתמש מחובר. לא נמצאו מתקפות בפועל והתיקון זמין מספטמבר. מומלץ לוודא שליבות Linux בשרתים, בעמדות ובהתקני קצה מעודכנות ולהגביל חיבור התקני USB במקומות חשופים פיזית.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "industry"
+   ],
+   "vendors": [
+    "Linux"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i14",
+   "section": "איומים",
+   "title": "כלי התקיפה מבוסס AI בשם ARTEX חשוף בעצמו לפריצה על ידי היעדים שהוא תוקף",
+   "body": "חוקרים מצאו שכלי התקיפה ARTEX, שמשמש פושעי סייבר לתקיפות אוטומטיות, ניתן לפריצה על ידי מטרותיו. הממצא מצטרף לדיווחים על מאות מופעים של הכלי שחשופים לאינטרנט. צוותי SOC צריכים להכיר את דפוסי הפעולה של ARTEX, שמשאירים עקבות רועשות שקל יחסית לזהות.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "ARTEX"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "האקרים המקושרים לאיראן עברו משיבוש מסכים לשינוי בקרות בטיחות במתקני מים ואנרגיה",
+   "body": "לפי חוקרי Unit 42 ו-Siemens ProductCERT, קבוצת CyberAv3ngers המקושרת לאיראן עברה מהשחתת מסכי בקרה לשינוי בקרות בטיחות במתקני מים בארצות הברית ובמתקני אנרגיה בבריטניה. ההמלצות הן הפרדה בין רשתות IT ל-OT וחיוב MFA בכל גישה מרחוק. לנוכח הפעילות האיראנית נגד ישראל, גם מפעילי תשתיות ותעשייה בארץ צריכים לבדוק חשיפת בקרים לאינטרנט.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "LAVX News",
+   "source_url": "https://news.lavx.hu/article/iran-linked-hackers-target-u-s-water-utilities-and-u-k-energy-firms",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i16",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare: תקלת ביצועי רשת במזרח צפון אמריקה, ללא השבתה רחבה של Microsoft 365 או AWS",
+   "body": "Cloudflare דיווחה ב-1 בדצמבר על תקלה מינורית בביצועי הרשת במזרח צפון אמריקה, שנפתרה באותו יום ב-17:56 UTC, ולא פורסם שמדובר במתקפת סייבר. באותו יום נרשמה עלייה בדיווחי משתמשים על Outlook סביב 11:24 GMT, אך דפי הסטטוס הראו שירות תקין ולא אושרה השבתה של Microsoft 365, AWS או Azure. אין צורך בפעולה, מלבד מעקב רגיל אחר דפי הסטטוס של הספקים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Cloudflare",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "ServiceAlert",
+   "source_url": "https://servicealert.ai/incident/cloudflare/9dgc2jxsnhbv",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i17",
+   "section": "ישראל",
+   "title": "ניסיון השתלטות על מערכות הקירור ברשת מזון ישראלית סוכל, ומערך הסייבר התריע לרשתות השיווק",
+   "body": "לפי דיווח ב-mako, קבוצת האקרים ניסתה להשתלט מרחוק על מערכות הקירור בסניפים של רשת מזון ישראלית מוכרת, אך המתקפה זוהתה בזמן אמת וסוכלה לפני שנגרם נזק. בעקבות זאת העביר מערך הסייבר הלאומי התרעה ממוקדת לרשתות השיווק, על רקע גל מתקפות דומות על סופרמרקטים באירופה. רשתות קמעונאות, מרכזים לוגיסטיים ומחסני קירור צריכים לנתק בקרי טמפרטורה מגישה ישירה לאינטרנט, להחליף סיסמאות ברירת מחדל ולחייב MFA לגישת טכנאים.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "mako",
+   "source_url": "https://www.mako.co.il/news-money/2026_q4/Article-883d11feb9232a1032.htm",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i18",
+   "section": "ישראל",
+   "title": "Rival Security בעלת השורשים הישראליים יצאה מהסטלת' עם גיוס סיד של 10 מיליון דולר",
+   "body": "Rival Security, הפועלת מבוסטון ומתל אביב, יצאה מהסטלת' עם גיוס סיד של 10 מיליון דולר בהובלת CRV, לפיתוח סוכני AI לאוטומציה של עבודת אבטחת המידע. הגיוס מצטרף לשורת סבבים של חברות סייבר ישראליות בתחום אבטחת סוכני AI בשבועות האחרונים. הנתון רלוונטי לחממות ולקרנות הון סיכון שעוקבות אחרי תחום אבטחת ה-AI.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [
+    "Rival Security"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ynetnews",
+   "source_url": "https://www.ynetnews.com/tech-and-digital/article/skrm3esyme",
+   "published": ""
+  },
+  {
+   "id": "i19",
+   "section": "איומים",
+   "title": "ה-FBI מזהיר מייסדי סטארט-אפים מהונאה ארוכת טווח של משקיעים מתחזים שגונבים מפתחות קריפטו",
+   "body": "ה-FBI הזהיר מייסדי סטארט-אפים מפני הונאה שבה נוכלים מתחזים למשקיעים, בונים קשר עם הקורבנות במשך חודשים ואז משכנעים אותם למסור מפתחות פרטיים וארנקי קריפטו. חממות, קרנות וחברות פורטפוליו צריכות להדריך מייסדים לאמת זהות משקיעים בערוץ עצמאי ולעולם לא למסור מפתחות או משפטי שחזור.",
+   "severity": "בינוני",
+   "sectors": [
+    "incubator",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i20",
+   "section": "אירועים בארגונים",
+   "title": "האקר בריטי הקשור ל-Scattered Spider נידון לשש שנות מאסר בגין גניבת קריפטו של 11.6 מיליון דולר",
+   "body": "בית משפט פדרלי בארצות הברית גזר שש שנות מאסר על האקר בריטי שהשתתף בקמפיין דיוג של Scattered Spider שגנב יותר מ-11.6 מיליון דולר במטבעות קריפטו. הקבוצה ידועה בהנדסה חברתית מול מוקדי תמיכה, ולכן מומלץ להדק נהלי אימות זהות במוקד ה-Helpdesk.",
+   "severity": "מידע",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/british-hacker-gets-six-year-sentence-scattered-spider",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i21",
+   "section": "רגולציה בעולם",
+   "title": "CNIL הטילה קנס של 5 מיליון אירו על חברת ביטוח חיים ששמרה 1.8 מיליון סיסמאות לקוחות בטקסט גלוי",
+   "body": "רשות הפרטיות הצרפתית CNIL קנסה חברת ביטוח חיים, שדווחה בתקשורת הצרפתית כ-Macif Vie, ב-5 מיליון אירו. נמצא שכ-1.8 מיליון סיסמאות לקוחות נשמרו בצורה קריאה, שמונה עובדים חלקו שם משתמש אחד למאגר של 1.3 מיליון מבוטחים, ונתונים נשמרו זמן רב מהנדרש. גופים פיננסיים צריכים לוודא גיבוב סיסמאות, חשבונות אישיים לכל עובד ומדיניות שמירת מידע מתועדת.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CNIL",
+   "source_url": "https://cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
+   "published": ""
+  },
+  {
+   "id": "i22",
+   "section": "רגולציה בעולם",
+   "title": "AI Act: מהיום חלים האיסורים החדשים שנוספו ב-Digital Omnibus ומסתיימת תקופת החסד לסימון תוצרי AI גנרטיבי",
+   "body": "החל מ-2 בדצמבר 2026 נכנסים לתוקף איסורים חדשים ב-AI Act על הצבת מערכות שמייצרות או משנות סוגים מסוימים של תוכן, ומסתיימת תקופת החסד לחובת הסימון לפי סעיף 50(2) עבור מערכות AI גנרטיבי שהוצאו לשוק לפני 2 באוגוסט 2026. חברות ישראליות המספקות מוצרי AI ללקוחות באיחוד צריכות לוודא שמנגנוני הסימון פועלים ושאין בשימוש יכולות שנאסרו.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Steptoe",
+   "source_url": "https://www.steptoe.com/en/news-publications/steptechtoe-blog/eu-ai-act-amendments-enter-into-force.html",
+   "published": ""
+  },
+  {
+   "id": "i23",
+   "section": "רגולציה בעולם",
+   "title": "בריטניה דחתה שוב את תוכנית הפעולה הלאומית לסייבר, שצפויה להתפרסם ב-9 בדצמבר",
+   "body": "ממשלת בריטניה דחתה פעם נוספת את פרסום National Cyber Action Plan ומתכננת כעת לחשוף אותה ב-9 בדצמבר. הדחייה מגיעה על רקע המתקפה על DWP וגל המתקפות מבוססות ה-AI על גופי ממשל. ארגונים עם פעילות בבריטניה צריכים לעקוב אחר הדרישות שייקבעו בתוכנית.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לאתר ולעדכן או להסיר שרתי Rejetto HFS בארגון ובספקים, ולבדוק בלוגים של שרתי הניהול של Check Point חיבורים חריגים ממקורות פנימיים.",
+  "לבדוק חשיפה לאינטרנט של שירותים ופורטלים ולוודא MFA עמיד לדיוג, לנוכח גל המתקפות האוטומטיות מבוססות AI על ארגונים.",
+  "אצל לקוחות קמעונאות ולוגיסטיקה, לנתק בקרי קירור וטמפרטורה מגישה ישירה לאינטרנט, להחליף סיסמאות ברירת מחדל ולחייב MFA לגישת טכנאים.",
+  "לאכוף ב-MDM גרסת iOS מינימלית ולחסום הפעלת אפשרויות מפתחים באנדרואיד במכשירים ארגוניים.",
+  "לוודא חתימות של עדכוני SAP ולעקוב אחר הודעות החברה בנוגע לפריצה ל-GitHub.",
+  "לבדוק עמידה בחובות הסימון והאיסורים החדשים של AI Act אצל לקוחות המספקים מוצרי AI לאיחוד האירופי."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-03",
+   "title": "מועד התיקון הפדרלי שקבעה CISA לפגיעות Rejetto HFS CVE-2026-61500",
+   "source_url": "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "מועד הפרסום המתוכנן של National Cyber Action Plan בבריטניה",
+   "source_url": "https://therecord.media/britain-delays-national-cyber-action-plan-again"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-02T04:38:11Z"
+}
