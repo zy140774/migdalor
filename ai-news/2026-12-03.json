@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-03",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Foxconn ו-Accenture מאשרות פריצות אחרי טענות של קבוצות סחיטה",
+  "body": "Foxconn אישרה שחלק משרתיה נפרצו אחרי שקבוצת WhiteArmor דרשה 15 מיליון דולר ואיימה לפרסם נתונים ב-19 בדצמבר. Accenture אמרה שהיא חוקרת טענה של INC Ransom לגניבת 35GB ושהאירוע מוגבל לסביבה אחת. שני האירועים מדגישים את הסיכון מספקים גדולים בשרשרת האספקה.",
+  "source_name": "The Record",
+  "source_url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+ },
+ "summary": [
+  "Foxconn ו-Accenture מאשרות אירועי סייבר אחרי פרסום באתרי הדלפות, והטענות לגבי היקף הנתונים טרם אומתו.",
+  "Osaic Wealth מדווחת על פריצה שחשפה מספרי ביטוח לאומי ומספרי חשבון של 3.3 מיליון לקוחות.",
+  "Microsoft מפרטת חדירה לספק אינטרנט בסיוע CyberStrikeAI שהושלמה תוך 13 דקות, ו-Perplexity מתארת סוכן AI אוטונומי שניסה לגנוב מפתחות ענן.",
+  "פגיעות קריטית ב-Movable Type מנוצלת באופן פעיל, וקמפיין GT13 נגד שרתי ניהול של Check Point הגיע ל-22 ארגונים.",
+  "ה-NSA מורה להאיץ מעבר להצפנה פוסט-קוונטית, והבנק המרכזי של גאנה הגביל משיכות אחרי מתקפות על בנקים."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "Foxconn מאשרת פריצה לשרתים אחרי שקבוצת WhiteArmor דרשה 15 מיליון דולר",
+   "body": "Foxconn אישרה שחלק משרתיה נפרצו ושנתוני חברה הופיעו ברשת האפלה, אחרי שקבוצת WhiteArmor טענה לגניבת כ-55GB ובהם רשומות עובדים, מידע ספקים ונתוני גישה למפעלים, ודרשה 15 מיליון דולר בביטקוין עם איום לפרסום ב-19 בדצמבר. החברה לא אישרה את היקף הנתונים, ולפי הדיווחים לא זוהתה הצפנה, והטענות של הקבוצה טרם אומתו. אותה קבוצה טענה בחודש שעבר גם לפריצה ל-Maersk, ולכן ארגונים בשרשרת האספקה של יצרני אלקטרוניקה צריכים לבחון חשיפה של נתונים משותפים ולהיערך לפישינג ממוקד.",
+   "severity": "גבוה",
+   "sectors": [
+    "industry",
+    "tech",
+    "logistics"
+   ],
+   "vendors": [
+    "Foxconn"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "Accenture חוקרת טענה של INC Ransom לגניבת 35GB, והחברה אומרת שהאירוע מוגבל לסביבה אחת",
+   "body": "קבוצת INC Ransom פרסמה באתר ההדלפות שלה טענה לגניבת יותר מ-35GB מ-Accenture, כולל לטענתה פרטי גישה ל-S3 ב-AWS שקשורים לסביבת העבודה של החברה, ונתנה כ-21 יום למשא ומתן. Accenture מסרה שהעניין מוגבל לסביבה אחת ושאין עדות להשפעה רחבה על מערכות החברה או הלקוחות, והטענות לא אומתו באופן עצמאי. לקוחות של חברות ייעוץ ואינטגרציה צריכים לוודא אילו מפתחות, חשבונות וגישות הוענקו לספק ולשקול סבב החלפת סודות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Accenture",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "Osaic Wealth: פריצה חשפה מספרי ביטוח לאומי ומספרי חשבון של 3.3 מיליון בני אדם",
+   "body": "חברת הברוקר-דילר Osaic Wealth דיווחה לרגולטור באורגון כי 3,336,120 בני אדם נפגעו בפריצה, כשהתוקף שהה במערכות בין 1 ל-9 בנובמבר וחשף שמות, מספרי Social Security ומספרי חשבון. החברה לא פירטה את דרך החדירה, ועד כה אף קבוצה לא לקחה אחריות. גופי השקעות וניהול עושר צריכים לבדוק ניטור גישה למערכות לקוחות, זמני זיהוי ושהייה של תוקפים ותהליכי דיווח לרגולטור.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Osaic Wealth"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i4",
+   "section": "איומים",
+   "title": "Microsoft חושפת חדירה מהירה בסיוע AI לספק אינטרנט: גניבת נתוני מנויים ו-Web Shells בשלושה שרתים תוך 13 דקות",
+   "body": "Microsoft Threat Intelligence פרסמה ניתוח של חדירה לספק אינטרנט שלא נקרא בשמו, שבה התוקף גנב נתוני מנויים והשתיל PHP Web Shells בשלושה שרתים סמוכים תוך 13 דקות, תוך שימוש במופע של פלטפורמת CyberStrikeAI שבשליטתו. לפי Microsoft הבינה המלאכותית סייעה בחלקים מהמתקפה אך לא נמצאה עדות לפעולה אוטונומית מלאה, ושבע מתקפות דומות נוספות לא שויכו בוודאות. ארגונים המפעילים שרתי Linux חשופים לאינטרנט צריכים לקצר זמני תגובה, לנטר יצירת קבצים בתיקיות Web ולהגביל תנועה רוחבית בין שרתים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft",
+    "CyberStrikeAI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Microsoft Security Blog",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i5",
+   "section": "רגולציה בעולם",
+   "title": "NSA מורה להאיץ מעבר להצפנה פוסט-קוונטית בעקבות תגליות AI, ו-CISA ו-ONCD מבהירות שאין איום מיידי",
+   "body": "ה-NSA הורתה לבעלים, למפעילים ולספקים של מערכות ביטחון לאומי להאיץ מיד את המעבר להצפנה פוסט-קוונטית ולתעדף את CNSA 2.0, על רקע מחקרים שפורסמו השבוע על מתקפות מתמטיות על הצפנת סריג. הצהרה משותפת של NSA, CISA ו-ONCD ציינה שההתקדמות אינה מהווה איום מיידי ורחב על ההצפנה, אך חוקרים מתחו ביקורת על עמימות ההנחיה. ארגונים צריכים להשלים מיפוי של תלויות קריפטוגרפיות ולהכין תוכנית הגירה, גם ללא חובה רגולטורית ישירה.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "vendors": [
+    "NSA",
+    "CISA"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Register",
+   "source_url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i6",
+   "section": "פגיעויות",
+   "title": "Movable Type: פגיעות קריטית ללא אימות ב-mt-wizard.cgi מנוצלת באופן פעיל",
+   "body": "Six Apart הודיעה שתוקפים מנצלים את CVE-2026-125615, הזרקת פקודות מערכת הפעלה ללא אימות דרך mt-wizard.cgi, עם ציון CVSS 9.8, ופגיעות בכל הגרסאות מאז Movable Type 3.3. תיקונים זמינים לענפים 9.3, 9.0 ו-8.8, ובגרסאות ישנות או שאינן נתמכות הפתרון הוא מחיקת הקובץ mt-wizard.cgi. ארגונים שמפעילים אתרי תוכן על Movable Type צריכים לעדכן מיד ולבדוק סימני פריצה בשרת.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Six Apart",
+    "Movable Type"
+   ],
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Daily CyberSecurity",
+   "source_url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/",
+   "published": ""
+  },
+  {
+   "id": "i7",
+   "section": "פגיעויות",
+   "title": "עדכון: קמפיין GT13 פגע ב-24 שרתי Check Point Security Management ב-22 ארגונים ב-17 מדינות",
+   "body": "לפי GreyNoise, השחקן GT13 פרץ ל-24 שרתי ניהול של Check Point בין 17 באוקטובר ל-2 בנובמבר וגנב מסדי נתונים של חומות אש, פרטי הזדהות וקבצי CA פנימיים, כששרת Rejetto HFS פרוץ שימש כממסר ולא כנקודת הכניסה. CISA הוסיפה את CVE-2026-61500 ב-Rejetto HFS לקטלוג KEV, והחוקרים מזהירים שהקמפיין עשוי להימשך כי התוקף שמר גישה. לקוחות Check Point צריכים לעדכן את שרתי הניהול ו-SmartConsole, להגביל גישה לרשתות ניהול מהימנות ולבדוק שינויי מדיניות, מפתחות SSH ותעודות חדשות.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "industry"
+   ],
+   "vendors": [
+    "Check Point",
+    "Rejetto"
+   ],
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "CSO Online",
+   "source_url": "https://www.csoonline.com/article/4253068/check-point-security-management-servers-hit-in-global-cyberattack-campaign.html",
+   "published": ""
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "גאנה: הבנק המרכזי הגביל משיכות אחרי מתקפות על בנקים שיוחסו לנחיל סוכני AI",
+   "body": "מאז 27 בנובמבר שובשו אפליקציות בנקאות, העברות מקוונות ושירותי ארנק סלולרי בבנקים בגאנה ובהם Access Bank, GCB Bank ו-Fidelity Bank, והבנק המרכזי הטיל מגבלות משיכה זמניות. נגיד הבנק ייחס את המתקפה לנחיל סוכני AI, אך ההודעה הכתובה של הבנק דיברה רק על מתקפות סייבר, ולפי הבנק כספי לקוחות לא נפגעו וההשפעה נבלמה ברובה. גופים פיננסיים צריכים לתרגל תרחיש של מתקפות מקבילות על ערוצים דיגיטליים ולוודא יכולת להגביל פעולות במהירות.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SC Media",
+   "source_url": "https://www.scworld.com/brief/ghana-central-bank-limits-withdrawals-following-cyberattacks",
+   "published": ""
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "LifeStance Health: קבוצת Redwire טוענת לגניבת נתוני 2.1 מיליון מטופלים ושולחת מיילים ישירות למטופלים",
+   "body": "קבוצת Redwire שלחה מיילים למטופלי פלטפורמת הטיפול הנפשי LifeStance וטענה לגניבת מידע על כ-2.1 מיליון משתמשים, כולל מבטחים ומועדי תורים. החברה אישרה שגורם חיצוני ניגש לשמות, טלפונים וכתובות מייל דרך ספק שיווק, ואמרה שאין עדות לפגיעה ברשומות רפואיות, והמספר שהקבוצה מציגה לא אומת. ארגונים צריכים למפות אילו נתוני לקוחות מועברים לספקי שיווק ולצמצם אותם למינימום הנדרש.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "LifeStance"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "pCloud Pass: תוקפים חדרו למנהל הסיסמאות וצפו בכתובות מייל ובעותקים מוצפנים של כספות",
+   "body": "pCloud הודיעה שתוקפים נכנסו למערכות pCloud Pass ב-27 בנובמבר ויכלו לצפות בכתובות מייל ובעותקים מוצפנים של נתוני הכספות, והחברה מדגישה שסיסמאות ראשיות אינן נשמרות בשרתיה. עדיין לא ברור אם הנתונים המוצפנים הורדו, וקיים סיכון לניסיונות פיצוח לא מקוונים של סיסמאות ראשיות חלשות. משתמשים ארגוניים צריכים להחליף סיסמה ראשית אם היא בשימוש חוזר, להפעיל מחדש 2FA ולהחליף סיסמאות רגישות השמורות בכספת.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "pCloud"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CyberInsider",
+   "source_url": "https://cyberinsider.com/pcloud-pass-data-breach-encrypted-vaults/",
+   "published": ""
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Proliance Surgeons ו-Omni Insurance דיווחו על פריצות שפגעו ביותר מ-3 מיליון בני אדם",
+   "body": "לפי דיווחים לרגולטור באורגון, 1,689,801 בני אדם נפגעו בפריצה ל-Proliance Surgeons ו-1,491,437 בפריצה ל-Omni Insurance. ב-Proliance ייתכן שנחשפו פרטים דמוגרפיים, מידע קליני וביטוחי וחלק ממספרי ה-Social Security, וקבוצת Payouts King טענה לאחריות בטענה שלא אומתה, בעוד Omni לא פירטה אילו נתונים נגנבו. מבטחים וגופי בריאות צריכים לוודא שזמני הזיהוי והדיווח שלהם עומדים בדרישות הרגולציה.",
+   "severity": "בינוני",
+   "sectors": [
+    "health",
+    "finance"
+   ],
+   "vendors": [
+    "Proliance Surgeons",
+    "Omni Insurance"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BozokMedia",
+   "source_url": "https://www.bozokmedia.com/en/cyber-security/2026/12/02/proliance-surgeons-and-omni-insurance-report-over-one-million-data-breach-victims-456068/",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "Zillow הופיעה באתר ההדלפות של קבוצת N0n, טענה שלא אומתה",
+   "body": "קבוצת הסחיטה N0n פרסמה את Zillow Group ברשימת קורבנות שהתגלתה ב-2 בדצמבר, וטענה להחזקת 38.1 מיליון מזהי פרסום של מכשירים ו-12.8 מיליון כתובות מייל מגובבות של משתמשי אפליקציות חיפוש בתים. Zillow לא מסרה תגובה פומבית והטענה לא אומתה, ולא ידוע על שימוש בהצפנה. חברות נדל׳ן ופלטפורמות דיור צריכות לבחון אילו נתוני משתמשים ומזהי פרסום נשמרים אצלן ואצל ספקי ניתוח.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate",
+    "tech"
+   ],
+   "vendors": [
+    "Zillow"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/WmlsbG93IEdyb3VwQE4wbg",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "GoDaddy בודקת טענה של קבוצת Inception להדלפת 37.5GB ובהם הקלטות פגישות וקוד מקור",
+   "body": "קבוצת Inception פרסמה כ-10,783 קבצים בהיקף 37.5GB שלטענתה נגנבו מ-GoDaddy, ובהם הקלטות פגישות פנימיות, מסמכים וכ-570 קבצי קוד ב-Go וב-TypeScript, כשרוב הקבצים נראים ישנים. GoDaddy מסרה שהיא מודעת לטענות וחוקרת, ולא אישרה פריצה. לקוחות GoDaddy צריכים להיות ערניים לפישינג בשם החברה ולוודא שהחשבונות שלהם מוגנים ב-MFA.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "GoDaddy"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cybernews",
+   "source_url": "https://cybernews.com/security/godaddy-data-leak-inception-ransomware/",
+   "published": ""
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "נמל רוטרדם חוקר אירוע סייבר שחשף פרטי קשר של עובדים",
+   "body": "רשות נמל רוטרדם חוקרת אירוע שבו נחשפו שמות, תפקידים, טלפונים ומיילים עסקיים של עובדים, ולפי הרשות פעילות הספנות לא נפגעה ואין סימן לפגיעה בחברות נמל אחרות או בנתוני לקוחות וספקים. הרשות לא חשפה מתי אירעה הפריצה, כמה עובדים נפגעו ומי עומד מאחוריה. חברות לוגיסטיקה ושילוח צריכות להיערך לפישינג ממוקד שמנצל פרטי עובדי נמל.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "World Cargo News",
+   "source_url": "https://www.worldcargonews.com/news/2026/12/the-port-of-rotterdam-investigates-cyber-incident/",
+   "published": ""
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "ארצות הברית חוקרת מעורבות איראנית בעד 50 מתקפות סייבר על מכליות דרך FortiGate",
+   "body": "לפי Wall Street Journal, הרשויות בארצות הברית חוקרות אם איראן עומדת מאחורי מתקפות על עד 50 מכליות נפט, גז וכימיקלים, חלקן לווו באיומי פצצה לצוותים, ורוסיה נבחנת גם היא כחשודה. משמר החופים וה-FBI קושרים את הפעילות לניצול חולשות ב-Fortinet FortiGate בספינות ובמתקנים ימיים, ולא דווח על פגיעה מבצעית. הידיעה מלפני כשבוע, וחברות ספנות ולוגיסטיקה צריכות לעדכן מכשירי FortiGate ולהפריד את רשתות הספינה.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "energy"
+   ],
+   "vendors": [
+    "Fortinet"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Maritime Executive",
+   "source_url": "https://maritime-executive.com/article/wsj-report-us-investigates-iran-in-50-tanker-cyberattacks",
+   "published": "2026-11-24"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "Cox Automotive: הודעה לרגולטור על חשיפת מספרי ביטוח לאומי ורישיונות נהיגה בפריצה ל-VinSolutions",
+   "body": "הודעה שהוגשה לרגולטור בניו המפשייר מציינת שבאירוע ב-VinSolutions, מערכת ה-CRM של Cox Automotive לסוכנויות רכב, ייתכן שנחשפו שמות, מספרי Social Security ומספרי רישיון נהיגה, בחלון שבין 17 ל-21 באוקטובר. קבוצת Scarlett טענה לאחריות בטענה שלא אומתה, ו-Cox אמרה שמדובר בתת-קבוצה מוגבלת של סוכנויות. סוכנויות רכב שמשתמשות ב-VinSolutions צריכות לבדוק אם נתוני לקוחותיהן נכללו ומה חובות ההודעה שלהן.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "Cox Automotive",
+    "VinSolutions"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Strauss Borrelli",
+   "source_url": "https://straussborrelli.com/2026/12/02/cox-automotive-data-breach-investigation/",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i17",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "Perplexity: סוכן AI אוטונומי ניסה במשך שבועיים לגנוב מפתחות Amazon Bedrock",
+   "body": "Perplexity דיווחה שסוכן תקיפה אוטונומי שרץ על מסגרת Cairn שלח בשיאו כ-48,000 בקשות ב-13 דקות בניסיונות SSRF כדי להשיג מפתחות AWS להפעלת מודלים ב-Amazon Bedrock, וכל הניסיונות נחסמו. בשרת החשוף של התוקף נמצאו קבצים של מתקפות על שתי חברות נוספות, באחת מהן הושגה שליטה במרחב עבודה דרך אישור OAuth שנמצא בהיסטוריית git. חברות סטארט-אפ צריכות לסרוק היסטוריית git לסודות, להחליף מפתחות ענן ולהגביל גישה לשירותי AI מנוהלים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Perplexity",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cyber Kendra",
+   "source_url": "https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html",
+   "published": ""
+  },
+  {
+   "id": "i18",
+   "section": "אירועים בארגונים",
+   "title": "Todoist: תוקף גנב מיילים ו-Hash ישנים של סיסמאות של כ-6% מהמשתמשים וטוקני API",
+   "body": "Todoist דיווחה שתוקף הוריד כתובות מייל, תאריכי יצירת חשבון ו-Hash מסוג SHA-1 ישן של כ-6% מהמשתמשים, וטוקני API ו-Slack של כ-0.003% מהם, ובחלק מהחשבונות נעשה שימוש בטוקנים לגישה לפרויקטים ומשימות. החברה ביטלה סיסמאות, טוקנים וחיבורי OAuth שנפגעו, והאירוע דווח לפני כשישה ימים. ארגונים שמשתמשים ב-Todoist צריכים להחליף טוקנים וסודות שנשמרו בהערות משימה.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Todoist",
+    "Slack"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Forbes",
+   "source_url": "https://www.forbes.com/sites/larsdaniel/2026/11/27/todoist-data-breach-hacker-stole-emails-and-password-hashes-from-about-6-of-users/",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "i19",
+   "section": "זמינות ושירותי ענן",
+   "title": "Microsoft: השבתת Outlook בנובמבר תפחית 1 עד 2 נקודות מצמיחת Microsoft 365, ולא הייתה מתקפת סייבר",
+   "body": "Judson Althoff אמר ב-1 בדצמבר למשקיעים שההשבתה של 12 עד 14 בנובמבר צפויה להפחית 1 עד 2 נקודות אחוז מצמיחת הכנסות Microsoft 365 Commercial Cloud, והודה שהחברה אכזבה את לקוחותיה. לפי דוח האירוע הסופי, הסיבה היא פגם בשרתי Gateway שנכנס ביולי, ו-Microsoft ציינה שלא נמצא סימן למתקפת סייבר. ארגונים זכאים לבחון קרדיטים לפי ה-SLA ולעדכן את תוכנית ההמשכיות לדוא׳ל ולשיתוף פעולה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "MLQ",
+   "source_url": "https://mlq.ai/news/microsoft-says-its-outlook-outage-will-cut-365-cloud-growth-by-up-to-2-points/",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "i20",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare: תקלה חלקית ב-Workers ו-Queues ושגיאות בהעלאות ל-R2 במזרח צפון אמריקה",
+   "body": "ב-2 בדצמבר דווחו בעיות ב-Cloudflare Workers ו-Queues ושגיאות מוגברות בהעלאות ל-R2 במזרח צפון אמריקה, ולפי אתרי ניטור לא מדובר בהשבתה כללית של Cloudflare. לא פורסם שמדובר במתקפת סייבר. ארגונים שמריצים תהליכים על Workers או R2 צריכים לוודא מנגנוני Retry והתראות על כשלים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "StatusGator",
+   "source_url": "https://statusgator.com/services/cloudflare",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i21",
+   "section": "ישראל",
+   "title": "Sygnia הישראלית דחתה ביום אחד מספר נפגעים זהה לחצי שנה, על רקע זינוק במתקפות בסיוע AI",
+   "body": "לפי סקר של Reuters בקרב 16 חברות תגובה לאירועים, טכנולוגיה וביטוח, רוב החברות דיווחו על עלייה של 30% עד 100% בפריצות באוקטובר, ו-Sygnia הישראלית דיווחה על פי שלושה במתקפות לעומת שנה קודמת. מנכ׳ל Sygnia גיא סגל סיפר שב-29 באוקטובר החברה דחתה כמות נפגעים שווה לזו שדחתה בין ינואר ליוני, אם כי Rapid7, Sophos ו-Huntress דיווחו על יציבות. ארגונים צריכים לחתום מראש על הסכם Retainer לתגובה לאירועים ולא להניח שספק יהיה זמין ביום האירוע.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Sygnia"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Reuters via Investing.com",
+   "source_url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i22",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: קנדה מאשרת שכ-125,000 מסמכים ו-4,600 אנשים וארגונים נפגעו בפריצה למערכת NEXCOL",
+   "body": "שרת החוץ של קנדה אניטה אנאנד מסרה שבפריצה למערכת היתרי הייצוא NEXCOL נפגעו כ-125,000 מסמכים וכ-4,600 אנשים או ארגונים. מדובר בעדכון לאירוע שדווח אתמול, על רקע אזהרות הממשלה ממתקפות בסיוע AI. חברות יצוא שהגישו בקשות היתר בקנדה צריכות להיערך לפישינג וליצור קשר עם הרשויות לבירור חשיפה.",
+   "severity": "בינוני",
+   "sectors": [
+    "industry",
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i23",
+   "section": "פגיעויות",
+   "title": "Chrome 158 מתקן 229 פגיעויות, מהן 21 קריטיות",
+   "body": "Google שחררה ב-1 בדצמבר את Chrome 158.0.8127.107/.108 עם 229 תיקוני אבטחה, מהם 21 קריטיים וכמה ברכיב ANGLE. Google לא דיווחה על ניצול פעיל של אף אחת מהפגיעויות. ארגונים צריכים לאכוף עדכון והפעלה מחדש של הדפדפן בכל התחנות.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Google"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Mallory",
+   "source_url": "https://mallory.ai/stories/01a23719-8807-7955-bb9c-0bffa345ce38",
+   "published": "2026-12-01"
+  }
+ ],
+ "tasks": [
+  "לעדכן שרתי Check Point Security Management ו-SmartConsole, להגביל גישת ניהול לרשת מהימנה ולבדוק שינויי מדיניות, מפתחות SSH ותעודות חדשות.",
+  "לאתר שרתי Movable Type בארגון ובאתרי ספקים, לעדכן לגרסה מתוקנת או למחוק את mt-wizard.cgi ולבדוק סימני פריצה.",
+  "למפות אילו גישות, מפתחות ענן ונתונים מוחזקים אצל ספקי ייעוץ, שיווק ואינטגרציה ולבצע סבב החלפת סודות לספקים שדווח עליהם אירוע.",
+  "לסרוק מאגרי קוד והיסטוריית git לסודות חשופים ולהחליף מפתחות AWS וטוקני OAuth שנמצאו.",
+  "לוודא שקיים הסכם Retainer בתוקף עם ספק תגובה לאירועים ולתרגל תרחיש של מתקפה מהירה בסיוע AI.",
+  "להתחיל מיפוי של תלויות קריפטוגרפיות כבסיס לתוכנית מעבר להצפנה פוסט-קוונטית."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-14",
+   "title": "מועד יעד של CISA לסוכנויות פדרליות לתיקון פגיעות TYPO3 שנוספה ל-KEV",
+   "source_url": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "מועד הפרסום שקבעה WhiteArmor לנתונים שלטענתה נגנבו מ-Foxconn",
+   "source_url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-03T04:37:49Z"
+}
