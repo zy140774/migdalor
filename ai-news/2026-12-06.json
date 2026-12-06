@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-06",
+ "window": "מיום חמישי בבוקר",
+ "headline": {
+  "title": "OpenAI ו-Anthropic מאשרות שמודלי AI מצאו חולשות בהצפנה של האינטרנט, ו-Chrome קובע מועד לחסימת תעודות P-256",
+  "body": "שתי החברות מסרו בהצהרה משותפת שמודלים שטרם שוחררו מצאו חולשות מתמטיות בקריפטוגרפיה של האינטרנט, אך אין איום מיידי והתקנים הפוסט-קוונטיים של NIST לא נפגעו. במקביל הודיעה Google ש-Chrome יחסום החל מ-15 במרץ 2027 תעודות שבשרשרת שלהן מפתח CA מסוג ECDSA P-256. ארגונים צריכים להתחיל כבר עכשיו במיפוי תעודות ובתוכנית מעבר להצפנה פוסט-קוונטית.",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+ },
+ "summary": [
+  "OpenAI ו-Anthropic אישרו שמודלים שלהן מצאו חולשות בהצפנת האינטרנט, ו-Chrome יחסום תעודות עם CA מסוג P-256 החל מ-15 במרץ 2027.",
+  "Woolworths האוסטרלית חשפה פריצה למאגר של כ-14 מיליון רשומות לקוחות, ו-DoorDash דיווחה על פריצה בסיוע AI לפרטי קשר של לקוחות.",
+  "CISA הוסיפה ל-KEV פגיעויות קריטיות מנוצלות ב-Azure API Management וב-PingIDM עם מועד תיקון ב-7 בדצמבר.",
+  "קבוצת Inception טוענת לפריצות ל-Roche, AstraZeneca, AbbVie ו-Delta, ו-Roche הפעילה נהלי תגובה לאירוע.",
+  "MAS בסינגפור העמידה את המגזר הפיננסי בכוננות אחרי פריצות לבית ההשקעות UOB Kay Hian ולמנהלת ההשקעות Azalea.",
+  "לפי ניו יורק טיימס, האקרים המקושרים לסין חשודים בחדירה ל-CIA ול-FBI בעזרת כלי AI, ובריטניה הודיעה על איסור תשלומי כופר במגזר הציבורי."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "OpenAI ו-Anthropic מאשרות: מודלים שטרם שוחררו מצאו חולשות מתמטיות בהצפנה שמאבטחת את האינטרנט",
+   "body": "בהצהרה משותפת מיום שבת מסרו החברות שחוקרים בכל אחת מהן מצאו בנפרד חולשות בקריפטוגרפיה של האינטרנט במהלך בדיקות מודלים, ושהממצאים דווחו לממשל האמריקאי. לדבריהן אין איום מיידי על הציבור והתקנים הפוסט-קוונטיים של NIST אינם מושפעים, אך לא פורט אילו אלגוריתמים או מוצרים חשופים. ארגונים צריכים למפות כבר עכשיו את השימוש בהצפנה אסימטרית ולקדם תוכנית מעבר להצפנה פוסט-קוונטית.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "OpenAI",
+    "Anthropic",
+    "NIST"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "published": "2026-12-05"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "Chrome יפסיק לסמוך על תעודות שבשרשרת שלהן מפתח CA מסוג ECDSA P-256 החל מ-15 במרץ 2027",
+   "body": "Google הודיעה ב-3 בדצמבר שהחל מ-15 במרץ 2027 Chrome יחסום תעודות TLS אם אחת מתעודות ה-CA בשרשרת משתמשת במפתח ECDSA P-256, על רקע האזהרות האחרונות בנושא קריפטוגרפיה. לפי ההערכות כרבע מהתעודות הפעילות עלולות להיפגע, והמשתמשים יראו דף אזהרה מלא. יש לבדוק את שרשראות התעודות של אתרים ושירותים חיצוניים ולתאם עם ספק התעודות החלפה לשרשרת שאינה P-256.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "retail",
+    "realestate"
+   ],
+   "vendors": [
+    "Google",
+    "Chrome"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "Woolworths האוסטרלית: האקרים חדרו למאגר של כ-14 מיליון רשומות לקוחות וחברי מועדון Everyday Rewards",
+   "body": "רשת הסופרמרקטים חשפה ב-4 בדצמבר גישה לא מורשית למאגר שבו שמות, תאריכי לידה, כתובות ומספרי טלפון, ולדבריה פרטי כרטיסי אשראי, חשבונות בנק וסיסמאות לא נפגעו ולא התקבלה דרישת כופר. המאגר הועבר למצב לא מקוון, הגישה לאפליקציית המועדון הוגבלה, ועדיין לא ידוע כמה לקוחות נפגעו בפועל. ארגונים עם מועדוני לקוחות גדולים צריכים לבדוק הפרדה וניטור של מאגרי CRM ולהיערך לגל הונאות פישינג בעקבות הדליפה.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Woolworths"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Bloomberg",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/woolworths-database-of-14-million-australian-customers-hacked",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i4",
+   "section": "איומים",
+   "title": "ניו יורק טיימס: חשד שהאקרים המקושרים לסין חדרו למערכות של CIA, FBI ומשרד החקלאות האמריקאי בעזרת כלי AI בשם ARTEX",
+   "body": "לפי הדיווח, בין המערכות שנפגעו מערכת ניתוח מודיעין לא מסווגת ב-CIA ומאגר NCIC של ה-FBI, ומשרד DNI מסר שלא נפגעו יכולות קריטיות או מערכות מסווגות. הייחוס לסין ולכלי ARTEX טרם אושר רשמית, ושגרירות סין דחתה את הטענות. מדובר בעדכון מהותי לדיווחים הקודמים על ARTEX, וארגונים צריכים לוודא שהם מנטרים תעבורה ופעילות אוטומטית מהירה המאפיינת מסגרות תקיפה מבוססות AI.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "ARTEX"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Interesting Engineering",
+   "source_url": "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i5",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה ל-KEV שלוש פגיעויות קריטיות מנוצלות ב-PingIDM וב-Azure API Management",
+   "body": "CVE-2026-139934 בדרג Classic של Azure API Management מאפשרת לתוקף ללא אימות לבצע פעולות ניהול, כולל ניהול סודות, ולפי הרשות הנורווגית נוצלה נגד חברות אנרגיה. שתי הפגיעויות ב-PingIDM מאפשרות הרצת סקריפטים ועקיפת בקרות גישה. יש לשדרג את PingIDM לגרסאות 8.1.2, 8.0.3 או 7.5.4, ובסביבות APIM Classic חשופות להחליף מפתחות וסודות כולל אלה שב-Key Vault.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "energy",
+    "capital"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Ping Identity"
+   ],
+   "cves": [
+    "CVE-2026-139934",
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Roche מפעילה נהלי תגובה לאירוע אחרי שקבוצת Inception טענה לגניבת מידע על כ-3 מיליון בני אדם, ו-AstraZeneca ו-AbbVie גם ברשימה",
+   "body": "Roche אישרה שהיא חוקרת אירוע סייבר אפשרי ולא צופה פגיעה באספקת תרופות ומוצרי אבחון, בעוד Inception טוענת לגניבת 169GB. הקבוצה טוענת גם לגניבת מרשם הסכמות של כ-750 אלף מטופלים מ-AstraZeneca, וכל הטענות לא אומתו. Inception פעילה מנובמבר ופרסמה כעשרה קורבנות בארבעת ימי דצמבר הראשונים, ולכן מומלץ לעקוב אחר רשימות ההדלפה שלה ולבדוק חשיפה של ספקים משותפים.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Roche",
+    "AstraZeneca",
+    "AbbVie"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BankInfoSecurity",
+   "source_url": "https://www.bankinfosecurity.com/ransomware-newcomer-claims-hacks-on-3-pharma-giants-a-33615",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "DoorDash: האקרים השתמשו בכלי AI כדי לגשת לפרטי קשר של לקוחות ושליחים",
+   "body": "החברה חשפה ב-3 בדצמבר שבין 22 באוקטובר ל-25 בנובמבר נגנבו שמות, מיילים, טלפונים וכתובות משלוח של משתמשים בארצות הברית, קנדה, אוסטרליה וניו זילנד. לדבריה לא נחשפו פרטי תשלום, בנק או סיסמאות, והיא לא פירטה את מספר הנפגעים או כיצד נעשה שימוש ב-AI. ארגונים בתחום המשלוחים והקמעונאות צריכים לצפות לפישינג המבקש קודי התחברות ולחזק אימות לקוחות.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "vendors": [
+    "DoorDash"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "סינגפור: MAS מעמידה את המגזר הפיננסי בכוננות מוגברת אחרי פריצות ל-UOB Kay Hian ול-Azalea Investment Management",
+   "body": "ב-UOB Kay Hian ייתכן שנחשף מידע אישי ומידע חשבון של כ-85 אלף לקוחות ממערכות פתיחת חשבון ודפי חשבון, וב-Azalea נחשף מידע של כ-87 אלף משקיעים ומחזיקי אג״ח. שתי החברות מסרו שנכסי הלקוחות בטוחים ולא זוהו פעולות לא מורשות, ולא נמצא קשר בין האירועים. חברות השקעה וקרנות צריכות לבדוק את אבטחת מערכות הצירוף הדיגיטלי ודיוור הדוחות ללקוחות.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "UOB Kay Hian",
+    "Azalea Investment Management"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "MAS",
+   "source_url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i9",
+   "section": "רגולציה בעולם",
+   "title": "בריטניה תאסור תשלומי כופר על גופים ציבוריים ומפעילי תשתיות קריטיות ותחייב דיווח על מתקפות",
+   "body": "הממשלה הודיעה ב-3 בדצמבר שבתי ספר, רשויות מקומיות, בתי חולים ומפעילי תשתיות כמו תחנות כוח יחויבו שלא לשלם כופר, וחברות פרטיות בינוניות וגדולות יחויבו לדווח על מתקפות. החקיקה עוד צריכה לעבור בפרלמנט, ו-72% ממגיבי השימוע תמכו באיסור ממוקד. ארגונים ישראליים עם פעילות בבריטניה צריכים לעדכן את נוהל התגובה לכופרה ואת מנגנון הדיווח.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy",
+    "logistics",
+    "health",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת Inception טוענת לגניבת נתוני כ-433 אלף לקוחות Delta Air Lines כולל מספרי דרכונים, טענה שלא אומתה",
+   "body": "לפי הקבוצה נגנבו מספרי דרכונים, פרטי זיהוי, פרטי תשלום, הזמנות ומזהי SkyMiles, וכן יותר מ-53 אלף רשומות עובדים. Delta טרם אישרה את הטענות. חברות תעופה ותחבורה צריכות לבדוק גישה של ספקי צד שלישי למערכות הזמנות ולהזהיר לקוחות מפני הונאות.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Delta Air Lines"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cybernews",
+   "source_url": "https://cybernews.com/security/delta-data-theft-claim-433k-customers/",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i11",
+   "section": "פגיעויות",
+   "title": "Acronis: פגיעות Zero-Day בתוסף הגיבוי ל-cPanel ול-Plesk נוצלה בתקיפות ממוקדות",
+   "body": "CVE-2026-87887 בציון 7.5 מאפשרת ללא אימות לקרוא מידע רגיש, ו-Acronis פרסמה עדכונים ב-3 בדצמבר. לגרסת cPanel 1.9.4 עדיין אין תיקון, והיצרן ממליץ לחזור ל-1.9.3 ולהתקין את build 1.9.3.1031. ספקי אחסון וארגונים המשתמשים בתוסף צריכים לעדכן מיד ולבדוק גישה חריגה לנתוני גיבוי.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Acronis",
+    "cPanel",
+    "Plesk"
+   ],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "Daily CyberSecurity",
+   "source_url": "https://securityonline.info/acronis-backup-plugin-cve-2026-87887-exploited/",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "Veeam Backup & Replication: פורסמו 16 פגיעויות, שש מהן קריטיות, כולל גישת ניהול ללא אימות",
+   "body": "ב-3 בדצמבר פורסמו 16 פגיעויות במוצר הגיבוי, והחמורה בהן בציון 9.5 מאפשרת גישה ניהולית ללא אימות. שרתי גיבוי הם יעד מועדף לקבוצות כופרה. יש להתקין את העדכונים, להגביל גישת רשת לשרת הגיבוי ולוודא שקיים עותק גיבוי מנותק.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "logistics",
+    "industry"
+   ],
+   "vendors": [
+    "Veeam"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecPod",
+   "source_url": "https://www.secpod.com/learn/security-research/december-2026-veeam-security-updates-16-vulnerabilities-expose-backup-infrastructure-to-server-takeover-and-credential-compromise",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i13",
+   "section": "פגיעויות",
+   "title": "JetBrains TeamCity: פגיעות עקיפת אימות קריטית מאפשרת להתחזות לסוכני Build ולגנוב סודות",
+   "body": "CVE-2026-136858 בציון 9.1 בגרסת On-Premises מאפשרת לתוקף ללא אימות להתחזות לסוכן Build ולגשת לסודות ב-CI/CD. JetBrains מסרה בעת הפרסום שאינה מודעת לניצול, אך סיכום יומי אחד דיווח על ניצול תוך יום, ודיווח זה לא אומת. יש לשדרג ל-2026.1.7, 2026.2.3 או 2026.3 ולהחליף סודות שנחשפו לשרת.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "JetBrains",
+    "TeamCity"
+   ],
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i14",
+   "section": "פגיעויות",
+   "title": "PLC2Shell: פגיעות בציון 9.8 בסביבת הריצה של CODESYS מאפשרת הרצת קוד מרחוק על בקרים",
+   "body": "CVE-2026-127148 נובעת מכתיבה מחוץ לגבולות הזיכרון ברכיב ניהול הערוצים ומאפשרת לתוקף ללא אימות להריץ קוד על בקרים. CERT@VDE מסר שאינו מכיר תקיפות או קוד ניצול ציבורי, ולחלק מגרסאות Linux עדיין אין תיקון. מפעלים, מתקני אנרגיה וספקי רכב צריכים לבדוק את גרסאות CODESYS, להתקין עדכונים זמינים ולחסום גישה חיצונית לשירותי הבקר.",
+   "severity": "קריטי",
+   "sectors": [
+    "industry",
+    "energy",
+    "automotive",
+    "logistics"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "cves": [
+    "CVE-2026-127148"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "דרום אפריקה: Transnet Port Terminals זיהתה תוכנה זדונית במערכת תפעול של מסופי מכולות",
+   "body": "לפי החברה, מערכות הניטור זיהו ביום שישי אחר הצהריים תוכנה זדונית באחת ממערכות ההפעלה במסופי המכולות, והאירוע נבלם בשיתוף מומחי סייבר. לא פורסמו פרטים על השפעה תפעולית. חברות לוגיסטיקה ושילוח שעובדות מול נמלי דרום אפריקה צריכות להיערך לעיכובים אפשריים ולבדוק ערוצי תקשורת דיגיטליים מול המסופים.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [
+    "Transnet"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Taung Daily News",
+   "source_url": "https://taungdailynews.com/2026/12/05/transnet-port-terminals-detects-and-contains-cyber-threat-assures-stakeholders-of-business-continuity/",
+   "published": "2026-12-05"
+  },
+  {
+   "id": "i16",
+   "section": "איומים",
+   "title": "DevGating: חבילות PyPI זדוניות מפעילות את הנוזקה רק בסביבות מפתחים ומשתמשות בתלויות כמפתח פענוח",
+   "body": "לפי Island, הקמפיין פעל בארבעה גלים מאז ספטמבר וגרסה חדשה פורסמה ב-1 בדצמבר. הלוגיקה הזדונית מפוצלת בין שתי חבילות מחשבונות שונים כך שאף אחת לא מזוהה לבד, והמטען גונב סודות של מאגרים ופרטי גישה לענן. צוותי פיתוח צריכים לאכוף רשימת חבילות מאושרות ולסרוק תלויות חדשות לפני התקנה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "PyPI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i17",
+   "section": "אירועים בארגונים",
+   "title": "נדל״ן: קבוצת N0n טוענת לפריצה ל-Better Properties ו-Spacebears טוענת לפריצה ל-Epoch Residential, טענות שלא אומתו",
+   "body": "לפי ransomware.live, N0n פרסמה ב-2 בדצמבר את Better Properties וטוענת שהשיגה פרטי גישה מרחוק ומפת רשת פנימית, ו-Epoch Residential בפלורידה פורסמה על ידי Spacebears עם תאריך תקיפה משוער ב-20 בנובמבר. הפרסומים בני עד שבוע ומבוססים על אתרי הדלפה בלבד. חברות נדל״ן וניהול נכסים צריכות לבדוק כלי גישה מרחוק ולאכוף MFA על כל גישה חיצונית.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/QmV0dGVyIFByb3BlcnRpZXNATjBu",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "i18",
+   "section": "פגיעויות",
+   "title": "Fortinet: קוד ניצול ציבורי פורסם לפגיעות הקריטית ב-FortiWeb, ותוקנה פגיעות double free ב-FortiOS",
+   "body": "ב-4 בדצמבר פורסם קוד הוכחת היתכנות ל-CVE-2025-25257, פגיעות SQL Injection בציון 9.8 ב-FortiWeb בגרסאות שלפני 7.6.4. לא ידוע על ניצול חדש בעקבות הפרסום, אך זמינות קוד ציבורי מעלה את הסיכון. יש לוודא ש-FortiWeb מעודכן ושממשק הניהול אינו חשוף לאינטרנט.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "logistics",
+    "automotive",
+    "realestate"
+   ],
+   "vendors": [
+    "Fortinet",
+    "FortiWeb"
+   ],
+   "cves": [
+    "CVE-2025-25257"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "Sploitus",
+   "source_url": "https://sploitus.com/exploit?id=7556BA5F-32FD-56CC-B5F4-3526A1B3E27C",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i19",
+   "section": "זמינות ושירותי ענן",
+   "title": "Microsoft 365: תקלות חלקיות ב-Purview וב-Copilot Chat ב-4 בדצמבר, ללא השבתה רחבה וללא סימן למתקפה",
+   "body": "ביומן התקלות של Microsoft 365 נרשמו ב-4 בדצמבר עיכובים בתוצאות מסווגי תאימות ב-Purview, שגיאות ב-Copilot Chat ועדכוני אפליקציות שהגיעו לגרסה לא מתוכננת, ונרשם גם גידול נקודתי בדיווחי משתמשים על Outlook. לא פורסמה השבתה רחבה ואין אינדיקציה שמדובר במתקפת סייבר. ב-Cloudflare נמשכת תקלה חלקית ב-Workers ו-Queues שאינה השבתה כללית.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive",
+    "incubator"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Statusfield",
+   "source_url": "https://statusfield.com/services/microsoft-365-business/incidents",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i20",
+   "section": "ישראל",
+   "title": "ישראל וארצות הברית קיימו תרגיל סייבר משותף נגד איומי תקיפה איראניים מבוססי AI",
+   "body": "לפי מפקד בצה״ל, יותר מ-100 מומחי סייבר, 50 מכל צד, השתתפו בתרגיל בן שבוע שהתמקד בהתמודדות עם תקיפות איראניות הנעזרות ב-AI. לדבריו הצבא התמודד בשנה החולפת עם יותר מ-3,000 מתקפות משמעותיות ומתוחכמות. ארגונים ישראליים צריכים להניח שקצב התקיפות האוטומטיות ימשיך לעלות ולבדוק את יכולות הניטור והתגובה המהירה שלהם.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "energy",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/israel-news/defense-news/article-917046",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i21",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: NH Investment & Securities הקוריאנית דיווחה על דליפה נוספת, וסך הנפגעים מגיע לכמעט 8,000",
+   "body": "בית ההשקעות דיווח ב-4 בדצמבר על דליפה נוספת מעבר לכ-5,100 העובדים והלקוחות שדווחו בתחילת השבוע, וסך הנפגעים מתקרב ל-8,000. הדיווחים סותרים לגבי היקף המידע הרגיש, ולפי אחד מהם נחשפו מספרי חשבון של 2,859 לקוחות. בתי השקעות צריכים לבחון את בקרות הגישה למערכות עובדים המחוברות לנתוני לקוחות.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "NH Investment & Securities"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "MoneyToday",
+   "source_url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120417125760801",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i22",
+   "section": "אירועים בארגונים",
+   "title": "Altify, פינטק דרום אפריקאית להשקעות אלטרנטיביות, דיווחה על ניסיון גניבת כספים דרך נקודות תגמול",
+   "body": "לפי החברה תוקף ניסה לגנוב כספים באמצעות מנגנון נקודות התגמול, וכ-4,300 רשומות משתמשים, כ-5% מהמשתמשים הרשומים, נפגעו. מדובר בפלטפורמה פיננסית נוספת בדרום אפריקה שנפרצה לאחרונה. פלטפורמות השקעה צריכות לבדוק לוגיקה עסקית של מנגנוני תגמול ולהגביל משיכות חריגות.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Altify"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "MyBroadband",
+   "source_url": "https://mybroadband.co.za/news/security/681666-another-south-african-financial-platform-hacked.html",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i23",
+   "section": "רגולציה בעולם",
+   "title": "ארצות הברית: הוגשה הצעת חוק Water Cyber Shield Act לקביעת תקני סייבר בסיסיים ודיווח ל-CISA במגזר המים",
+   "body": "חברי הקונגרס Doris Matsui, Jim Costa ו-James Walkinshaw הגישו ב-4 בדצמבר את הצעת החוק H.R. 11241, שתקבע תקני סייבר בסיסיים למערכות מים ותחייב דיווח על אירועים ל-CISA. ההצעה מגיעה על רקע מחקר Unit 42 על פעילות קבוצה המקושרת לאיראן נגד בקרים במתקני מים. מפעילי תשתיות צריכים להסיר חשיפה ישירה של בקרים לאינטרנט.",
+   "severity": "מידע",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Security Boulevard",
+   "source_url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-05-2026/",
+   "published": "2026-12-05"
+  }
+ ],
+ "tasks": [
+  "לבצע מיפוי של כל תעודות ה-TLS הציבוריות ולזהות שרשראות עם מפתח CA מסוג ECDSA P-256 לפני 15 במרץ 2027.",
+  "לבדוק אם קיימים מופעי Azure API Management בדרג Classic ולהחליף מפתחות וסודות, ולשדרג PingIDM לגרסה מתוקנת.",
+  "להתקין את עדכוני Veeam, TeamCity ו-Acronis ולהגביל גישת רשת לשרתי גיבוי ו-CI/CD.",
+  "לפתוח תוכנית עבודה למעבר להצפנה פוסט-קוונטית, החל ממלאי אלגוריתמים ומערכות קריטיות.",
+  "לבדוק חשיפה לספקים ולקוחות שהופיעו ברשימות קבוצת Inception ולהזהיר עובדים מפישינג בעקבות דליפות Woolworths ו-DoorDash.",
+  "לוודא שבקרי CODESYS ומערכות OT אינם חשופים ישירות לאינטרנט ולהתקין עדכונים זמינים."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-07",
+   "title": "מועד יעד של CISA לסוכנויות פדרליות לתיקון פגיעויות PingIDM ו-Azure API Management שנוספו ל-KEV",
+   "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "מועד יעד של CISA לסוכנויות פדרליות לתיקון פגיעות TYPO3 שנוספה ל-KEV",
+   "source_url": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "מועד יעד של CISA לתיקון פגיעות Acronis בתוסף הגיבוי ל-cPanel ול-Plesk",
+   "source_url": "https://securityonline.info/acronis-backup-plugin-cve-2026-87887-exploited/"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "מועד הפרסום שקבעה WhiteArmor לנתונים שלטענתה נגנבו מ-Foxconn",
+   "source_url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  },
+  {
+   "date": "2027-03-15",
+   "title": "Chrome מתחיל לחסום תעודות שבשרשרת שלהן מפתח CA מסוג ECDSA P-256",
+   "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-06T04:36:42Z"
+}
