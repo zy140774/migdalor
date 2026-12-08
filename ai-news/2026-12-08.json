@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-08",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "פגיעות Zero-day חדשה ב-Exchange מנוצלת בפועל ללא תיקון, ו-CISA נותנת לסוכנויות עד 10 בדצמבר",
+  "body": "Microsoft חשפה את CVE-2026-145693 ב-Outlook Web Access של Exchange Server בציון 9.3 והפעילה מחדש mitigation זמני, בלי מועד לתיקון קבוע. CISA הוסיפה את הפגיעות ל-KEV וביקשה להתייחס לשרתים כאל חשודים כנפרצים. במקביל HashiCorp הגבילה גרסאות חדשות אחרי גניבת מפתחות חתימה, ו-Nestlé ו-NRG חוקרות אירועי סייבר.",
+  "source_name": "Security Affairs",
+  "source_url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html"
+ },
+ "summary": [
+  "Exchange Server מותקף דרך פגיעות Zero-day ב-OWA, אין תיקון קבוע וה-mitigation חייב להיות פעיל.",
+  "HashiCorp חשפה גניבת סודות CI ומפתחות חתימה, ומומלץ לנעול גרסאות Terraform ו-Vault ולהשהות שדרוגים.",
+  "Nestlé חוקרת דרישת כופר של 80 מיליון דולר, ו-NRG Energy דיווחה ל-SEC על גניבת מידע לקוחות.",
+  "HIBP מאשר כ-274 מיליון כתובות בדליפת DoorDash, ומערכת התשלומים SHIFTS של משרד החוץ האמריקאי עדיין מושבתת.",
+  "LG Energy Solution מחזירה מפעלים בהדרגה, ו-WHI Holdings משכה את ההנפקה בטוקיו בגלל מתקפה.",
+  "בישראל Handala מסלימה את הקמפיין נגד איזנקוט, ומערך הסייבר מזהיר מפישינג בתוך שרשור GOV IL."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "Exchange Server: פגיעות Zero-day חדשה ב-OWA מנוצלת בפועל, אין עדיין תיקון קבוע ו-CISA הוסיפה אותה ל-KEV",
+   "body": "Microsoft חשפה ב-6 בדצמבר את CVE-2026-145693, פגיעות XSS בציון CVSS 9.3 ב-Outlook Web Access של Exchange Server Subscription Edition, וגם Exchange 2016 ו-2019 שאינם נתמכים עוד פגיעים. Exchange Online אינו מושפע. CISA הוסיפה את הפגיעות ל-KEV ב-7 בדצמבר עם מועד יעד ל-10 בדצמבר וסימון לבדיקה פורנזית. יש לוודא שה-mitigation של Exchange Emergency Mitigation Service פעיל בכל השרתים, להגביל חשיפת OWA לאינטרנט ולבדוק סימני חדירה.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+   "published": "2026-12-06"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "HashiCorp: תוקפים השתלטו על חשבונות בוט וגנבו סודות CI, כולל מפתחות חתימה של גרסאות Terraform ו-Vault",
+   "body": "לפי Aikido Security, ב-5 בדצמבר נוצלו שני חשבונות בוט של HashiCorp כדי לדחוף ענפים זדוניים ל-12 מאגרים בארגון ה-GitHub של החברה ולגנוב סודות, ובהם לפי הניתוח מפתחות חתימה של גרסאות, טוקנים של Artifactory ו-Terraform Registry. HashiCorp אישרה בעלון HCSEC-2026-64 פעילות זדונית אפשרית במערכות ה-CI והגבילה הוצאת גרסאות חדשות עד להחלפת המפתחות, ולא נמצאו גרסאות זדוניות. מומלץ לנעול גרסאות קיימות של Terraform, Vault ו-providers, להשהות שדרוגים אוטומטיים ולוודא checksums בקבצי lock.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator",
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "HashiCorp",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SC Media",
+   "source_url": "https://www.scworld.com/brief/hashicorp-bot-accounts-compromised-in-credential-theft-incident",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "משרד החוץ האמריקאי השבית את מערכת התשלומים העולמית SHIFTS אחרי פריצה",
+   "body": "לפי NBC News, מערכת SHIFTS שבה משתמשות שגרירויות ארצות הברית לתשלומי שכירות, בתי ספר, תחבורה ושכר נפרצה לפני כשבועיים ועדיין מושבתת, ותשלומים לספקים זרים שובשו. משרד החוץ מסר שהפגיעות תוקנה ושמדובר במערכת לא מסווגת, אך מקור צוטט כמזהיר שרשימות חשבונות עלולות לחשוף גופי כיסוי. האירוע ממחיש את הסיכון במערכות העברת קבצים ותשלומים ללא חלופה, ויש לוודא שקיים תהליך תשלום חלופי מתורגל.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "NBC News",
+   "source_url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "Nestlé חוקרת חשד לאירוע סייבר אחרי שקבוצת Emperador דרשה כופר של 80 מיליון דולר",
+   "body": "Nestlé מסרה ב-7 בדצמבר שהיא בודקת סימנים לאירוע סייבר בעזרת מומחים חיצוניים ושהפעילות נמשכת כרגיל. קבוצת Emperador טוענת שגנבה כ-51GB בכ-360 אלף קבצים ודורשת תשלום בביטקוין או Monero עד סביבות 26 בדצמבר, טענה שלא אומתה. יש לצפות לניסיונות פישינג המתחזים ל-Nestlé מול ספקים ומפיצים ולבדוק שיתופי חשבונות וגישות של ספקים חיצוניים.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "industry",
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Investing.com",
+   "source_url": "https://www.investing.com/news/stock-market-news/nestle-probes-possible-cybersecurity-incident-amid-ransom-demand-5071530",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: Have I Been Pwned טענה לשירות כ-274 מיליון כתובות דוא״ל מהפריצה ל-DoorDash",
+   "body": "HIBP הוסיף ב-7 בדצמבר כ-273.9 מיליון כתובות ייחודיות עם שמות, טלפונים וכתובות משלוח, מהן כ-120 מיליון שלא הופיעו קודם בדליפות. DoorDash לא אישרה את המספר ומסרה שתוקפים השתמשו בכלי AI לניצול פגיעות בין 22 באוקטובר ל-25 בנובמבר, ושסיסמאות ופרטי תשלום לא נחשפו. קבוצת The Cabal טוענת לאחריות. יש להתריע לעובדים על פישינג ממוקד המשתמש בכתובות מגורים ולבדוק כתובות ארגוניות ב-HIBP.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "logistics",
+    "tech"
+   ],
+   "vendors": [
+    "DoorDash"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: LG Energy Solution החזירה לפעולה שבעה מפעלים בארצות הברית, ו-LG CNS מדווחת על חדירה חשודה למערכות ענן של חברות בקבוצה",
+   "body": "יצרנית הסוללות, ספקית של Tesla, GM ו-Hyundai, השביתה את כל 15 מפעליה אחרי זיהוי מתקפה ב-6 בדצמבר, ועד אחר הצהריים של 7 בדצמבר חזרו לפעול שבעה מפעלים בארצות הברית ללא מועד לשאר. LG CNS דיווחה על חשד לחדירה למערכות PC מבוססות ענן ששימשו כמה חברות בקבוצה, ולא אושרה דליפת מידע אישי. ספקי רכב ותעשייה צריכים לבדוק תלות בספק יחיד, ממשקי EDI וחיבורי VPN ל-LG ולעדכן תוכניות המשכיות עסקית.",
+   "severity": "קריטי",
+   "sectors": [
+    "automotive",
+    "industry",
+    "energy",
+    "logistics"
+   ],
+   "vendors": [
+    "LG Energy Solution",
+    "LG CNS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Next Web",
+   "source_url": "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "NRG Energy דיווחה ל-SEC על גניבת מידע לקוחות, ו-LockBit טוענת לפריצה לחברת הבת Direct Energy",
+   "body": "NRG דיווחה בהגשה ל-SEC שהאקרים גנבו מידע של לקוחות ולקוחות פוטנציאליים, כולל שמות, כתובות ותאריכי לידה, ושאין לכך השפעה מהותית על הפעילות. קבוצת LockBit טוענת שפרצה ל-Direct Energy ומאיימת לפרסם מידע ב-15 בדצמבר, טענה שלא אומתה ולא נקשרה רשמית להגשה. ארגונים במגזר האנרגיה צריכים לבדוק חשיפת מערכות CRM ושירות לקוחות ולהכין הודעות ללקוחות.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "NRG Energy"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "הון סיכון ו-IPO: WHI Holdings בבעלות Bain Capital דחתה את ההנפקה בטוקיו בעקבות מתקפת סייבר",
+   "body": "לפי CNBC, חברת תוכנת משאבי האנוש היפנית WHI Holdings, שהייתה אמורה להיות ההנפקה הגדולה ביפן השנה, משכה את ההנפקה כדי להתמקד בתגובה למתקפת סייבר. קבוצת הכופרה INC Ransom פרסמה בסוף נובמבר את החברה באתר הדליפות שלה, טענה שלא אומתה. המקרה מדגיש לקרנות השקעה ולחברות פורטפוליו שמוכנות סייבר היא חלק מבדיקת נאותות לפני אירועי נזילות.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "incubator",
+    "tech"
+   ],
+   "vendors": [
+    "WHI Holdings"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "INC Ransom טוענת לגניבת 650GB מ-Nvidia, ו-Nvidia אומרת שלא מצאה פגיעה במערכותיה",
+   "body": "קבוצת INC Ransom הוסיפה את Nvidia לאתר הדליפות ב-3 בדצמבר וטענה לגניבת תיעוד פרויקטים, קבצי CAD ו-BOM, כולל לפי הדיווחים חומרים על Vera Rubin, עם חלון של 21 יום. Nvidia מסרה שלא מצאה סימן לפגיעה במערכותיה, וזו טענת סחיטה שנייה בתוך כשבועיים. מדובר בטענה לא מאומתת, וייתכן שהמידע מגיע מספק או שותף, ולכן כדאי לבדוק אילו מסמכים טכניים משותפים עם שותפים חיצוניים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "industry"
+   ],
+   "vendors": [
+    "Nvidia"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cybernews",
+   "source_url": "https://cybernews.com/security/nvidia-confidential-data-stolen-inc-ransom/",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "פינטק: Mooney האיטלקית אישרה מתקפת סייבר וסירבה לשלם כופר, ותוקף טוען לגניבת IBAN ומסמכי AML",
+   "body": "Mooney, רשת תשלומים ופינטק באיטליה, אישרה ב-5 בדצמבר שנפלה קורבן לארגון פשיעה ושלא נענתה לדרישת הכופר. קבוצת h4x0r LAaB טוענת לגניבת כ-66GB, כולל עשרות אלפי מספרי IBAN, קודי מס ומסמכי הלבנת הון, טענות שלא אומתו. הלקח לחברות פינטק: מסמכי KYC ו-AML הם יעד מרכזי, ויש להצפין ולהגביל גישה אליהם.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Mooney"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cybersecurity360",
+   "source_url": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/",
+   "published": "2026-12-05"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: Transnet מחזירה בהדרגה לפעולה את מסופי המכולות בדרום אפריקה אחרי מתקפת הנוזקה",
+   "body": "Transnet זיהתה נוזקה ב-4 בדצמבר שפגעה במערכת תפעול ששימשה חמישה מסופים והכריזה על כוח עליון. לפי הדיווחים האחרונים המערכת שוחזרה וההפעלה מחדש מתבצעת בשלבים, עם עדיפות למכולות קירור, והחברה אינה סבורה שמידע לקוחות נפגע. חברות לוגיסטיקה ויבוא עם מטען בדרום אפריקה צריכות לצפות לעיכובים ולעדכן לקוחות.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "retail",
+    "industry"
+   ],
+   "vendors": [
+    "Transnet"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SupplyChainBrain",
+   "source_url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580450/cyberattack-disrupts-operations-at-south-african-container-terminals",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "TeamViewer תיקנה חמש פגיעויות בדרגת חומרה גבוהה, שתיים מהן עשויות לאפשר הרצת קוד",
+   "body": "לפי SecurityOnline ו-Canadian Cyber Centre, TeamViewer פרסמה ב-3 בדצמבר תיקונים לחמש פגיעויות ב-Full Client ל-Windows, Linux ו-macOS, והחמורות בציון CVSS 8.8. לא דווח על ניצול בפועל. יש לעדכן לגרסה 15.84 ומעלה או לגרסאות legacy המתוקנות, במיוחד בעמדות תמיכה ו-IT.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "health",
+    "industry"
+   ],
+   "vendors": [
+    "TeamViewer"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityOnline",
+   "source_url": "https://securityonline.info/teamviewer-15-84-fixes-5-vulnerabilities/",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i13",
+   "section": "ישראל",
+   "title": "עדכון: Handala טוענת שהאזינה לפגישות של גדי איזנקוט ומאיימת לפרסם תוכניות שהציג לחברי כנסת",
+   "body": "אחרי פרסום תמונות ומסמכים משפחתיים ב-6 בדצמבר, הקבוצה המזוהה עם משרד המודיעין האיראני טוענת שבידיה תוכניות שאיזנקוט הציג לחברי כנסת ומאיימת לפרסם חומרים בהדרגה, ללא ראיות. מערך הסייבר הלאומי אינו מגיב לדיווחים על פריצה למכשירים אישיים וממליץ לנהוג בזהירות במידע מגורמים עוינים. ארגונים צריכים להדריך בכירים על אבטחת טלפונים וחשבונות פרטיים ועל הפרדה בין מכשיר אישי לעבודה.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917307",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i14",
+   "section": "ישראל",
+   "title": "מערך הסייבר מזהיר מהודעת פישינג על דוח תנועה שמופיעה בתוך שרשור ההודעות של GOV IL",
+   "body": "לפי מערך הסייבר הלאומי, הודעה מזויפת הדורשת תשלום דוח תנועה מופיעה בשרשור הודעות קיים של GOV IL ולכן נראית אמינה. אין ללחוץ על הקישור או למסור פרטי כרטיס אשראי וקודי אימות, ויש לבדוק דרך פורטל השירותים הממשלתי באופן עצמאי. מומלץ להפיץ את האזהרה לעובדים, במיוחד בצוותי כספים וצי רכב.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive",
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "mako",
+   "source_url": "https://www.mako.co.il/news-money/tech12/Article-f542399d83f42a1026.htm",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "Check Point: קבוצת ריגול איראנית חדשה משתמשת בקורות חיים שנוצרו ב-AI ותקפה חברת תעופה בקו קפריסין ישראל",
+   "body": "Check Point תיארה קבוצה איראנית שלא זוהתה קודם, ששולחת קורות חיים מזויפים שנוצרו ב-AI כדי להחדיר נוזקה, עם סימנים לקשר ל-MuddyWater. בין היעדים חברת תעופה הפועלת בקווים בין קפריסין לישראל, והפעילות התרחבה לבתי חולים בסעודיה. מחלקות גיוס ומשאבי אנוש צריכות לפתוח קבצים מועמדים בסביבה מבודדת ולחסום קבצי הרצה וקיצורי דרך במסמכים.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "health"
+   ],
+   "vendors": [
+    "Check Point"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/middle-east/iran-news/article-916019",
+   "published": ""
+  },
+  {
+   "id": "i16",
+   "section": "זמינות ושירותי ענן",
+   "title": "אין השבתה רחבה מאומתת של Microsoft 365, Azure, AWS או Cloudflare ב-24 השעות האחרונות",
+   "body": "אתרי ניטור דיווחו על Microsoft 365 תקין או עם תקלות מקומיות קלות בלבד, ללא השבתה רחבה שאושרה על ידי Microsoft. Cloudflare ביצעה תחזוקת רשת מתוכננת במוקדים רבים ב-7 בדצמבר, ודיווח באתר אחד על השבתה משותפת של Google ו-Microsoft ב-74 מדינות לא אומת. לא דווח על מתקפת סייבר על ספקי ענן, ומומלץ לעקוב אחר דפי הסטטוס הרשמיים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "Microsoft",
+    "AWS",
+    "Cloudflare",
+    "Google"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "StatusGator",
+   "source_url": "https://statusgator.com/services/microsoft-365-suite",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i17",
+   "section": "רגולציה בעולם",
+   "title": "הונג קונג מציעה חובת דיווח על דליפות מידע, קנסות ו-18 צעדים לחיזוק ההגנה מסייבר",
+   "body": "ממשלת הונג קונג הכריזה ב-30 בנובמבר על 18 צעדים, כולל סריקות AI לגופים בסיכון גבוה, פיקוח הדוק על מעבדי מידע ומגבלות שמירת מידע, לצד תיקון לחוק הפרטיות שיחייב דיווח על דליפות ויודיע לנפגעים. סכומי הקנסות טרם נקבעו וההצעה עוד צריכה לעבור התייעצות וחקיקה. חברות ישראליות עם פעילות או לקוחות בהונג קונג צריכות למפות מאגרים ולהיערך לחובת דיווח.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "logistics",
+    "retail",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "South China Morning Post",
+   "source_url": "https://scmp.com/news/hong-kong/law-and-crime/article/3376264/hong-kong-revisit-fines-data-breaches-offer-free-cybersecurity-scans",
+   "published": "2026-11-30"
+  }
+ ],
+ "tasks": [
+  "לוודא היום שה-mitigation ל-CVE-2026-145693 פעיל בכל שרתי Exchange, להגביל OWA לאינטרנט ולבצע ציד סימני חדירה בשרתים.",
+  "לנעול גרסאות Terraform, Vault ו-providers של HashiCorp ולהשהות שדרוגים אוטומטיים בצנרות CI עד הודעה על החלפת מפתחות.",
+  "לעדכן TeamViewer לגרסה 15.84 ומעלה בכל עמדות התמיכה וה-IT.",
+  "לבדוק תלות בספקים שנפגעו השבוע, כמו LG Energy Solution ו-Transnet, ולעדכן תוכניות המשכיות עסקית.",
+  "להפיץ לעובדים אזהרה על פישינג בנושא DoorDash ודוחות תנועה ב-GOV IL, ולהדריך בכירים על אבטחת מכשירים אישיים.",
+  "להנחות את מחלקת משאבי האנוש לפתוח קבצי מועמדים בסביבה מבודדת לאור קמפיין קורות החיים האיראני."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-10",
+   "title": "מועד יעד של CISA ליישום ה-mitigation לפגיעות Exchange CVE-2026-145693",
+   "source_url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "המועד שקבעה LockBit לפרסום המידע שלטענתה נגנב מ-Direct Energy",
+   "source_url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "מועד הפרסום המדווח שקבעה Emperador לנתונים שלטענתה נגנבו מ-Nestlé",
+   "source_url": "https://www.investing.com/news/stock-market-news/nestle-probes-possible-cybersecurity-incident-amid-ransom-demand-5071530"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-08T04:37:08Z"
+}
