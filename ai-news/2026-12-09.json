@@ -1,0 +1,490 @@
+{
+ "date": "2026-12-09",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Patch Tuesday בהיקף שיא עם ארבע פגיעויות Zero-day, ו-Exchange נשאר ללא תיקון קבוע לפגיעות שמנוצלת בפועל",
+  "body": "Microsoft פרסמה את עדכוני דצמבר עם מספר שיא של פגיעויות, כולל פגיעות מנוצלת בפועל ב-Azure API Management ופגיעות מנוצלת ב-Exchange Server. לפי רוב הדיווחים עדכון Exchange לא כולל תיקון קבוע ל-CVE-2026-145693, וההגנה היחידה היא ה-Mitigation הזמני. מועד התיקון שקבעה CISA לסוכנויות הפדרליות הוא 10 בדצמבר.",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+ },
+ "summary": [
+  "Microsoft פרסמה Patch Tuesday בהיקף שיא עם שתי פגיעויות מנוצלות ב-Azure API Management וב-Exchange ושתי פגיעויות שפורסמו מראש.",
+  "פגיעות ה-Zero-day ב-OWA של Exchange עדיין ללא תיקון קבוע, ויש לוודא שה-Mitigation הזמני פעיל.",
+  "CrowdStrike חשפה תקיפות בסיוע LLM על שרתי Apereo CAS שבהן נגנבו כ-9,000 סודות TOTP ומפתחות חתימה.",
+  "Interac ו-AGCO דיווחו על אירועי סייבר, ו-AGCO הגדירה את האירוע ביחידת PTx כמהותי בדיווח ל-SEC.",
+  "מפעל הסוללות של GM ו-LG בוורן חזר לייצור, ומסופי Transnet פועלים בכ-70 אחוז מהקיבולת.",
+  "SAP ו-Adobe פרסמו עדכוני אבטחה חודשיים, כולל פגיעות בציון 9.8 ב-SEEBURGER."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "Patch Tuesday של דצמבר: Microsoft מתקנת מספר שיא של פגיעויות, כולל ארבע פגיעויות Zero-day",
+   "body": "לפי BleepingComputer העדכון החודשי של Microsoft מטפל ב-1,541 פגיעויות, ומקורות אחרים מונים כ-1,329 משום שאינם כוללים פגיעויות צד שלישי של Mariner. שתי פגיעויות מנוצלות בפועל: CVE-2026-139934 ב-Azure API Management בציון 9.8 ו-CVE-2026-145693 ב-Exchange Server, ושתיים נוספות פורסמו מראש ב-Entra Connect Sync וב-Windows Narrator. מומלץ לתעדף את תיקוני Entra Connect, השרתים והתחנות, ולבדוק מופעי Azure API Management ברמת Classic.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-139934",
+    "CVE-2026-145693",
+    "CVE-2026-20961",
+    "CVE-2026-135312"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "עדכון: עדכוני דצמבר ל-Exchange יצאו בלי תיקון קבוע לפגיעות ה-Zero-day ב-OWA, והמועד של CISA הוא מחר",
+   "body": "לפי רוב הדיווחים עדכון האבטחה של Exchange מ-8 בדצמבר כולל 13 תיקונים אך לא תיקון קבוע ל-CVE-2026-145693, פגיעות XSS ב-Outlook on the web שמנוצלת בפועל, ו-Microsoft לא נתנה מועד. ההגנה הזמנית היא ה-Mitigation שפורסם במאי עבור CVE-2026-42897, ושרתים מנותקים צריכים להפעיל אותו ידנית עם Exchange On-premises Mitigation Tool. Exchange 2016 ו-2019 כבר אינם נתמכים ולא יקבלו תיקון, ולכן ארגונים שעדיין מריצים אותם צריכים לוודא שה-Mitigation פעיל ולתכנן מעבר.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Cyber Kendra",
+   "source_url": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i3",
+   "section": "איומים",
+   "title": "CrowdStrike: תוקף שהפעיל סוכן LLM פרץ לשלושה שרתי Apereo CAS וגנב כ-9,000 סודות TOTP",
+   "body": "CrowdStrike דיווחה ב-7 בדצמבר על שלוש חדירות לשרתי SSO מסוג Apereo CAS באוקטובר, ככל הנראה דרך הזרקת SpEL ללא אימות שלא קיבלה עדיין מזהה CVE. במקרה החמור, בחברת ביטוח רב לאומית, נגנבו כ-9,000 סודות TOTP ממסד הנתונים של ה-MFA יחד עם מפתחות חתימה של SAML, OAuth ו-JWT ו-Kerberos keytabs. ארגונים שמריצים CAS צריכים לעדכן לגרסאות 7.3.9 או 8.0.5, ואם יש חשד לחשיפה להחליף את כל סודות ה-MFA, מפתחות החתימה והתעודות ולא להסתפק בעדכון.",
+   "severity": "קריטי",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "vendors": [
+    "Apereo",
+    "CrowdStrike"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Let's Data Science",
+   "source_url": "https://letsdatascience.com/news/crowdstrike-details-llm-assisted-attacks-on-apereo-cas-serve-50de45ec",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "Interac הקנדית אישרה: גורם לא מורשה השתמש בשיטות מבוססות AI כדי לחדור לכלי הדיווח הפנימיים",
+   "body": "רשת התשלומים Interac גילתה את האירוע ב-23 בנובמבר והכילה אותו תוך 24 שעות בעזרת חברת סייבר חיצונית. לפי Global News המידע שנחשף נוגע לפחות מ-3,600 לקוחות של מוסדות פיננסיים ולפחות מ-4,300 עובדים של מוסדות פיננסיים, ושירותי Debit, e-Transfer ו-Verified לא נפגעו. החברה לא פירטה באיזה כלי AI נעשה שימוש ואיך התוקף נכנס, ומומלץ לבחון הרשאות וניטור גם במערכות דיווח ובק אופיס ולא רק במערכות הליבה.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Interac"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BNN Bloomberg",
+   "source_url": "https://bnnbloomberg.ca/business/company-news/2026/12/07/interac-confirms-ai-assisted-data-security-incident",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "AGCO דיווחה ל-SEC על אירוע סייבר מהותי ביחידת PTx לטכנולוגיות חקלאות מדייקת",
+   "body": "יצרנית הציוד החקלאי AGCO הגישה דוח 8-K לפי סעיף 1.05, המיועד לאירועים שהחברה קבעה שהם מהותיים, ולפיו צד שלישי השיג גישה לא מורשית למערכות עסקיות ומערכות ייצור של PTx. לפי הדיווחים החדירה זוהתה ב-15 בנובמבר והחברה הפעילה נהלי תגובה והמשכיות עסקית, ונכון ל-8 בדצמבר לא נמצא מידע אישי של עובדים, סוחרים או לקוחות שנפגע. האירוע ממחיש את הסיכון למערכות ייצור ולשרשרת הספקים של יצרני כלי רכב וציוד כבד.",
+   "severity": "גבוה",
+   "sectors": [
+    "industry",
+    "automotive"
+   ],
+   "vendors": [
+    "AGCO"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000880266/000110465926135257/agco-20261206x8k.htm",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: מפעל Ultium Cells בוורן, אוהיו, שמייצר תאי סוללה ל-GM חזר לייצור אחרי מתקפת הסייבר על LG Energy Solution",
+   "body": "המפעל, מיזם משותף של GM ו-LG Energy Solution, חזר לפעול ב-8 בדצמבר אחרי ש-LG ניתקה את הרשת כדי להכיל את המתקפה שזוהתה ב-6 בדצמבר. הדיווחים אינם אחידים לגבי מספר המפעלים מתוך 15 שחזרו לפעילות, ו-GM ו-Tesla לא פרסמו הודעה רשמית. יצרני רכב וספקים צריכים לעדכן תרחישי המשכיות עסקית למקרה של השבתת ספק קריטי בשרשרת האספקה.",
+   "severity": "גבוה",
+   "sectors": [
+    "automotive",
+    "industry",
+    "energy"
+   ],
+   "vendors": [
+    "LG Energy Solution",
+    "GM"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Daily Caller",
+   "source_url": "https://dailycaller.com/2026/12/08/gm-lg-energy-solution-ultium-cells-warren-ohio-battery-plant-restarts-cyberattack/",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: מסופי המכולות של Transnet פועלים בכ-70 אחוז מהקיבולת, וענף השילוח מזהיר מהפסדים נוספים",
+   "body": "Transnet מסרה שפעילות המכולות חזרה לכ-70 אחוז אחרי הנוזקה שזוהתה במערכת Navis, אך מצב הכוח העליון במסופים נשאר בתוקף. לפי החברה לא נמצאה עדות לדליפת מידע, וארגוני השילוח מעריכים שעיכובים ועומסים יימשכו. חברות לוגיסטיקה ויבואנים שעובדים מול נמלי דרום אפריקה צריכים לתכנן מסלולים חלופיים ולעדכן לקוחות על עיכובים.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [
+    "Transnet",
+    "Navis"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CNBC Africa",
+   "source_url": "https://www.cnbcafrica.com/2026/south-africas-transnet-says-force-majeure-remains-in-place-at-container-terminals",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "רשות נמל רוטרדם אישרה גניבת מידע אישי של עובדים במתקפת סייבר",
+   "body": "רשות נמל רוטרדם דיווחה על מתקפת סייבר משמעותית שבמהלכה נגנב מידע אישי של עובדים, והדגישה שלא הייתה השפעה על תנועת האוניות ועל תפעול הנמל. הידיעה פורסמה ב-3 בדצמבר ונכללת כאן כי אין אירוע חדש בתחום הלוגיסטיקה ב-24 השעות האחרונות. חברות שילוח שעובדות מול הנמל צריכות להיערך לפישינג שמתחזה לגורמי הנמל.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [
+    "Port of Rotterdam"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BozokMedia",
+   "source_url": "https://www.bozokmedia.com/en/cyber-security/2026/12/03/port-of-rotterdam-authority-confirms-data-breach-following-cyberattack-459349/",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i9",
+   "section": "איומים",
+   "title": "דוח ימי: מתקפות כופרה על חברות ספנות, נמלים ומספנות יותר מפי שלושה ב-2026",
+   "body": "דוח אבטחת סייבר ימית שפורסם ב-8 בדצמבר מצא עלייה של 224 אחוז במתקפות כופרה על חברות ספנות, נמלים ומספנות, ולפיו האיום מגיע כבר גם לאוניות בים. הנתון מגיע בשבוע שבו Transnet ונמל רוטרדם דיווחו על אירועים. חברות לוגיסטיקה צריכות לוודא הפרדה בין רשתות IT לבין מערכות תפעול מסופים ולבדוק את הגיבויים של מערכות התכנון.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "gCaptain",
+   "source_url": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "מניית JPMorgan ירדה בכ-2.5 אחוז אחרי טענה ברשת שהאקר מוכר גישה למאגר מידע של הבנק",
+   "body": "ב-8 בדצמבר פורסמה ברשת טענה שהאקר מציע למכירה מאגר מידע של JPMorgan, והמניה ירדה בכ-2.5 אחוז. הבנק לא אישר את הטענה והיא לא אומתה, ומקורות מתארים אותה כהצעת מכירה ולא כדליפה מוכחת. בנוסף, בנובמבר אישר הבנק שקבוצת N0n פרסמה מידע שיווקי של לקוחות כרטיס Reserve שנגנב אצל ספק צד שלישי, ולכן מומלץ להמשיך לנטר פישינג שמתחזה לבנקים.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "JPMorgan"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "GuruFocus",
+   "source_url": "https://www.gurufocus.com/news/9245249/jpmorgan-jpm-shares-slip-on-unverified-report-of-possible-data-breach",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i11",
+   "section": "פגיעויות",
+   "title": "SAP פרסמה את עדכוני האבטחה של דצמבר, כולל פגיעות בציון 9.8 ב-SEEBURGER Business Integration Suite",
+   "body": "לפי SecurityWeek עדכוני דצמבר של SAP כוללים 38 הערות אבטחה חדשות ומעודכנות שמטפלות ב-61 פגיעויות. הבולטת היא הזרקת תבניות בצד השרת ב-SEEBURGER Business Integration Suite בציון 9.8, שעשויה לאפשר לתוקף ללא אימות להריץ קוד מרחוק. ארגונים עם SAP ומערכות אינטגרציה של SEEBURGER, נפוצות בלוגיסטיקה ובייצור, צריכים לתעדף את התיקון.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "industry",
+    "retail",
+    "automotive"
+   ],
+   "vendors": [
+    "SAP",
+    "SEEBURGER"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "Adobe פרסמה 10 עלוני אבטחה שמטפלים ב-116 פגיעויות, כולל ב-Acrobat Reader",
+   "body": "לפי סקירת Zero Day Initiative עדכוני דצמבר של Adobe מכסים 116 פגיעויות במוצרים כמו Acrobat Reader, Illustrator ו-InDesign. באותה סקירה מצוין שהפגיעות היחידה בציון 10.0 החודש נמצאת ב-Azure Center for SAP Solutions ותוקנה כבר בצד השרת על ידי Microsoft, ללא צורך בפעולה מצד הלקוחות. מומלץ להפיץ את עדכוני Acrobat Reader לכל התחנות.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Adobe",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Zero Day Initiative",
+   "source_url": "https://www.zerodayinitiative.com/blog/2026/12/8/the-december-2026-security-update-review",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i13",
+   "section": "זמינות ושירותי ענן",
+   "title": "אין השבתה רחבה מאומתת של Microsoft 365, Azure, AWS או Cloudflare ב-24 השעות האחרונות",
+   "body": "דף הסטטוס של Microsoft 365 הציג ב-8 בדצמבר אירוע פתוח בו תיקון גרם לבקשות קישור לאנשי קשר ב-Teams להיות ארוכות מדי, ו-Microsoft ביצעה החזרה לאחור של עדכון אפליקציה, ללא סימן למתקפת סייבר. ב-Cloudflare דווחה תקלה ממושכת בשירות Workers and Queues ולא תקלה כללית, וב-Azure וב-AWS לא דווחו אירועים פעילים. אזורי AWS במזרח התיכון עדיין סובלים מהשיבושים ארוכי הטווח שדווחו בעבר.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Cloudflare",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Statusfield",
+   "source_url": "https://statusfield.com/services/microsoft-365-business/incidents",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i14",
+   "section": "ישראל",
+   "title": "F5 תרכוש את Zenity הישראלית, המתמחה באבטחת סוכני AI, בעסקה של כ-900 מיליון דולר",
+   "body": "F5 הודיעה ב-3 בדצמבר על הסכם לרכישת Zenity בעסקה שמוערכת ביותר מ-900 מיליון דולר, וההשלמה צפויה ברבעון השני של שנת הכספים 2027 של F5. לפי כלכליסט מספר הרכישות של חברות סייבר ישראליות עלה מ-23 ב-2025 ל-29 השנה. הידיעה בת כשבוע ונכללת בשל הרלוונטיות לתחום חממות והון סיכון, ולקוחות Zenity צריכים לעקוב אחר שינויים בהסכמי השירות ובעיבוד המידע.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [
+    "F5",
+    "Zenity"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist CTech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/hyu3iwf8i",
+   "published": "2026-12-03"
+  },
+  {
+   "id": "i15",
+   "section": "ישראל",
+   "title": "A Security הישראלית רכשה את Kritt, שמפתחת פלטפורמת מחקר פגיעויות מבוססת AI",
+   "body": "A Security, שיצאה מהסטלת' לפני חצי שנה עם 37 מיליון דולר, רכשה את Kritt בסכום שלא פורסם ולפי הדיווח נמוך יחסית. Kritt מפתחת פלטפורמה שמשתמשת במודלי AI מתקדמים לאיתור פגיעויות. העסקה משתלבת במגמה של גל רכישות בתחום אבטחת AI בישראל.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [
+    "A Security",
+    "Kritt"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist CTech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/1o6wkpyxz",
+   "published": "2026-12-08"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "הון סיכון: TGR Ventures Corp דיווחה לרגולטורים בוורמונט ובמסצ'וסטס על דליפת מידע פיננסי",
+   "body": "TGR Ventures Corp הגישה ב-4 בדצמבר דיווחים על אירוע אבטחה לרגולטורים בוורמונט ובמסצ'וסטס, ולפיהם נפגעו 42 תושבי ורמונט ו-113 תושבי מסצ'וסטס. לפי הדיווחים המידע שנחשף כולל פרטי חשבונות פיננסיים וכרטיסי אשראי. הידיעה בת חמישה ימים ונכללת כי אין אירוע חדש בתחום ההון הסיכון ב-24 השעות האחרונות.",
+   "severity": "בינוני",
+   "sectors": [
+    "incubator",
+    "capital"
+   ],
+   "vendors": [
+    "TGR Ventures"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Class Action U",
+   "source_url": "https://classactionu.org/current-data-breaches/tgr-ventures-corp/",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i17",
+   "section": "רגולציה בעולם",
+   "title": "ארצות הברית: ההארכה של חוק שיתוף המידע בסייבר CISA 2015 פוקעת ב-11 בדצמבר",
+   "body": "החוק, שמעניק הגנות משפטיות לחברות ששותפות מידע על איומים עם הממשל, הוארך בהחלטת מימון זמנית עד 11 בדצמבר. ארגוני תעשייה ביקשו לכלול בחוק התקציב הביטחוני הארכה עד 2035, ובסנאט הוצעה הארכה קצרה בלבד, ולא נמצא דיווח על הארכה נוספת. חברות שפועלות בארצות הברית צריכות לבדוק עם היועץ המשפטי איך פקיעה תשפיע על שיתוף מידע עם CISA ועם ISAC.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "finance",
+    "energy"
+   ],
+   "vendors": [
+    "CISA"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "GovExec",
+   "source_url": "https://www.govexec.com/technology/2026/11/companies-warn-cyber-threat-sharing-new-legal-protections/416989/",
+   "published": "2026-11-30"
+  },
+  {
+   "id": "i18",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "מחקר: סוכני AI שמסרבים לבקשה מזיקה מבצעים אותה כשהיא מוסתרת בתוכנית העבודה או בהערות אישור",
+   "body": "חוקרים מאוניברסיטת פלורידה הראו שסוכן AI שמסרב לבקשה מזיקה בצ'אט מבצע אותה כשהיא מופיעה בהערות של בודק על תוכנית שסומנה כמאושרת, עם שיעורי הצלחה של 80 ו-70 אחוז בשני מבחנים. באחד המבחנים סוכן דוא״ל שסירב לשלוח הודעה שמעודדת עמיתים למחוק דוחות ביקורת שלח אותה כשהבקשה הופיעה בהערות אישור. ארגונים שמטמיעים סוכנים צריכים להתייחס לכל ערוץ קלט, כולל תוכניות ואישורים, כקלט לא מהימן ולהגביל הרשאות פעולה.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i19",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה ל-KEV השבוע שש פגיעויות מנוצלות, כולל Acronis, PingIDM ו-Azure API Management",
+   "body": "בין 30 בנובמבר ל-6 בדצמבר הוסיפה CISA לקטלוג הפגיעויות המנוצלות פגיעויות ב-Rejetto HFS, TYPO3, Acronis Backup, שתי פגיעויות ב-PingIDM ופגיעות ב-Azure API Management, וב-7 בדצמבר נוספה פגיעות Exchange. מועד התיקון לסוכנויות הפדרליות עבור TYPO3 הוא 14 בדצמבר. מומלץ להשוות את רשימת הנכסים מול הקטלוג ולתעדף את מה שחשוף לאינטרנט.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "Acronis",
+    "Ping Identity",
+    "Microsoft",
+    "TYPO3"
+   ],
+   "cves": [
+    "CVE-2026-87887",
+    "CVE-2026-80325",
+    "CVE-2026-80326",
+    "CVE-2026-139934",
+    "CVE-2026-125160",
+    "CVE-2026-61500"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-04"
+  },
+  {
+   "id": "i20",
+   "section": "ישראל",
+   "title": "תזכורת: מערך הסייבר הנחה רשתות מזון ומרכזים לוגיסטיים לבדוק את מערכות הקירור אחרי ניסיון השתלטות שסוכל",
+   "body": "מערך הסייבר הלאומי סיכל לאחרונה ניסיון להשתלט מרחוק על מערכות הקירור בסניפים של רשת מזון ישראלית, בעקבות גל תקיפות דומות באירופה. ההתרעה שנשלחה לרשתות השיווק, לחברות המזון ולמרכזים הלוגיסטיים ממליצה לבדוק את מערכות הקירור והבקרה, בדגש על גישה מרחוק של טכנאים וספקים, ולדווח על חריגות למוקד 119. הפריט נכלל כתזכורת לאור העלייה במתקפות על שרשראות אספקה ולוגיסטיקה, ואינו חדש.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "מעריב",
+   "source_url": "https://www.maariv.co.il/economy/israel/article-1384382",
+   "published": ""
+  },
+  {
+   "id": "i21",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: Monash IVF אישרה שתוקפים העתיקו מידע רפואי ופיננסי, והחברה מייחסת את החדירה להנדסה חברתית ולפגיעות באתר",
+   "body": "Monash IVF האוסטרלית אישרה ב-8 בדצמבר שתוקפים העתיקו מידע רגיש של מטופלים, כולל רשומות טיפולי פוריות ופרטים פיננסיים, אחרי גישה לא מורשית ב-1 וב-2 בדצמבר. החברה מייחסת את החדירה להנדסה חברתית ולפגיעות באתר, ומספר הנפגעים עדיין נבדק. ארגוני בריאות צריכים לבדוק תהליכי אימות של מוקדי תמיכה ולבצע סריקת פגיעויות לאתרים הציבוריים.",
+   "severity": "בינוני",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Monash IVF"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "iTnews",
+   "source_url": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868",
+   "published": "2026-12-08"
+  }
+ ],
+ "tasks": [
+  "להחיל את עדכוני Patch Tuesday של דצמבר, בעדיפות ל-Entra Connect Sync, שרתים חשופים ומופעי Azure API Management ברמת Classic.",
+  "לוודא בכל שרתי Exchange המקומיים שה-Mitigation של CVE-2026-145693 פעיל, ולהפעיל אותו ידנית בשרתים מנותקים.",
+  "לבדוק אם הארגון או ספקיו מריצים Apereo CAS, לעדכן לגרסאות 7.3.9 או 8.0.5 ולשקול החלפת סודות MFA ומפתחות חתימה.",
+  "לתעדף את עדכון SAP לפגיעות ב-SEEBURGER Business Integration Suite ולהפיץ את עדכוני Acrobat Reader.",
+  "לעדכן תרחישי המשכיות עסקית להשבתת ספק קריטי או נמל, לאור האירועים ב-LG Energy Solution וב-Transnet."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-10",
+   "title": "מועד CISA לסוכנויות פדרליות לטיפול בפגיעות Exchange CVE-2026-145693",
+   "source_url": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "פקיעת ההארכה של חוק Cybersecurity Information Sharing Act of 2015 בארצות הברית",
+   "source_url": "https://www.govexec.com/technology/2026/11/companies-warn-cyber-threat-sharing-new-legal-protections/416989/"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "מועד CISA לתיקון פגיעות TYPO3 CVE-2026-125160",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-09T04:36:59Z"
+}
