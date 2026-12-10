@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-10",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "NemesIIS: פגיעות קריטית ב-ASP.NET מנוצלת בתוך שעות, ובמקביל דיווחים על ניצול פגיעויות ב-Fortinet FortiManager וב-Cisco Secure Email Gateway",
+  "body": "הפגיעות CVE-2026-142748 ב-.NET Framework מאפשרת הרצת קוד מרחוק ללא אימות על שרתי IIS, ונוספה ל-KEV עם מועד יעד ב-12 בדצמבר. באותו יום דווח על ניצול פגיעות עקיפת אימות ב-FortiManager וב-FortiAnalyzer ואושר ניצול של פגיעות ב-Cisco Secure Email Gateway. ארגונים צריכים לתקן קודם את שלושתן ולבדוק סימני פריצה.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+ },
+ "summary": [
+  "NemesIIS ב-ASP.NET על .NET Framework מנוצלת ונוספה ל-KEV, ויש לעדכן ולאתחל שרתי IIS מיד.",
+  "Fortinet פרסמה 17 עלונים ומדווח ניצול של עקיפת אימות קריטית ב-FortiManager וב-FortiAnalyzer.",
+  "Cisco אישרה ניצול של פגיעות קריטית ב-Secure Email Gateway, ו-CISA הוסיפה שש פגיעויות ל-KEV.",
+  "Hargreaves Lansdown אישרה גניבת מידע לקוחות, ו-Munich Re מחזירה בהדרגה שירותים אחרי מתקפות על הקבוצה.",
+  "Fortra אישרה ש-Cobalt Strike נפגעה במתקפה עם רכיב AI, ו-UNHCR דיווחה על פריצה שעשויה לחשוף 660 אלף פליטים.",
+  "הנוזקה TURNTAG משנה הגדרות בטיחות בבקרי Rockwell חשופים, ומחייבת הוצאת בקרים מחשיפה לאינטרנט."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "NemesIIS: פגיעות קריטית ב-ASP.NET על .NET Framework מנוצלת שעות אחרי הפרסום, ו-CISA הוסיפה אותה ל-KEV",
+   "body": "הפגיעות CVE-2026-142748 בציון 9.8 מאפשרת לתוקף לא מאומת להריץ קוד מרחוק בבקשת HTTP אחת על שרת IIS עם ASP.NET, גם בהתקנה ברירת מחדל. Huntress דיווחה על ניסיונות ניצול בכ-400 שרתי IIS בכ-200 ארגונים, ו-Arctic Wolf ו-watchTowr מדווחות על ניצול בפועל. ASP.NET Core ו-.NET 5 ומעלה אינם מושפעים. יש להתקין את עדכון .NET Framework של דצמבר, לאתחל את השרתים ולחפש סימני Web shell.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "Fortinet: דיווחים על ניצול פגיעות עקיפת אימות קריטית ב-FortiManager וב-FortiAnalyzer, בתוך חבילה של 17 עלונים",
+   "body": "הפגיעות CVE-2026-147577 בציון 9.8 מאפשרת לתוקף לא מאומת להריץ קוד או פקודות דרך בקשות HTTP או HTTPS מעוצבות, וחלה על FortiManager ו-FortiAnalyzer כולל גרסאות הענן. SecurityOnline ו-Feedly מדווחים על ניצול פעיל, בעוד שמקורות אחרים טרם אישרו זאת והפגיעות עדיין לא נכללה ב-KEV. באותה חבילה תוקנו גם עקיפת אימות קריטית בממשק של FortiWeb ופגיעות קריטיות נוספות ב-FortiManager וב-FortiAuthenticator. יש לעדכן לפי טבלת הגרסאות בעלון FG-IR-26-290 ולהגביל גישה לממשקי הניהול.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Fortinet"
+   ],
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityOnline",
+   "source_url": "https://securityonline.info/cve-2026-147577-fortinet-fortimanager-rce-exploited/",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "Cisco: פגיעות הזרקת קוד קריטית במנוע האנטי ספאם של Secure Email Gateway מנוצלת בפועל",
+   "body": "Cisco פרסמה ב-9 בדצמבר עלון על CVE-2026-131530 ומסרה שצוות ה-PSIRT שלה זיהה ניצול פעיל בדצמבר, ו-CISA הוסיפה את הפגיעות ל-KEV באותו יום. לפי הדיווחים הניצול מאפשר השגת הרשאות root במערכת. ארגונים שמשתמשים ב-Secure Email Gateway צריכים לעדכן את מנוע Anti-Spam לגרסה 3.13.3-118 ומעלה ולבדוק סימני פריצה בשערי הדואר.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Cisco"
+   ],
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Rescana",
+   "source_url": "https://rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i4",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה ל-KEV שש פגיעויות מנוצלות, כולל WhatsApp, ליבת Linux ושני מוצרי F5",
+   "body": "ב-9 בדצמבר הוסיפה CISA לקטלוג את CVE-2026-23871 ב-WhatsApp, את CVE-2026-52910 בליבת Linux, את CVE-2026-131530 ב-Cisco Secure Email Gateway, את CVE-2026-142748 ב-.NET Framework, את CVE-2026-144435 ב-F5 AI Guardrails ו-Red Team ואת CVE-2026-145717 ב-F5 BIG-IP APM. מומלץ לבדוק חשיפה לכל השש, ובמיוחד למערכות BIG-IP APM שחשופות לאינטרנט.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Meta",
+    "Linux",
+    "Cisco",
+    "Microsoft",
+    "F5"
+   ],
+   "cves": [
+    "CVE-2026-23871",
+    "CVE-2026-52910",
+    "CVE-2026-131530",
+    "CVE-2026-142748",
+    "CVE-2026-144435",
+    "CVE-2026-145717"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "Hargreaves Lansdown, פלטפורמת ההשקעות הגדולה בבריטניה, אישרה שגורם לא מורשה השיג מידע של לקוחות",
+   "body": "החברה הודיעה שחקירה עם שותפי סייבר חיצוניים אישרה גישה לא מורשית למידע של חלק מהלקוחות, ולפי הדיווחים נחשפו שמות, תאריכי לידה, מספרי ביטוח לאומי ויתרות חשבון. החברה מסרה שכספי הלקוחות וההשקעות בטוחים ושלא נמצאה עדות לגניבת פרטי חשבון בנק, מסמכי זהות או סיסמאות. דיווחים לא מאומתים טוענים שהחדירה עברה דרך הצ'טבוט ומערכות ה-AI של החברה. גופי השקעה צריכים לבחון את האבטחה של צ'טבוטים שמחוברים למידע לקוחות ולהזהיר לקוחות מפני פישינג.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "ITV News",
+   "source_url": "https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Fortra מאשרת: השיבוש ב-Cobalt Strike היה מתקפת סייבר עם רכיב בסיוע AI, וכל מפתחות הרישוי הוחלפו",
+   "body": "Fortra זיהתה את האירוע ב-30 בנובמבר, השעתה שירותים חיצוניים של Cobalt Strike, Brand Protection ו-Cloud Email Protection וביטלה את כל מפתחות הרישוי. כעת החברה מפיצה מפתחות חדשים לגרסה 4.13.1, ולדבריה אין עדות לפגיעה במידע לקוחות או בחבילות ההורדה. החברה לא פירטה כיצד חדרו התוקפים ומה היה תפקיד ה-AI. צוותי Red Team שמשתמשים במוצר צריכים לעבור לגרסה 4.13.1 ולוודא שהם מורידים אותה רק מהשרת הרשמי.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Fortra"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Dark Reading",
+   "source_url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "Munich Re מחזירה בהדרגה את השירותים המקוונים אחרי מתקפות סייבר שהשביתו מערכות ב-ERGO וב-MEAG",
+   "body": "קבוצת ביטוח המשנה זיהתה מתקפות על כמה מחברות הקבוצה והורידה מהאוויר את כל המערכות החשופות לאינטרנט בעולם, כולל ERGO וחברת ניהול הנכסים MEAG. החברה החלה באתחול מבוקר לפי סדר עדיפות עסקי ומסרה שעשוי לעבור זמן רב עד שכל המערכות יחזרו לפעול. לא פורסם מי עומד מאחורי המתקפה ואיזה מידע נפגע. Munich Re מספקת שירותים לחברות ביטוח גדולות בישראל, ולכן מבטחים צריכים לבחון תלות תפעולית בה.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Munich Re",
+   "source_url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "UNHCR: פריצה למערכת המידע הרפואי לפליטים עשויה לחשוף מידע של כ-660 אלף בני אדם ב-11 מדינות",
+   "body": "סוכנות הפליטים של האו״ם מסרה שמערכת iRHIS נפרצה דרך פגיעות, ושבין הנפגעים האפשריים כ-140 אלף שהמידע עליהם כולל מידע רפואי רגיש. לפי הדיווחים המערכת הורדה מהאוויר והפגיעות תוקנה, אבל לא נמסר מתי התרחשה המתקפה ומי עומד מאחוריה. המקרה מדגיש את הצורך להחיל בקרות חזקות על מערכות שמחזיקות מידע רפואי של אוכלוסיות פגיעות.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "published": ""
+  },
+  {
+   "id": "i9",
+   "section": "איומים",
+   "title": "TURNTAG: נוזקת ICS חדשה משנה הגדרות התראה ובטיחות בבקרי Rockwell שחשופים לאינטרנט",
+   "body": "Dragos מייחסת את הנוזקה, העשירית שידועה שנבנתה במיוחד למערכות בקרה תעשייתיות, לקבוצה שהיא מכנה STRUVITE. הנוזקה פועלת ללא ניצול פגיעות וללא סיסמאות, מתחברת לבקרים חשופים ודורסת רשימת תגיות מוגדרת מראש, ולפי הדיווחים הופעלה נגד כ-300 בקרי CompactLogix באתרי מים, נפט וגז וייצור. מפעלים צריכים להוציא בקרים מחשיפה ישירה לאינטרנט, להפעיל CIP Security ולהפריד את רשת ה-OT.",
+   "severity": "גבוה",
+   "sectors": [
+    "industry",
+    "energy",
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Rockwell Automation"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i10",
+   "section": "איומים",
+   "title": "Check Point חושפת את Caspian Raven: קבוצת ריגול שתקפה 36 ארגוני אנרגיה, ביטחון, ממשל ותעופה",
+   "body": "לפי Check Point Research, הקבוצה פעלה מאפריל עד נובמבר 2026 בעיקר בקזחסטן ובאוזבקיסטן וגם בארמניה, אזרבייג'ן, גאורגיה וטורקיה, ונקשרת ל-TAG-110 שנחשד כגורם רוסי. הקבוצה משתמשת ב-Password spraying נגד FortiGate, SSL VPN ו-Outlook Web Access, בפישינג ממוקד ובניצול התקני קצה, ומטרתה העיקרית היא איסוף דואר מ-Exchange. ארגונים צריכים לאכוף MFA על VPN ו-OWA ולנטר ניסיונות התחברות כושלים בהיקף רחב.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "Fortinet",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Check Point Research",
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "מפלגת הלייבור הבריטית הורידה מערכות מהאוויר בעקבות אירוע סייבר ודיווחה ל-NCSC ול-ICO",
+   "body": "לפי הדיווחים נפגעו כמה מכלי הקמפיין הדיגיטליים של המפלגה, כולל כלי שמכיל פרטי קשר של חברים ותומכים. המפלגה טרם מסרה אם מידע אישי נחשף. האירוע מצטרף למתקפה על משרד העבודה והפנסיות DWP ולפריצה ל-Hargreaves Lansdown, ושר הביטחון דן ג'רוויס תיאר את רצף האירועים כחשבון נפש לאומי בתחום הסייבר.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Yahoo News UK",
+   "source_url": "https://uk.news.yahoo.com/labour-hit-cyber-incident-affecting-230122509.html",
+   "published": ""
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: קבוצה שנייה, Cabal, טוענת לגניבת מידע מ-Nestlé, והחברה עדיין לא אישרה פריצה",
+   "body": "אחרי קבוצת Emperador שדרשה כופר של 80 מיליון דולר, גם קבוצת Cabal פרסמה ברשת האפלה כ-987 אלף רשומות של מבנה תיקיות שלטענתה נלקחו מ-Nestlé. מדובר בטענות של התוקפים שלא אומתו באופן עצמאי. Nestlé מסרה שהיא חוקרת ושלא זוהתה פגיעה בפעילות. ספקים ולקוחות של החברה צריכים להיערך לפישינג שמנצל את האירוע.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "industry"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "heise online",
+   "source_url": "https://www.heise.de/en/news/Attack-on-Nestle-Two-ransomware-gangs-claim-data-theft-11553406.html",
+   "published": ""
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "עדכון רכב: LG Energy Solution מדווחת על חידוש ייצור באתרים נוספים, והמספרים בדיווחים אינם אחידים",
+   "body": "לפי CarScoops ספקית הסוללות של GM, Tesla ו-Hyundai השלימה בדיקות וחידשה ייצור בעשרה אתרים, בעוד שדיווחים אחרים מדברים על שבעה מתוך 15 מתקנים. החברה לא פרסמה לוח זמנים לחזרה מלאה לייצור. יצרני רכב ושרשרת האספקה צריכים לעקוב אחר השפעה אפשרית על אספקת סוללות בשבועות הקרובים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive",
+    "industry",
+    "energy"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CarScoops",
+   "source_url": "https://carscoops.com/2339440/lg-cyberattack-shuts-down-battery-factories",
+   "published": ""
+  },
+  {
+   "id": "i14",
+   "section": "זמינות ושירותי ענן",
+   "title": "Outlook.com: תקלה חלקית בשליחת דואר עם הודעות NDR, ללא סימן למתקפת סייבר",
+   "body": "Microsoft אישרה פגיעה בשירות Outlook שבה משתמשים לא הצליחו לשלוח דואר וקיבלו הודעות החזרה. לפי הדיווחים מדובר בתקלה חלקית שהיקפה קטן בהרבה מהשבתת נובמבר. Microsoft לא פרסמה סיבה סופית ומסרה שהיא מנתחת נתוני טלמטריה, ולא נמסר שמדובר במתקפת סייבר. לא נמצאו דיווחים על השבתה רחבה של Azure, AWS, Google Cloud, Cloudflare או Okta ב-24 השעות האחרונות.",
+   "severity": "מידע",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Wisevoter",
+   "source_url": "https://wisevoter.com/world/2026/12/09/microsoft-outlook-degraded-service-outage",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i15",
+   "section": "פגיעויות",
+   "title": "Ivanti ו-Citrix פרסמו עדכוני אבטחה, ללא עדות לניצול של אף אחת מהפגיעויות",
+   "body": "Ivanti תיקנה 13 פגיעויות במוצריה ומסרה שאין עדות לניצול באף אחת מהן. לפי הדיווח, אף אחת מ-19 הבעיות שתוקנו בסבב של Ivanti ו-Citrix לא אושרה כמנוצלת. ארגונים שמפעילים מוצרי Ivanti ו-NetScaler צריכים לתעדף את העדכונים במסגרת חלון התחזוקה הקרוב.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Ivanti",
+    "Citrix"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "TechBytes",
+   "source_url": "https://techbytes.app/posts/citrix-ivanti-patch-critical-and-high-severity-vulnerabilities/",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i16",
+   "section": "פגיעויות",
+   "title": "Palo Alto Networks פרסמה את עדכון Chromium החודשי ל-Prisma Browser",
+   "body": "העלון PAN-SA-2026-0016 מרכז תיקונים של Chromium לדפדפן הארגוני Prisma Browser. לא נמצא בדצמבר עלון קריטי חדש ל-PAN-OS. ארגונים שמשתמשים ב-Prisma Browser צריכים לוודא שהעדכון נפרס לכל המשתמשים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Palo Alto Networks",
+   "source_url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": ""
+  },
+  {
+   "id": "i17",
+   "section": "ישראל",
+   "title": "Kora Security הישראלית יצאה מהסטלת' עם גיוס Seed של 20 מיליון דולר בהובלת Team8 ו-Striker",
+   "body": "החברה מתל אביב, שהוקמה ב-2026 על ידי יוצאי תלפיות ו-8200, בונה ומפעילה כלי אבטחה מבוססי AI לצוותי אבטחה בארגונים. בין המשקיעים הפרטיים נמנים Nikesh Arora מ-Palo Alto Networks, אסף רפפורט מ-Wiz ואודי מוקדי מ-CyberArk. הידיעה פורסמה ב-7 בדצמבר.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist Tech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/rj2ejmng7l",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i18",
+   "section": "ישראל",
+   "title": "QIZ Security הישראלית גייסה 19 מיליון דולר בסבב A בהובלת Team8 לניהול הצפנה לקראת המעבר לפוסט קוונטי",
+   "body": "התוכנה של החברה ממפה נכסים קריפטוגרפיים בארגון, מזהה מי אחראי עליהם ומתעדפת שדרוג לתקנים פוסט קוונטיים. הגיוס מביא את סך ההשקעות בחברה ל-36 מיליון דולר, ומגיע ימים אחרי הנחיית NSA והקריאה של מערך הסייבר להאיץ את ההיערכות להצפנה פוסט קוונטית. הידיעה פורסמה ב-7 בדצמבר.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "The Quantum Insider",
+   "source_url": "https://thequantuminsider.com/2026/12/07/qiz-security-raises-19-million-in-team8-led-series-a/",
+   "published": "2026-12-07"
+  }
+ ],
+ "tasks": [
+  "להתקין את עדכון .NET Framework של דצמבר על כל שרתי IIS עם ASP.NET, לאתחל ולחפש Web shells בתיקיות האתר.",
+  "לאתר מופעי FortiManager ו-FortiAnalyzer, לעדכן לפי עלון FG-IR-26-290, לחסום גישה לממשקי ניהול מהאינטרנט ולבדוק את הקובץ /tmp/a_auth_keys.bak.",
+  "לעדכן את מנוע Anti-Spam ב-Cisco Secure Email Gateway לגרסה 3.13.3-118 ומעלה ולבדוק לוגים של שער הדואר.",
+  "לוודא שהיום הושלמה המיטיגציה הזמנית של Microsoft לפגיעת Exchange OWA CVE-2026-145693.",
+  "לבחון ספקים קריטיים שנפגעו השבוע, כולל Munich Re ו-Fortra, ולעדכן את מרשם סיכוני הספקים.",
+  "למפות בקרי PLC ו-HMI חשופים לאינטרנט בלקוחות התעשייה והלוגיסטיקה ולהעביר אותם מאחורי VPN או חומת אש."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-10",
+   "title": "מועד CISA לסוכנויות פדרליות לטיפול בפגיעות Exchange CVE-2026-145693",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "פקיעת ההארכה של חוק Cybersecurity Information Sharing Act of 2015 בארצות הברית",
+   "source_url": "https://www.govexec.com/technology/2026/11/companies-warn-cyber-threat-sharing-new-legal-protections/416989/"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "מועד CISA לתיקון NemesIIS CVE-2026-142748",
+   "source_url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "מועד CISA לתיקון פגיעות WhatsApp CVE-2026-23871",
+   "source_url": "https://wisevoter.com/world/us/2026/12/09/cisa-adds-six-exploited-vulnerabilities-kev"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-10T04:37:21Z"
+}
