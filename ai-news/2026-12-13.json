@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-13",
+ "window": "מיום חמישי בבוקר",
+ "headline": {
+  "title": "Microsoft מפרסמת עדכון חירום לפגיעות IIS מנוצלת, ו-Palo Alto מזהירה מניצול פגיעות SAML ב-PAN-OS",
+  "body": "Microsoft שחררה עדכון מחוץ למחזור ל-CVE-2026-105519 ב-IIS, ו-CISA קבעה מועד תיקון ל-13 בדצמבר, בזמן שגל הניצול של NemesIIS כבר פגע ביותר מ-2,000 ארגונים. במקביל Palo Alto Networks מאשרת ניצול של CVE-2026-0342 בחומות אש עם אימות SAML. ארגונים עם שרתי IIS וחומות PAN-OS צריכים לעדכן כבר היום.",
+  "source_name": "CyberScoop",
+  "source_url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/"
+ },
+ "summary": [
+  "Microsoft פרסמה עדכון חירום לפגיעות IIS מנוצלת, וגל הניצול של NemesIIS פגע ביותר מ-2,200 שרתים.",
+  "Palo Alto Networks מאשרת ניצול של פגיעות SAML ב-PAN-OS שעלולה להשבית חומות אש.",
+  "HashiCorp השעתה את HCP Terraform אחרי גישה לא מורשית שהשפיעה על חלק מהלקוחות.",
+  "Changi, Nestlé, Avant ופורטל הגיוס של ה-FBI דיווחו על דליפות מידע משמעותיות.",
+  "לפי NBC News, יריב זר חדר לשתי רשתות פנימיות של US Cyber Command.",
+  "בענף הלוגיסטיקה DHL ו-Australia Post דיווחו על אירועי גישה לא מורשית."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "Microsoft מפרסמת עדכון חירום מחוץ למחזור לפגיעות IIS מנוצלת CVE-2026-105519, שני ימים אחרי Patch Tuesday",
+   "body": "Microsoft שחררה ב-10 בדצמבר עדכון Windows מחוץ למחזור לפגיעות קריטית ב-IIS שמסומנת כמנוצלת, ו-CISA הוסיפה אותה ל-KEV עם מועד יעד ב-13 בדצמבר. הפגיעות מאפשרת לתוקף לא מאומת לעקוף הגבלות גישה ביישומים שמשתמשים ב-ASP.NET Forms authentication, ובתצורות מסוימות לחשוף מידע, להשבית שירות או להגיע להרצת קוד. זו פגיעות נפרדת מ-NemesIIS ולכן יש להתקין את שני העדכונים ולאתחל את השרתים, ובמקום שאי אפשר לעדכן מיד להחיל את כלל ה-WAF הזמני שפרסמה Microsoft.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "CyberScoop",
+   "source_url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "Palo Alto Networks: פגיעות באימות SAML ב-PAN-OS מנוצלת בפועל, ו-CISA הוסיפה אותה ל-KEV",
+   "body": "הפגיעות CVE-2026-0342 מאפשרת לתוקף לא מאומת לשלוח תגובת SAML מעוצבת ולגרום להשבתה של חומת האש או לבקשות לכתובות פנימיות, והיא משפיעה על PA-Series, VM-Series ו-Panorama עם פרופיל אימות SAML פעיל. CISA קבעה לסוכנויות הפדרליות מועד תיקון עד 24 בדצמבר. יש לשדרג לגרסאות המתוקנות, ועד אז לעבור לפרופיל אימות שאינו SAML, להגביל גישה לממשק הניהול ול-Captive Portal ולעקוב אחרי אתחולים לא צפויים של ההתקנים.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "עדכון NemesIIS: יותר מ-2,200 שרתי IIS ביותר מ-2,000 ארגונים נפגעו בגל ניצול המוני",
+   "body": "לפי SecurityWeek, חברות כמו Huntress, watchTowr, CrowdStrike ו-Rapid7 מדווחות על ניצול רחב של CVE-2026-142748, ולאחר החדירה נצפו כורי מטבעות, כלי הסלמת הרשאות, גניבת סיסמאות ו-Web shells. התוקפים מנסים גם לגנוב מפתחות machine key של ASP.NET. נדרשים גם עדכון .NET Framework וגם עדכון Windows של דצמבר שמתקן את IIS2Bleed, ובשרתים עם סימני ניצול יש להחליף את מפתחות ה-machine key לאחר העדכון והאתחול.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "נמל התעופה Changi בסינגפור: נתוני הזמנות ופרטי דרכון של כ-1.7 מיליון נוסעים נגנבו",
+   "body": "Changi Airport Group הודיעה ב-10 בדצמבר שגורם לא מורשה חדר לאחת מסביבות הענן שלה שמארחת מערכות תמיכה, ונגנבו נתוני הזמנות טיסה כולל פרטי דרכון. החדירה זוהתה ב-6 בדצמבר, ולפי החברה מערכות התעופה הקריטיות לא נפגעו ולא נחשפו פרטי כרטיסי אשראי או בנק. ארגונים שעובדיהם טסים דרך סינגפור צריכים להזהיר אותם מפני פישינג והתחזות לחברות תעופה ולגורמי ממשל.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Star",
+   "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/changi-airport-group-probing-cyberattack-passport-information-of-17-million-passengers-exposed",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i5",
+   "section": "איומים",
+   "title": "NBC News: יריב זר חדר לשתי רשתות פנימיות של US Cyber Command, והפנטגון בודד את סביבות פיתוח התוכנה",
+   "body": "לפי הדיווח, הפנטגון מסר שמשימות קריטיות ורשתות מסווגות לא נפגעו, ולא נמסר מי עומד מאחורי החדירה. בנפרד דווח שמשרד ההגנה האמריקאי הורה ב-4 בדצמבר לנתק ולבודד את פעילות פיתוח התוכנה שלו אחרי שספק תוכנה מסחרי דיווח על שינויים לא מורשים בקוד המקור שלו, ולא ברור אם שני האירועים קשורים. האירוע מחזק את הצורך לנטר שינויים בקוד של ספקים ולהקשיח סביבות CI/CD.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Insurance Business",
+   "source_url": "https://www.insurancebusinessmag.com/us/news/breaking-news/foreign-hackers-breach-two-us-cyber-command-networks--pentagon-isolates-software-600708.aspx",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "עדכון HashiCorp: שירות HCP Terraform הושעה אחרי גישה לא מורשית, וחלק מהלקוחות הושפעו",
+   "body": "HashiCorp השעתה את HCP Terraform (לשעבר Terraform Cloud) כצעד בלימה אחרי שזיהתה גישה לא מורשית בסביבה, ואישרה שקבוצה קטנה של לקוחות הושפעה וקיבלה הודעה ישירה. החברה לא פרסמה מתי החלה החדירה והאם נגשו למידע לקוחות, והמוצרים בהתקנה עצמית אינם מושפעים לפי הדיווחים. מאחר שהשירות מחזיק קובצי state, משתנים, אישורי גישה לספקי ענן וטוקנים, לקוחות צריכים להחליף טוקנים ואישורי ענן, לבדוק לוגים של ספקי הענן ולהשהות עדכונים אוטומטיים של providers.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "HashiCorp"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: Nestlé מאשרת שתוקפים ניגשו למידע של עובדים, צרכנים ושותפים, וקבוצת Emperador דורשת 80 מיליון דולר",
+   "body": "Nestlé אישרה ב-10 בדצמבר גישה לא מורשית לחלק ממידע החברה, כולל מידע על עובדים ומידע של צרכנים ושותפים עסקיים, ומסרה שהיא מדווחת לרשויות ולנפגעים. קבוצת Emperador טוענת לגניבת 51 GB ונתנה מועד עד 26 בדצמבר, וקבוצת The Cabal פרסמה ארכיון שלטענתה כולל רשומות Entra ID, אך Nestlé לא אישרה את טענות הקבוצות ואת דרישת הכופר. ספקים ושותפים של החברה צריכים להיערך לניסיונות פישינג והונאות תשלום.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "industry",
+    "logistics"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "חברת האשראי Avant: דליפה דרך חשבון של ספק צד שלישי פגעה בכמעט 11 מיליון בני אדם",
+   "body": "Avant דיווחה לרשויות במדינת Oregon על 10,986,148 נפגעים, אחרי שתוקפים השתמשו בפרטי התחברות של ספק צד שלישי מאז 8 באפריל והגישה זוהתה רק ב-27 באוקטובר. המידע כולל מספרי SSN, תאריכי לידה, מסמכי זיהוי ופרטי חשבונות בנק, וקבוצת הסחיטה N0n טוענת לאחריות, טענה שהחברה לא אישרה. האירוע מדגיש את הצורך ב-MFA, בהרשאות מינימום ובניטור רציף של חשבונות ספקים בגופים פיננסיים.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "פריצה לפורטל הגיוס של ה-FBI חשפה מידע של לפחות 100 אלף בני אדם, כולל עובדי הבית הלבן ושופטים",
+   "body": "חבר הקונגרס Jamie Raskin מסר שהפריצה ל-FBIJobs.gov חשפה מידע אישי של עובדי הבית הלבן, שופטים פדרליים ועובדי קונגרס, ושלפי דיווח ה-FBI לקונגרס המספר צפוי לעלות. לדבריו התוקפים ניצלו פגיעות תוכנה שה-FBI ידע עליה ולא טיפל בה כראוי, וקבוצת ShinyHunters לקחה אחריות. פורטלי גיוס מחזיקים מידע רגיש של מועמדים ודורשים ניהול פגיעויות כמו כל מערכת ליבה.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Federal News Network",
+   "source_url": "https://federalnewsnetwork.com/cybersecurity/2026/12/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "DHL Group חוקרת גישה לא מורשית דרך שני חשבונות משתמש פנימיים",
+   "body": "DHL Group הודיעה שזיהתה גישה של צד שלישי דרך שני חשבונות פנימיים, ושהגישה נבלמה והחקירה נמשכת. לפי החברה מדובר בעיקר במידע ברגישות נמוכה, אך גם בכמות מוגבלת של מידע על לקוחות עסקיים ועובדים, והפעילות והשירותים לא נפגעו. DHL מזהירה לקוחות עסקיים מפני הודעות חשודות שמתייחסות לאירוע ומציינת שלעולם לא תבקש סיסמאות או פרטי אימות.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DHL Group",
+   "source_url": "https://group.dhl.com/en/media-relations/press-releases/2026/statement-regarding-an-unauthorized-third-party-data-access.html",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Australia Post: מידע של כ-5.3 מיליון לקוחות ועובדים נחשף בפריצה",
+   "body": "Australia Post דיווחה ב-8 בדצמבר, ארבעה ימים אחרי שזיהתה את הפריצה, שנחשפו שמות, כתובות דואר וכתובות דואל של כ-5 מיליון לקוחות ומידע של כ-335 אלף עובדים נוכחיים ולשעבר. החברה דיווחה ל-OAIC ומסרה שהאירוע נבלם. הידיעה מלפני חמישה ימים ונכללת בשל חשיבותה לענף הלוגיסטיקה והשילוח, ולקוחות שירותי משלוחים צריכים להיערך לגל פישינג בתקופת החגים.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת הכופרה Pear טוענת לתקיפת Longstead at The Corcoran Group, משרד תיווך נכסים בניו יורק",
+   "body": "Pear פרסמה ב-4 בדצמבר את Longstead באתר ההדלפות שלה ואיימה לפרסם את המידע אם החברה לא תיצור קשר. הטענה לא אומתה ואין הודעה מהחברה. הידיעה מלפני כשבוע ונכללת בשל היעדר אירועים חדשים בענף הנדלן, ומשרדי תיווך וניהול נכסים צריכים לבדוק גישה מרחוק, תיבות דואר ושמירת מסמכי לקוחות.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/pear-ransomware-targets-longstead-at-the-corcoran-group/",
+   "published": "2026-12-07"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "מפעילת אתרי ההיכרויות E Dating for Free מדווחת על דליפה של כ-3.8 מיליון משתמשים",
+   "body": "החברה שמפעילה את ChristianDatingForFree.com דיווחה שתוקף העתיק שמות משתמש, כתובות דואל, פרטי פרופיל וחלק מהסיסמאות בין 31 באוקטובר ל-7 בנובמבר. לפי ההודעה נוטרלו כל הסיסמאות והמשתמשים התבקשו לאפס אותן, והחברה הסירה דפי התחברות ישנים. ארגונים צריכים לצפות לניסיונות credential stuffing מול חשבונות עובדים שהשתמשו באותן סיסמאות.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "California Attorney General",
+   "source_url": "https://oag.ca.gov/system/files/ChristianDatingForFreeNoticeofDataBreach.pdf",
+   "published": ""
+  },
+  {
+   "id": "i14",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "מחקר: כשלי בקרת גישה במערכות דרכונים וויזות בשש מדינות חשפו מיליוני בקשות, כולל של בכירים",
+   "body": "החוקר Eaton Zveare הציג ב-Black Hat Europe כשלי אימות ובקרת גישה בסיסיים במערכות דרכונים, ויזות והגירה ב-Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji ו-Ghana, שחשפו מיליוני בקשות ואפשרו גם לאשר, לדחות או לבטל ויזות. לפי החוקר כל הפגיעויות תוקנו והמערכות אובטחו או הורדו. מנהלים ונוסעים עסקיים שהגישו בקשות במערכות אלה צריכים להיות ערניים לפישינג ולבקשות תשלום לא צפויות.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Dark Reading",
+   "source_url": "https://darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "Databricks: חבילות npm לגיטימיות שנחטפו אחראיות ליותר מ-99% מהורדות הקוד הזדוני ב-2026",
+   "body": "Databricks ניתחה כ-5,400 חבילות npm זדוניות שפורסמו בין דצמבר 2025 לאוקטובר 2026 ומצאה שעיקר החשיפה נבע מהשתלטות על חבילות לגיטימיות ולא מחבילות מתחזות. המשמעות היא שגם תלויות מוכרות ואמינות עלולות להפוך לערוץ תקיפה. צוותי פיתוח צריכים לנעול גרסאות בקובצי lock, להשהות עדכונים אוטומטיים, לאכוף MFA לחשבונות המפרסמים ולנטר שינויים בתלויות.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "npm"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Databricks",
+   "source_url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026",
+   "published": ""
+  },
+  {
+   "id": "i16",
+   "section": "ישראל",
+   "title": "כלכליסט: Salesforce במגעים לרכישת Noma Security הישראלית תמורת עד 1.7 מיליארד דולר",
+   "body": "Noma, שנוסדה ב-2023 על ידי Niv Braun ו-Alon Tron, מאתרת מערכות AI וסוכנים בסביבה הארגונית, מזהה חשיפות ומזהה איומים בזמן אמת, כולל סוכנים שפועלים ללא בקרות מתאימות. לפי הדיווח לא נחתם הסכם ושתי החברות לא הגיבו. העסקה מצטרפת למגמת רכישות של חברות אבטחת AI ישראליות ומעידה על העדיפות שהשוק נותן לממשל סוכני AI.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [
+    "Salesforce"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist Tech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i17",
+   "section": "ישראל",
+   "title": "YL Ventures: חברות סייבר ישראליות גייסו 5.1 מיליארד דולר ב-96 סבבים ב-2026, עם פחות עסקאות ויותר ריכוזיות",
+   "body": "לפי הדוח השנתי של YL Ventures, היקף הגיוסים השתווה בערך לכל שנת 2025 אך מספר הסבבים ירד, וחמש חברות סייבר ישראליות הפכו ליוניקורנים השנה. לפי כלכליסט נרשמו 28 רכישות לעומת 22 בשנה הקודמת, ומשקיעים התמקדו במיוחד בחברות לאבטחת מערכות AI. עבור חממות וקרנות הון סיכון המשמעות היא תחרות גבוהה יותר על עסקאות בשלב מוקדם והקפדה על בדיקות נאותות טכנולוגיות.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "capital",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist Tech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/b1cbidsxmx",
+   "published": ""
+  },
+  {
+   "id": "i18",
+   "section": "רגולציה בישראל",
+   "title": "מרכזי נתונים בישראל עדיין מחוץ לרשימת התשתיות הקריטיות שמוגנות ישירות על ידי מערך הסייבר",
+   "body": "לפי ynet, בשונה מבריטניה שהגדירה מרכזי נתונים כתשתית לאומית קריטית ב-2024, בישראל הם אינם תחת הגנה ישירה של מערך הסייבר הלאומי, והמערך מכיר בפער. הצעת חוק הגנת הסייבר שעברה קריאה ראשונה צפויה לסווג מרכזי נתונים עם הכנסה שנתית של לפחות 40 מיליון שקל, והמערך בוחן הכרזה על הגדולים שבהם כתשתית קריטית. ארגונים שמארחים מערכות ליבה במרכזי נתונים מקומיים צריכים לדרוש מהספקים ראיות לבקרות סייבר ולתוכניות המשכיות עסקית.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "realestate",
+    "energy",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ynetnews",
+   "source_url": "https://www.ynetnews.com/tech-and-digital/article/syw0axuxqx",
+   "published": ""
+  },
+  {
+   "id": "i19",
+   "section": "זמינות ושירותי ענן",
+   "title": "Reddit: תקלה לאלפי משתמשים ביום שישי, ולא דווחה השבתה רחבה של Microsoft 365, Azure, AWS או Cloudflare",
+   "body": "ב-11 בדצמבר דיווחו יותר מ-2,000 משתמשים ב-Downdetector על תקלות ב-Reddit, בעיקר באפליקציה, בעוד שדף הסטטוס של החברה הציג פעילות תקינה. לא פורסמה סיבה רשמית ואין סימן לכך שמדובר במתקפת סייבר. בבדיקה לא נמצאו דיווחים על השבתה רחבה של שירותי הענן המרכזיים מאז יום חמישי.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "GV Wire",
+   "source_url": "https://gvwire.com/2026/12/11/reddit-down-for-thousands-of-users-friday-downdetector-reports/",
+   "published": "2026-12-11"
+  }
+ ],
+ "tasks": [
+  "להתקין בכל שרתי IIS גם את עדכון החירום ל-CVE-2026-105519 וגם את עדכון .NET Framework ל-NemesIIS, לאתחל, ולהחליף machine keys בשרתים עם סימני ניצול.",
+  "לשדרג PAN-OS בחומות אש ו-Panorama עם פרופיל SAML פעיל, ועד אז לעבור זמנית לאימות שאינו SAML ולהגביל גישה לממשקי הניהול.",
+  "ללקוחות HCP Terraform: להחליף טוקנים, משתנים רגישים ואישורי גישה לענן שנשמרו בשירות ולבדוק לוגים של ספקי הענן.",
+  "לסקור חשבונות גישה של ספקי צד שלישי למערכות ליבה, לאכוף MFA והרשאות מינימום ולהגדיר התראות על פעילות חריגה.",
+  "לנעול גרסאות של תלויות npm, להשהות עדכונים אוטומטיים ולנטר שינויים בתלויות בצנרת הפיתוח.",
+  "להזהיר עובדים, לקוחות וספקים מפני פישינג שמנצל את דליפות Changi, Nestlé ו-DHL."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-13",
+   "title": "מועד CISA לתיקון פגיעות IIS CVE-2026-105519",
+   "source_url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "מועד CISA לתיקון פגיעות WhatsApp CVE-2026-23871",
+   "source_url": "https://wisevoter.com/world/us/2026/12/09/cisa-adds-six-exploited-vulnerabilities-kev"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "מועד CISA לתיקון פגיעות PAN-OS CVE-2026-0342",
+   "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-13T04:38:59Z"
+}
