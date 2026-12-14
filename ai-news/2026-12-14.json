@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-14",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "GitHub מאשרת שהפריצה ממאי הייתה רחבה יותר: כ-4,300 מאגרים פנימיים הועתקו, כולל מידע של לקוחות Enterprise",
+  "body": "GitHub עדכנה שהתוקף העתיק כ-4,300 מאגרים פנימיים אחרי שגנב טוקן OAuth דרך תוסף VS Code זדוני, ושבחלקם היו פרטי קשר ופרטי חשבון של לקוחות Enterprise. במקביל, פגיעויות ב-Vite וב-JetBrains TeamCity מנוצלות בפועל ונכנסו ל-KEV, מה שמעמיד את שרשרת האספקה של פיתוח התוכנה במוקד השבוע.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+ },
+ "summary": [
+  "GitHub מאשרת שכ-4,300 מאגרים פנימיים הועתקו בפריצה ממאי ושחלקם הכילו מידע של לקוחות Enterprise.",
+  "פגיעויות קריטיות ב-Vite, ב-JetBrains TeamCity וב-FortiManager מנוצלות בפועל ונמצאות ב-KEV, ו-TeamViewer מתקנת שרשרת בציון 10.0.",
+  "משרד הפנים של צ'כיה ניתק את כל הרשת מהאינטרנט אחרי מתקפה, והנפקת מסמכים רשמיים נעצרה.",
+  "Ryanair מדווחת על חשיפת פרטי כ-500 אלף נוסעים בפריצה לספק התשלומים APEXX.",
+  "גל מתקפות על ספקי כרטיסי מתנה באירופה ועל קמעונאים באוסטרליה נמשך לקראת עונת החגים.",
+  "Cloudflare תפסיק את 1.1.1.1 בבלגיה ב-2 בינואר, ולא דווחה השבתה רחבה של שירותי ענן מרכזיים בסוף השבוע."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "GitHub מאשרת: התוקפים העתיקו כ-4,300 מאגרים פנימיים, וחלקם הכילו מידע של לקוחות Enterprise",
+   "body": "GitHub עדכנה שהפריצה ממאי 2026 כללה כ-4,300 מאגרים פנימיים ולא כ-3,800 כפי שדווח בתחילה, ושבחלקם היו שמות, פרטי קשר עסקיים ופרטי חשבון של לקוחות Enterprise. נקודת הכניסה הייתה גרסה זדונית של התוסף Nx Console ל-VS Code שגנבה טוקן OAuth של GitHub CLI מעובד, והתוקף הריץ workflows לא מורשים ב-11 מאגרים כדי לחלץ סודות. מומלץ לבדוק התראות מ-GitHub, להגביל תוספי IDE לרשימה מאושרת ולסבב טוקנים וסודות CI.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "GitHub",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "published": ""
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "פגיעות קריטית בשרת הפיתוח של Vite מנוצלת בפועל, ו-CISA הוסיפה אותה ל-KEV עם מועד תיקון היום",
+   "body": "CVE-2026-140097 בשרת הפיתוח של Vite, בציון CVSS 4.0 של 9.1, מאפשרת קריאת קבצים והרצת קוד מרחוק באמצעות בקשת HTTP ללא אימות. Unit 42 של Palo Alto Networks דיווחה על תקיפות נגד שרתי Vite חשופים שהתקינו את השתל Havoc, ו-CISA הוסיפה את הפגיעות ל-KEV ב-11 בדצמבר. יש לעדכן את Vite, לא לחשוף שרתי פיתוח לאינטרנט, ולהתייחס לשרת חשוף שלא עודכן כאל שרת פרוץ ולסבב את כל הסודות שהיו נגישים לו.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Vite",
+    "Palo Alto Networks"
+   ],
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "משרד הפנים של צ'כיה ניתק את כל הרשת שלו מהאינטרנט אחרי מתקפת סייבר אגרסיבית",
+   "body": "משרד הפנים הצ'כי זיהה ב-10 בדצמבר מתקפה שהוגדרה חריגה באגרסיביות שלה, וניתק את כל רשת המשרד מהאינטרנט. פורטל האזרח, פורטל המנהל הציבורי ואפליקציית הזהות הדיגיטלית eDoklady הושבתו, והנפקת תעודות זהות, דרכונים ורישיונות נהיגה נעצרה. זהות התוקפים והשיטה לא פורסמו, והמשרד לא אישר אם מדובר בכופרה. זו מתקפה שנייה בתוך פחות משבועיים על שירותים דיגיטליים של ממשלת צ'כיה.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "Ryanair: פריצה לספק התשלומים APEXX חשפה פרטים של כ-500 אלף נוסעים",
+   "body": "Ryanair הודיעה כי גורם לא מורשה ניגש למאגר המידע של ספק התשלומים APEXX בסביבות 3 בדצמבר, ונחשפו שמות, פרטי קשר ומספרי הזמנה של כ-500 אלף נוסעים, ללא פרטי תשלום. החברה השעתה את עיבוד התשלומים דרך APEXX והגבילה שינויים מקוונים בהזמנות שנפגעו. זו דוגמה נוספת לסיכון ספקי צד שלישי, ויש לצפות לגל פישינג שמנצל את מספרי ההזמנה.",
+   "severity": "גבוה",
+   "sectors": [
+    "automotive",
+    "finance"
+   ],
+   "vendors": [
+    "Ryanair",
+    "APEXX"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i5",
+   "section": "פגיעויות",
+   "title": "JetBrains TeamCity: פגיעות עקיפת אימות שמאפשרת התחזות לסוכן בנייה מנוצלת, ונכנסה ל-KEV",
+   "body": "CVE-2026-136858 בגרסאות ה-on-premises של TeamCity מאפשרת לתוקף ללא אימות להתחזות לסוכן בנייה קיים ולקבל את העבודות שלו, כולל סודות של צינור ה-CI. watchTowr זיהתה ניסיונות ניצול כיום אחרי הפרסום, ו-CISA הוסיפה את הפגיעות ל-KEV עם מועד תיקון ל-13 בדצמבר. התיקון זמין בגרסאות 2026.1.7, 2026.2.3 ו-2026.3, ו-TeamCity Cloud אינו מושפע.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "JetBrains"
+   ],
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "published": ""
+  },
+  {
+   "id": "i6",
+   "section": "פגיעויות",
+   "title": "עדכון Fortinet: CISA הוסיפה ל-KEV את פגיעות עקיפת האימות ב-FortiManager וב-FortiAnalyzer",
+   "body": "CVE-2026-147577 מאפשרת לתוקף מרוחק ללא הרשאות להריץ קוד או פקודות באמצעות בקשות HTTP או HTTPS לממשק הניהול, ו-Fortinet מאשרת ניצול בפועל. CISA הוסיפה את הפגיעות ל-KEV עם מועד תיקון שחלף ב-13 בדצמבר. ארגונים שמנהלים חומות Fortinet דרך FortiManager צריכים לוודא שהגרסה המתוקנת הותקנה, להגביל את ממשק הניהול לרשת ניהול פנימית ולבדוק סימני חדירה.",
+   "severity": "קריטי",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech",
+    "logistics",
+    "automotive",
+    "realestate"
+   ],
+   "vendors": [
+    "Fortinet"
+   ],
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks",
+   "published": ""
+  },
+  {
+   "id": "i7",
+   "section": "פגיעויות",
+   "title": "TeamViewer: שרשרת פגיעויות בציון CVSS 10.0 מאפשרת הרצת קוד מרחוק ללא התחברות",
+   "body": "CVE-2026-125690 היא שרשרת חולשות בלקוחות TeamViewer Remote, Tensor ו-ONE שמאפשרת לתוקף ללא אימות להריץ קוד, בתקיפה בעלת מורכבות נמוכה וללא אינטראקציה של המשתמש. התיקון נמצא בגרסה 15.84.7 ו-TeamViewer הוסיפה גם הגנה בצד השרת, ולפי החברה אין כרגע סימן לניצול. מומלץ לעדכן את כל הלקוחות בארגון, כולל אצל ספקי תמיכה מרחוק.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "TeamViewer"
+   ],
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+   "published": ""
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "EVE Online: תוקף השתמש בפרטי גישה פנימיים חשופים ואסף מידע על רוב חשבונות השחקנים",
+   "body": "המפתחת של EVE Online פרסמה ב-11 בדצמבר כי ב-5 בדצמבר נעשה שימוש בפרטי גישה פנימיים של שירות ההתחברות כדי לאסוף בהיקף רחב כתובות דוא״ל, שמות משתמש ושמות דמויות, ובחלק מהחשבונות גם שם מלא ותאריך לידה. סיסמאות ופרטי תשלום לא נחשפו, והחברה החליפה את פרטי הגישה ודיווחה לרשות הגנת המידע של איסלנד. המקרה ממחיש את הסיכון בסודות פנימיים חשופים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "EVE Online"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "EVE Online",
+   "source_url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת Everest טוענת לגניבת 1.5 מיליון קבצים מ-Markel Group, והחברה בודקת",
+   "body": "קבוצת הכופרה Everest טוענת שגנבה יותר מ-1.5 מיליון קבצים בנפח 784GB מקבוצת הביטוח וההשקעות Markel, כולל מסמכי PDF והודעות Outlook. הטענה לא אומתה, וחוקרים מעריכים שייתכן שהקבצים מקורם בתיבות דואר שנפרצו. Markel לא פרסמה הודעה רשמית בשלב זה.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Markel"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cybernews",
+   "source_url": "https://cybernews.com/security/markel-group-everest-data-breach-file-theft/",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "גל מתקפות על ספקי כרטיסי מתנה באירופה: Retain24 השוודית השעתה מכירות לכ-130 רשתות",
+   "body": "Retain24, ספקית כרטיסי מתנה שמשרתת כ-130 רשתות קמעונאות, השעתה מכירות אחרי שגורם לא מורשה ניגש למידע של כרטיסים, ורשתות כמו Clas Ohlson ו-Rusta עדיין אינן מוכרות כרטיסים. האירוע מצטרף למתקפה על Intersolve ההולנדית שהורידה את הפלטפורמה ב-2 בדצמבר ולאירוע אצל Runa הבריטית, לקראת עונת החגים. קמעונאים צריכים לבדוק את ספק כרטיסי המתנה שלהם ואת בקרות ההונאה שלו.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "finance"
+   ],
+   "vendors": [
+    "Retain24",
+    "Intersolve",
+    "Runa"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DutchNews",
+   "source_url": "https://www.dutchnews.nl/2026/12/gift-cards-taken-offline-after-hackers-target-payment-handler/",
+   "published": ""
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Bunnings מקבוצת Wesfarmers: גורם לא מורשה ניגש לכ-70 אלף רשומות של לקוחות וספקים",
+   "body": "Wesfarmers דיווחה לבורסה האוסטרלית שגורם לא מורשה ניגש לכ-70 אלף רשומות של לקוחות וספקים של Bunnings, הכוללות שמות, כתובות דוא״ל ומספרי טלפון. לפי החברה לא נחשפו סיסמאות, תאריכי לידה או פרטי כרטיסי אשראי, והאירוע זוהה ב-9 בדצמבר. זה עוד אירוע בגל המתקפות על קמעונאים באוסטרליה אחרי Woolworths.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Bunnings",
+    "Wesfarmers"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "iTnews",
+   "source_url": "https://itnews.com.au/news/bunnings-data-breach-impacts-70000-customers-and-suppliers-631034",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "מערכות דמי האבטלה של לפחות 17 מדינות בארה״ב הותקפו, ושבע מהן הורדו מהאוויר",
+   "body": "לפי דיווחים, מערכות ביטוח האבטלה של לפחות 17 מדינות בארה״ב נפגעו בגל מתקפות שהחל ב-4 בדצמבר, ומשרד העבודה מנהל חקירה פלילית. חלק מהמדינות דיווחו על שינויים חריגים בפרטי דוא״ל וחשבונות בנק של מבקשים ועל תביעות בשם נפטרים. מערכות שמאפשרות שינוי פרטי בנק מקוון צריכות אימות נוסף ובקרות הונאה.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "CGI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Spectrum News",
+   "source_url": "https://spectrumnews1.com/wi/milwaukee/news/2026/12/10/cyberattacks-unemployment-claims-government-paychecks-",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Principal Financial: הוגשה תביעה ייצוגית, ועסקאות בחשבונות הפנסיה עדיין לא שוחזרו במלואן",
+   "body": "לפי The Record, המתקפה על Principal התגלתה ב-2 בדצמבר ואילצה את החברה להוריד מערכות ליבה, ולקוחות הגישו תביעה ייצוגית. החברה מסרה שלא נמצאה פגיעה במידע או בחשבונות לקוחות, אך לא פרסמה מועד לשחזור מלא ולא פירטה את אופי המתקפה. גופי השקעות צריכים לוודא שתוכנית ההמשכיות כוללת ערוץ שירות חלופי ללקוחות.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Principal Financial Group"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "published": ""
+  },
+  {
+   "id": "i14",
+   "section": "פגיעויות",
+   "title": "Ledger: הטיה ברכיב יצירת ערכים אקראיים ב-SDK פגעה בחתימות Taproot ובשמונה אפליקציות נוספות",
+   "body": "Ledger השלימה ב-11 בדצמבר את החקירה ומצאה שהבעיה משפיעה על אפליקציית Bitcoin בגרסאות שלפני 2.6.0 ועל שמונה אפליקציות נוספות, ביניהן Kaspa, Qtum ו-Decred. החברה ממליצה לעדכן ולהעביר כספים לחשבונות חדשים למי שחתם שוב ושוב באפליקציה מושפעת, כי חתימות קודמות נשארות על הבלוקצ׳יין. לפי Galaxy Research כ-52 אלף כתובות Taproot מחזיקות כ-1,211 BTC בסיכון.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Ledger"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Crypto Briefing",
+   "source_url": "https://cryptobriefing.com/ledger-patches-seven-apps-move-funds/",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "עדכון TURNTAG: Dragos מדווחת שיותר מ-100 תאגידי מים בארה״ב נפגעו, וחלקם עברו להפעלה ידנית",
+   "body": "Dragos מייחסת את נוזקת ה-ICS TURNTAG לקבוצה שהיא מכנה STRUVITE, שפועלת מאז מרץ 2026 נגד בקרים חשופים לאינטרנט. לפי הדיווח, אחד מתאגידי המים ירד מהאוויר, אחרים איבדו לחץ ועברו להפעלה ידנית, וחלקם פרסמו הנחיה להרתיח מים. הכלי אינו דורש פרטי גישה או ניצול פגיעות, ולכן יש לנתק בקרי Rockwell ו-OT מהאינטרנט ולנטר שינויים בתגיות.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "Rockwell",
+    "Dragos"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities",
+   "published": ""
+  },
+  {
+   "id": "i16",
+   "section": "איומים",
+   "title": "בריטניה: גורמי מדינה איראניים כמעט בוודאות עומדים מאחורי מתקפה על מערכות תעשייתיות של חברה בריטית",
+   "body": "שר הביטחון הבריטי Dan Jarvis אמר ב-9 בדצמבר שגורמי מדינה איראניים כמעט בוודאות ביצעו ביולי מתקפה על התקנים תעשייתיים ששיבשה פעילות של חברה בריטית שלא נחשפה, והכריז על השקעה של 2.5 מיליארד ליש״ט ביכולות סייבר התקפיות. הפריט מלפני חמישה ימים ונכלל בשל הרלוונטיות לאיום האיראני על תשתיות. ארגונים בישראל עם מערכות OT צריכים לוודא שאינן חשופות לאינטרנט.",
+   "severity": "בינוני",
+   "sectors": [
+    "industry",
+    "energy"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Al-Monitor",
+   "source_url": "https://www.al-monitor.com/originals/2026/12/britain-says-iran-highly-likely-behind-cyberattack-uk-company",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i17",
+   "section": "איומים",
+   "title": "NBC News: גל מתקפות על סוכנויות פדרליות בארה״ב בשלושת השבועות האחרונים מיוחס להאקרים מקושרים לסין",
+   "body": "לפי NBC News, שורת מתקפות על כמה סוכנויות פדרליות בשלושת השבועות האחרונים מיוחסת להאקרים מקושרים לסין, ומומחים מעריכים שהמתקפות יחריפו. הדיווח מצטרף לאזהרות קודמות על שימוש במסגרות תקיפה אוטונומיות מבוססות AI. מומלץ לקצר זמני תיקון לפגיעויות קצה ולהגביר ניטור על חשבונות שירות.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "NBC News",
+   "source_url": "https://www.nbcnews.com/politics/national-security/never-seen-cyberattacks-expected-get-worse-rcna614116",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i18",
+   "section": "איומים",
+   "title": "Stingrai: 10,977 פרסומים באתרי הדלפה של קבוצות כופרה מתחילת 2026, עלייה של 36.8 אחוז",
+   "body": "לפי ספירה של Stingrai, בין 1 בינואר ל-8 בדצמבר 2026 פורסמו באתרי ההדלפה 10,977 קורבנות, עלייה של 36.8 אחוז לעומת התקופה המקבילה ב-2025. הנתונים משקפים טענות של התוקפים ולא אירועים מאומתים. הקצב מחייב תרגול של תרחיש כופרה ושל ניהול סחיטה בלי הצפנה.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Stingrai",
+   "source_url": "https://www.stingrai.io/blog/ransomware-leak-site-statistics-2026",
+   "published": ""
+  },
+  {
+   "id": "i19",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare תפסיק את שירות ה-DNS הציבורי 1.1.1.1 בבלגיה ב-2 בינואר בעקבות צו בית משפט",
+   "body": "Cloudflare הודיעה ש-1.1.1.1 יפסיק לענות לבקשות מכתובות IP בבלגיה החל מ-2 בינואר 2027, בעקבות צו של בית משפט בבריסל שמחייב חסימת אתרים, עם קנס של 100 אלף אירו ליום. החברה ערערה על הצו, ושירותי Zero Trust ו-WARP לא יושפעו. זה אינו אירוע סייבר, אך ארגונים עם משרדים בבלגיה שמגדירים 1.1.1.1 כ-DNS צריכים להחליף שרת עד המועד.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cloudflare",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i20",
+   "section": "זמינות ושירותי ענן",
+   "title": "Microsoft מאשרת בעיות בשיחות Bluetooth אחרי עדכוני Windows של דצמבר, ולא דווחה השבתה רחבה של שירותי ענן",
+   "body": "Microsoft אישרה שעדכוני דצמבר גורמים לבעיות בשיחות דרך התקני Bluetooth, תקלה שעלולה להשפיע על שיחות Teams במחשבים ניידים. זו תקלת עדכון ולא מתקפת סייבר. בסוף השבוע לא נמצאו דיווחים על השבתה רחבה של Microsoft 365, Azure, AWS או Cloudflare, ודווח על תקלה בצפייה ב-Netflix ב-12 בדצמבר ללא פרסום סיבה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "published": ""
+  },
+  {
+   "id": "i21",
+   "section": "ישראל",
+   "title": "TheMarker: חשש מפריצת הצפנה בעזרת AI מזניק את הביקוש למטילי זהב",
+   "body": "לפי TheMarker, הדאגה מגל מתקפות בסיוע AI ומיכולת לשבור מנגנוני הגנה מובילה משקיעים לנכס פיזי כמו מטילי זהב. הכתבה משקפת את החשש בשוק ההון מהשפעת AI על אבטחת נכסים דיגיטליים. גופי השקעות צריכים לכלול בתוכנית העבודה מיפוי של הצפנה רגישה והיערכות למעבר להצפנה פוסט קוונטית.",
+   "severity": "מידע",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "TheMarker",
+   "source_url": "https://www.themarker.com/wallstreet/2026-12-13/ty-article/.premium/000001a2-6ef0-d313-adbb-6ff85d570000",
+   "published": "2026-12-13"
+  },
+  {
+   "id": "i22",
+   "section": "ישראל",
+   "title": "מערך הסייבר מאיץ את ההיערכות להצפנה פוסט קוונטית בתשתיות קריטיות",
+   "body": "לפי ynet, מערך הסייבר הלאומי מאיץ את היערכות ישראל לחשש שמידע רגיש שנאסף על ידי גורמים עוינים יפוענח בעתיד, וראש המערך יוסי קרדי מקיים הערכות מצב לבניית תוכנית פעולה מיידית לתשתיות קריטיות. הפריט מלפני כשבוע. ארגונים צריכים להתחיל במיפוי מערכות שמשתמשות ב-RSA ו-ECC ובבחינת ספקים.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "energy",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ynet",
+   "source_url": "https://www.ynet.co.il/digital/technews/article/s1scvjzxxg",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לסרוק את הרשת לשרתי פיתוח Vite חשופים, לעדכן, ולסבב סודות בכל שרת שהיה חשוף ולא מעודכן.",
+  "לוודא עדכון של TeamCity on-premises, FortiManager ו-FortiAnalyzer ושל כל לקוחות TeamViewer, כולל אצל ספקי תמיכה מרחוק.",
+  "להגדיר רשימת תוספי IDE מאושרים, להגביל הרשאות טוקנים של GitHub CLI ולבדוק אם הארגון קיבל הודעה מ-GitHub.",
+  "למפות ספקי תשלום וכרטיסי מתנה ולבקש מהם אישור על מצב האבטחה ועל נוהל דיווח אירועים.",
+  "לבדוק אם משרדים בבלגיה משתמשים ב-1.1.1.1 ולהחליף שרת DNS לפני 2 בינואר.",
+  "לוודא שבקרי OT ו-PLC אינם חשופים לאינטרנט ולנטר שינויי הגדרות והתראות."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-14",
+   "title": "מועד CISA לתיקון פגיעות Vite CVE-2026-140097",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "מועד CISA לתיקון פגיעות F5 AI Guardrails CVE-2026-144435",
+   "source_url": "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "מועד CISA לתיקון פגיעות PAN-OS CVE-2026-0342",
+   "source_url": "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Cloudflare מפסיקה את שירות 1.1.1.1 בבלגיה",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-14T04:37:30Z"
+}
