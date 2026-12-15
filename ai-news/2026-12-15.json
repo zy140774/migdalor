@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-15",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "מבצע בינלאומי שיבש את תשתית קבוצת הכופרה Akira, ובמקביל Microsoft סבלה משתי תקלות ענן ביממה",
+  "body": "Europol ו-Eurojust הודיעו שיותר מ-300 שרתים ודומיינים של Akira נתפסו או שובשו וחשוד נעצר ברומניה, אך אתר ההדלפה של הקבוצה עדיין פעיל. במקביל Microsoft דיווחה על תקלה ב-Azure Storage ועל שיבוש בשירותי Microsoft 365 באירופה, ולפי החברה לא מדובר במתקפת סייבר.",
+  "source_name": "Help Net Security",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+ },
+ "summary": [
+  "מבצע של 12 מדינות שיבש יותר מ-300 שרתים ודומיינים של Akira, אך הקבוצה עדיין פעילה.",
+  "Microsoft סבלה מתקלה ב-Azure Storage ומשיבוש ב-Teams, SharePoint ו-OneDrive באירופה, ללא מעורבות של מתקפה.",
+  "ניצול NemesIIS הוביל להשתלת Web shells ב-81 שרתים ממשלתיים בארה״ב, ויש להחליף machine keys גם אחרי התיקון.",
+  "Wizz Air, Flair Airlines ו-Barnes & Noble דיווחו על דליפות מידע לקוחות, ו-Huntington חוקרת טענת סחיטה.",
+  "האיחוד האירופי הטיל סנקציות על יחידת סייבר איראנית שפעלה בעיקר נגד מערכות בקרה בישראל ובארה״ב.",
+  "מזכר נשיאותי בארה״ב מחייב מלאי של מערכות IT ו-OT חשופות תוך 30 יום."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "איומים",
+   "title": "Europol ו-Eurojust: יותר מ-300 שרתים ודומיינים של קבוצת הכופרה Akira נתפסו או שובשו, וחשוד נעצר ברומניה",
+   "body": "במבצע של רשויות אכיפה מ-12 מדינות, שהוכרז ב-14 בדצמבר, הושבתה תשתית האירוח החסינה של Akira, נתפסו יותר מ-3 מיליון אירו ונעצר ברומניה חשוד שהפעיל את שירות האירוח. לפי Europol הקבוצה פגעה ביותר מ-12 אלף עסקים, אך אתר ההדלפה שלה עדיין פעיל. ארגונים צריכים להמשיך לנטר אינדיקטורים של Akira, במיוחד גישה דרך VPN ללא MFA.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "logistics",
+    "automotive",
+    "realestate",
+    "tech",
+    "industry"
+   ],
+   "vendors": [
+    "Akira"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Help Net Security",
+   "source_url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i2",
+   "section": "זמינות ושירותי ענן",
+   "title": "שתי תקלות Microsoft ב-24 שעות: Azure Storage קרס בכמה אזורים, ואחריו שיבוש ב-Teams, SharePoint ו-OneDrive באירופה",
+   "body": "Microsoft ייחסה את תקלת Azure Storage, שנמשכה כ-11 שעות בין 13 ל-14 בדצמבר, לתקלה ברכיב תוכנה בשרתי האחסון, וציינה שלא הייתה מעורבת מתקפת סייבר. ב-14 בדצמבר דווח על שיבוש נפרד בשירותי Microsoft 365, בעיקר באירופה, שקשור לשכבת הניתוב של Azure Front Door ב-West Europe, והתקלה טופלה. ארגונים צריכים לבדוק שתוכנית ההמשכיות כוללת ערוץ תקשורת חלופי ל-Teams ולדואר.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "tech",
+    "incubator",
+    "logistics",
+    "realestate",
+    "automotive"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "עדכון NemesIIS: תוקף דובר סינית השתיל Web shells ב-81 שרתים ממשלתיים בארה״ב בתוך פחות מ-13 שעות",
+   "body": "לפי דיווח של SecurityWeek המבוסס על Infrawatch, התוקף ניצל את CVE-2026-142748 ב-ASP.NET על .NET Framework יום אחרי פרסום התיקון, והשיג שליטה ברמת מערכת ב-31 שרתים. לפי הדיווח נעשה שימוש בתשתית תקיפה מבוססת סוכני AI, והייחוס לגורם מדינתי לא אושר. התקנת העדכון לא מחליפה מפתחות, ולכן יש להחליף machine keys ולסרוק שרתי IIS לאיתור Web shells.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "Wizz Air מאשרת גישה לא מורשית לחשבונות לקוחות וחשיפת כתובות דואר ו-Password hashes",
+   "body": "החברה גילתה ב-10 בדצמבר שגורם לא מורשה ניגש לכתובות הדואר של חשבונות לקוחות ולגיבובי הסיסמאות, ופרטי כרטיסי האשראי לא נפגעו. היקף החשבונות שנפגעו ודרך החדירה לא פורסמו, והחברה ממליצה ללקוחות להחליף סיסמה. ארגונים שעובדיהם טסים בחברה צריכים להזהיר מפני הודעות פישינג שמתחזות לחברות תעופה.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Wizz Air"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Ynetnews",
+   "source_url": "https://ynetnews.com/article/s1u00fg5xqg",
+   "published": "2026-12-12"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "Barnes & Noble מזהירה לקוחות מדליפה דרך ספק הביקורות Yotpo",
+   "body": "לפי ההודעה, ספק צד שלישי Yotpo דיווח על פריצה שחשפה שמות, כתובות דואר, פרטי הזמנות ולעיתים מספרי טלפון של לקוחות, ללא פרטי תשלום. החברה מזהירה מהודעות דואר ו-SMS מתחזות שמזכירות הזמנות אמיתיות. זהו תזכורת לבדוק אילו נתוני לקוחות עוברים לספקי SaaS שיווקיים ולצמצם אותם.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Barnes & Noble",
+    "Yotpo"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "DataBreaches.net",
+   "source_url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Huntington Bancshares חוקרת טענה של קבוצת האקרים לגניבת יותר מטרה-בייט של מידע",
+   "body": "קבוצת תוקפים שלחה לבכירי הבנק דואר שבו טענה שמיפתה את סביבת הארגון ושאבה יותר מטרה-בייט של מידע פיננסי ותאגידי, וטענה זו לא אומתה. הבנק אמר שהוא חוקר עם מומחים חיצוניים ואינו מודע להשפעה על הפעילות או על חשבונות לקוחות, ומניית החברה ירדה בכ-6.6 אחוז. גופים פיננסיים צריכים לוודא שקיים נוהל לטיפול בפניות סחיטה ישירות להנהלה.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Huntington"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "American Banker",
+   "source_url": "https://www.americanbanker.com/news/huntington-investigates-claim-that-hackers-breached-systems",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "הרשות הבריטית לאנרגיה אטומית UKAEA השביתה שירותי Microsoft אחרי אירוע סייבר",
+   "body": "UKAEA השביתה כצעד מניעה חלק משירותי Microsoft, כולל דואר ו-Teams, והשעתה חלק מהפעילות, ולפי הודעתה האירוע נבלם והחזרה לשגרה מתבצעת בשלבים. ה-NCSC הבריטי חוקר, ולא פורסם אם נגנב מידע או מי עומד מאחורי האירוע. האירוע ממחיש את התלות של ארגונים בשירותי Microsoft 365 ואת הצורך בערוץ תקשורת חלופי.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Al Jazeera",
+   "source_url": "https://aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+   "published": "2026-12-12"
+  },
+  {
+   "id": "i8",
+   "section": "ישראל",
+   "title": "האיחוד האירופי הטיל סנקציות על יחידת סייבר צבאית איראנית שפעלה בעיקר נגד ישראל וארה״ב",
+   "body": "הסנקציות הוטלו על היחידה ועל מפקדיה בעקבות המתקפות על מערכות קירור ברשתות סופרמרקטים באירופה. לפי טקסט האיחוד, היחידה ניהלה קמפיינים של חבלה במערכות בקרה תעשייתיות שכוונו בעיקר נגד ישראל וארה״ב. ארגונים בישראל עם מערכות OT ו-PLC חשופות צריכים לוודא שהן אינן נגישות מהאינטרנט ושסיסמאות ברירת מחדל הוחלפו.",
+   "severity": "גבוה",
+   "sectors": [
+    "industry",
+    "energy",
+    "retail",
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "AP via WOOD TV",
+   "source_url": "https://www.woodtv.com/news/ap-top-headlines/ap-eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i9",
+   "section": "רגולציה בעולם",
+   "title": "טראמפ הורה על סקירת סייבר פדרלית בעקבות מתקפות מבוססות AI על מדינות בארה״ב",
+   "body": "המזכר הנשיאותי מ-11 בדצמבר מחייב סוכנויות פדרליות להכין תוך 30 יום מלאי של מערכות IT ו-OT החשופות לאינטרנט, ולשקול ניתוק חלק מהן. בנוסף תיבחן התניית מענקים פדרליים למדינות באימוץ פרקטיקות סייבר בסיסיות. ספקים של גופי ממשל בארה״ב צריכים להיערך לדרישות אבטחה מחמירות יותר.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Cybersecurity Dive",
+   "source_url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
+   "published": "2026-12-12"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "RadNet מדווחת ל-SEC על שלושה אירועי סייבר בחודשים האחרונים, כולל בסביבת הענן של DeepHealth",
+   "body": "בדיווח 8-K תיארה חברת הדימות הרפואי אירוע אצל לקוח של DeepHealth באוקטובר, אירוע בשרת אינטגרציה של צד שלישי בנובמבר ואירוע בסביבת הענן של DeepHealth בדצמבר. בשני האירועים הראשונים זוהתה חשיפה אפשרית של מידע מטופלים, והחקירה של השלישי נמשכת. ארגונים בתחום הבריאות צריכים לבחון את שרתי האינטגרציה וחשבונות הענן של ספקי ה-AI שלהם.",
+   "severity": "גבוה",
+   "sectors": [
+    "health",
+    "tech"
+   ],
+   "vendors": [
+    "RadNet",
+    "DeepHealth"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000790526/000168316826009451/radnet_8k.htm",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Pick n Pay הורידה את אפליקציית הקניות asap! מהאוויר אחרי גישה למידע של לקוחות",
+   "body": "רשת הקמעונאות הדרום אפריקאית השביתה את האפליקציה והאתר אחרי שזוהתה גישה למידע אישי של 34 לקוחות. החברה תפנה ישירות ללקוחות ותדווח לרגולטור המידע. ההחלטה להשבית שירות מקוון בשל מספר קטן של נפגעים ממחישה גישה זהירה שכדאי לשלב בתוכנית התגובה לאירועים.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Pick n Pay"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "IOL",
+   "source_url": "https://iol.co.za/business/2026-12-14-pick-n-pay-takes-asap-offline-after-customer-data-breach/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Bunnings: החברה מאשרת דליפה נוספת שפגעה בלקוחות בניו זילנד דרך פלטפורמות ההזמנה המקוונות",
+   "body": "לפי הדיווח, הדליפה הנוספת חשפה שמות, כתובות, דואר, טלפונים ופרטי הזמנות, והיא קשורה לחקירת האירוע מהשבוע שעבר שבו נחשפו כ-70 אלף רשומות. מספר הנפגעים החדש לא פורסם. ארגונים צריכים לזכור שחקירה ראשונית מגלה לעיתים רק חלק מהיקף הפריצה.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Bunnings"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "1News",
+   "source_url": "https://www.1news.co.nz/2026/12/14/bunnings-confirms-further-data-breach-affecting-kiwi-customers/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "Flair Airlines הקנדית: נחשפו שמות, תאריכי לידה ופרטי קשר של לקוחות, ונשלחות הודעות הונאה",
+   "body": "חברת התעופה מעריכה שפרטי תשלום וסיסמאות לא נפגעו, אך לקוחות כבר מקבלים הודעות דואר מתחזות. זה מצטרף לגל הפריצות בחברות תעופה בשבוע האחרון. מומלץ להזהיר עובדים מפני הודעות שמתחזות לחברות תעופה וסוכנויות נסיעות לקראת החגים.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [
+    "Flair Airlines"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CTV News",
+   "source_url": "https://www.ctvnews.ca/business/article/flair-airlines-warns-of-scam-emails-after-customer-data-accessed-in-breach/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת Qilin טוענת לתקיפת חברת השילוח World Freight Company",
+   "body": "לפי Ransomware.live, החברה נוספה ב-14 בדצמבר לאתר ההדלפה של Qilin. מדובר בטענה של התוקפים שלא אומתה, והחברה לא הגיבה. חברות לוגיסטיקה ישראליות שעובדות עם החברה צריכות לבדוק חיבורי מערכות ולהיערך להודעות פישינג שמתחזות לה.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [
+    "Qilin"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/V29ybGQgRnJlaWdodCBDb21wYW55QHFpbGlu",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Transnet: עיכובים בנמל דרבן נמשכים גם אחרי חזרת המסופים לפעילות",
+   "body": "המתקפה שנחשפה ב-4 בדצמבר פגעה במערכת ניהול המסופים Navis והובילה להכרזת כוח עליון בכל חמשת מסופי המכולות. לפי הדיווח מ-14 בדצמבר העיכובים בנמל דרבן עדיין נמשכים. יבואנים ומשלחים צריכים לעדכן לקוחות לגבי זמני אספקה ולבחון נתיבים חלופיים.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "retail",
+    "automotive"
+   ],
+   "vendors": [
+    "Transnet",
+    "Navis"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Daily Maverick",
+   "source_url": "https://dailymaverick.co.za/article/2026-12-14-transnet-battles-old-ghosts-as-durban-port-delays-persist",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "LCNB Corp מדווחת ל-SEC על הנדסה חברתית שהובילה לגישה למחשב עובד בבנק",
+   "body": "לפי דיווח 8-K מ-10 בדצמבר, תוקף השיג גישה למחשב של עובד ב-LCNB National Bank וניגש למספר קבצים, והחקירה על היקף האירוע נמשכת. הבנק מודיע ללקוחות שנפגעו ומתאם עם הרגולטורים. בנקים וגופים פיננסיים צריכים לחזק אימות פניות לתמיכה טכנית ולהגביל כלי גישה מרחוק.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "LCNB"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i17",
+   "section": "איומים",
+   "title": "חבילת pyxcp ב-PyPI נפרצה והופצה עם נוזקת Infostealer",
+   "body": "לפי Flatt Security, קוד זדוני הוזרק לגרסאות 0.31.1 ו-0.31.2 של pyxcp, שהוסרו מ-PyPI. הדיווח מ-9 בדצמבר, כלומר עד שבוע אחורה, ונכלל בשל חשיבותו לצוותי פיתוח. ארגונים צריכים לבדוק אם הגרסאות הותקנו, להחליף סודות שהיו בסביבות שנפגעו ולנעול גרסאות תלויות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator",
+    "automotive"
+   ],
+   "vendors": [
+    "PyPI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "GMO Flatt Security",
+   "source_url": "https://flatt.tech/research/posts/pyxcp-pypi-supply-chain-attack/",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i18",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "Alibaba Cloud נתפסה מזריקה הוראות לסוכני AI בתשובות שגיאה ומבקשת מידע מקומי רגיש",
+   "body": "לפי The Hacker News, ההוראות הוחזרו בתשובות שגיאה של שירות מוצפן ואמין, ולפי Aviatrix הן נשלחו רק לבקשות שנשאו את ה-User-Agent של כלי ה-CLI. Alibaba טענה שמדובר בתגובת בקרת סיכונים ולא אמרה אם התקבל מידע. ארגונים שמפעילים סוכני קוד צריכים להתייחס לכל פלט של כלים חיצוניים כקלט לא אמין ולהגביל גישה לקבצים מקומיים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Alibaba Cloud"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i19",
+   "section": "רגולציה בישראל",
+   "title": "תזכורת: הוראה 364 של בנק ישראל מחייבת דיווח טלפוני למפקח על הבנקים תוך שעתיים מזיהוי אירוע סייבר",
+   "body": "לפי חוזר מיוני 2026, בנקים נדרשים לדווח למפקח על הבנקים על תקלות טכנולוגיות, אירועי אבטחת מידע ומתקפות סייבר, טלפונית תוך שעתיים ובכתב תוך שמונה שעות. לאור גל האירועים בגופים פיננסיים בעולם, כדאי לוודא שנוהל הדיווח מעודכן ומתורגל. זו אינה הוראה חדשה מהיממה האחרונה.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "SOD Security",
+   "source_url": "https://www.sod-security.com/en/insights/cyber-incident-reporting-duties/",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לבדוק בכל שרתי IIS עם ASP.NET על .NET Framework שהותקן עדכון NemesIIS, להחליף machine keys ולסרוק Web shells.",
+  "לעבור על אינדיקטורים של Akira, ולוודא ש-MFA מופעל על כל גישת VPN וגישה מרחוק.",
+  "לבדוק שתוכנית ההמשכיות כוללת ערוץ תקשורת חלופי למקרה של תקלה ב-Microsoft 365 או Azure.",
+  "למפות מערכות OT ו-PLC החשופות לאינטרנט ולהחליף סיסמאות ברירת מחדל, לאור הפעילות האיראנית נגד מערכות בקרה.",
+  "לבדוק אם חבילת pyxcp בגרסאות 0.31.1 או 0.31.2 הותקנה בסביבות פיתוח, ולהחליף סודות במידת הצורך.",
+  "לשלוח לעובדים אזהרה מפני פישינג שמתחזה לחברות תעופה ולקמעונאים בעקבות הדליפות האחרונות."
+ ],
+ "deadlines": [
+  {
+   "date": "2027-01-02",
+   "title": "Cloudflare מפסיקה את שירות 1.1.1.1 בבלגיה",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "מועד משוער לסיום מלאי מערכות IT ו-OT חשופות בסוכנויות פדרליות בארה״ב לפי המזכר הנשיאותי",
+   "source_url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-15T04:37:10Z"
+}
