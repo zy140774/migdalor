@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-16",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "תולעת NemesIIS מתפשטת לבד בין שרתי IIS, ו-CISA מתריעה על ניצול פעיל של פגיעות ב-VMware vCenter",
+  "body": "ESET חשפה תולעת שמנצלת את פגיעות NemesIIS ב-ASP.NET כדי לאתר ולתקוף שרתי IIS לא מעודכנים, ו-Sophos מדווחת על שתי שרשראות כופרה שכבר מנצלות אותה. במקביל CISA הוסיפה ל-KEV את CVE-2026-123903 ב-vCenter עם מועד תיקון ל-18 בדצמבר. ארגונים עם שרתי IIS או vCenter צריכים לעדכן, לבדוק סימני חדירה ולהחליף מפתחות.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+ },
+ "summary": [
+  "תולעת NemesIIS Autohunt מנצלת את CVE-2026-142748 בשרתי IIS, ושרתים ששוחררו מבידוד לפני עדכון נפרצו שוב בתוך דקות.",
+  "CISA הוסיפה ל-KEV את פגיעות עקיפת האימות CVE-2026-123903 ב-VMware vCenter בעקבות ניצול פעיל.",
+  "AJ Bell אישרה דליפת מידע של לקוחות פחות משבוע אחרי Hargreaves Lansdown, והענף הבריטי של פלטפורמות ההשקעה בכוננות.",
+  "מתקינים ועדכונים רשמיים של Mailbird ל-Windows הפיצו נוזקה במתקפת שרשרת אספקה.",
+  "Yotpo הישראלית אישרה גניבת מידע, ו-Woolworths מעריכה אובדן מכירות של 180 מיליון דולר אוסטרלי מהשבתת המערכות.",
+  "GitLab מטמיעה הוראות נסתרות לסוכני AI בדפי Work items, מה שמעורר חשש לערוץ הזרקת הוראות."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "עדכון NemesIIS: תולעת שמתפשטת לבד צדה שרתי IIS לא מעודכנים, ושתי שרשראות כופרה נפרדות כבר פעילות",
+   "body": "ESET מדווחת על תולעת בשם NemesIIS Autohunt שסורקת את האינטרנט, מנצלת את CVE-2026-142748 ב-ASP.NET על שרתי IIS ומורידה נוזקה בשלב הבא. Sophos זיהתה שתי שרשראות כופרה נפרדות, Weaxor ו-.sorry, על עשרות שרתים, ו-Huntress מצאה ששרתים ששוחררו מבידוד לפני עדכון נפרצו שוב תוך 5 עד 15 דקות. יש להתקין את עדכון .NET Framework מ-8 בדצמבר ואת עדכון החירום ל-IIS, לבדוק סימני חדירה ולהחליף ASP.NET machine keys, כי עדכון לבדו לא מסלק גישה קיימת.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive",
+    "incubator"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה ל-KEV את פגיעות עקיפת האימות ב-VMware vCenter, עם מועד תיקון פדרלי ל-18 בדצמבר",
+   "body": "לפי הדיווח CISA הוסיפה ב-15 בדצמבר את CVE-2026-123903, עקיפת אימות בציון CVSS 9.8 ברכיב VMware Directory Service שעליו נשען ה-SSO של vCenter, על סמך ראיות לניצול פעיל, ולצידה פגיעות ב-ONLYOFFICE. זו הפגיעה השנייה מסוג זה ב-vmdir בתוך שבועות, אחרי CVE-2026-123890 שנוצלה כ-Zero-day. יש לעדכן ל-vCenter 8.0 U3m, 9.0.2.0300 או 9.1.2 ולבצע בדיקת חדירה לסביבות שהיו חשופות.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "capital",
+    "logistics",
+    "automotive",
+    "realestate"
+   ],
+   "vendors": [
+    "VMware",
+    "Broadcom",
+    "ONLYOFFICE"
+   ],
+   "cves": [
+    "CVE-2026-123903",
+    "CVE-2026-123890"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityOnline",
+   "source_url": "https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "פלטפורמת ההשקעות AJ Bell מאשרת שמידע של לקוחות נחשף בתקיפה, פחות משבוע אחרי Hargreaves Lansdown",
+   "body": "AJ Bell הבריטית הודיעה ב-14 בדצמבר שמידע של מספר קטן של לקוחות היה נגיש לגורם לא מורשה, הורידה חלק מהשירותים המקוונים בסוף השבוע ועובדת מול ICO, FCA ו-NCSC. החברה מסרה שנכסי הלקוחות מאובטחים, ולא ידוע אם יש קשר לפריצה ב-Hargreaves Lansdown, שבה נלקחו גם מספרי ביטוח לאומי. בתי השקעות וקרנות צריכים להחמיר אימות בשיחות ובבקשות העברה ולהזהיר לקוחות מפני הונאות התחזות.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "AJ Bell",
+    "Hargreaves Lansdown"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "ITV News",
+   "source_url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i4",
+   "section": "איומים",
+   "title": "מתקפת שרשרת אספקה על Mailbird: מתקינים ועדכונים רשמיים ל-Windows הפיצו נוזקה",
+   "body": "Mailbird אישרה בהודעת אבטחה שעודכנה ב-13 בדצמבר שחלק מההורדות של Mailbird Next לגרסת Windows x64 ועדכונים מתוך האפליקציה בגרסה 4.38.2 נשאו נוזקה. החברה הסירה את הקבצים, פנתה ללקוחות שנפגעו וממליצה לעבור לגרסה 4.39.1 ומעלה ואף להתקין מחדש את Windows במחשבים שנפגעו. ארגונים צריכים לאתר התקנות של Mailbird, לבודד תחנות שנפגעו ולהחליף סיסמאות לדואר ולחשבונות רגישים ממכשיר נקי.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Mailbird"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Gridinsoft",
+   "source_url": "https://blog.gridinsoft.com/mailbird-next-installer-malware/",
+   "published": "2026-12-13"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "Woolworths מדווחת על אובדן מכירות ראשוני של 180 מיליון דולר אוסטרלי, ומרכזי ההפצה עדיין פועלים בקיבולת חלקית",
+   "body": "רשת הסופרמרקטים האוסטרלית דיווחה שהשבתת מערכות המסחר המקוון והחנויות בין 8 ל-13 בדצמבר עלתה כ-180 מיליון דולר במכירות, וצפויה פגיעה נוספת עד לשחזור. לפי הדיווחים יותר מ-20 מערכות פנימיות של הזמנות, מלאי והפצה לא פעלו, ומרכז ההפצה הלאומי ב-Mulgrave פעל בקושי. חברות לוגיסטיקה וקמעונאות צריכות לבדוק נוהלי עבודה ידניים להפצה ולהגדיר מראש סדרי עדיפויות לשחזור מערכות שרשרת האספקה.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "vendors": [
+    "Woolworths"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "iTnews",
+   "source_url": "https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i6",
+   "section": "ישראל",
+   "title": "עדכון Yotpo: החברה הישראלית מאשרת גניבת מידע ממערכת פנימית, ורשתות נוספות באירופה ובארה״ב מודיעות ללקוחות",
+   "body": "פלטפורמת שיווק המסחר המקוון הישראלית Yotpo, שהזהירה את לקוחותיה העסקיים ב-10 בדצמבר, אישרה שגורם לא מורשה פרץ לאחת ממערכותיה הפנימיות והוציא מידע של לקוחות. מלבד Barnes & Noble מודיעות גם Paper Source, Filter by Molly-Mae וכמה רשתות בפינלנד, והמידע כולל שמות, כתובות דואר, פרטי הזמנות ובחלק מהמקרים טלפונים, ללא פרטי תשלום. ארגונים שעובדים עם Yotpo צריכים לבחון את היקף המידע המשותף, להתכונן לחובת הודעה לפי תיקון 13 ולהזהיר לקוחות מפני פישינג מבוסס היסטוריית רכישות.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Yotpo"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "OODA Loop",
+   "source_url": "https://oodaloop.com/briefs/cyber/yotpo-data-breach-exposes-customer-information-across-u-s-and-european-retailers/",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i7",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "GitLab הטמיעה בדפי Work items הוראות נסתרות לסוכני AI, וחוקרים מתריעים על ערוץ הזרקת הוראות",
+   "body": "החל מ-GitLab 19.2 כל דף Work item כולל בלוק נסתר שמכוון סוכני קוד לקרוא את קבצי README ו-AGENTS ולהשתמש בכלי glab דרך קישור לא נעול לגרסה, ולמנהלים אין דרך לבטל אותו. GitLab מגדירה זאת הקשר לסוכנים ופתחה Merge request לשינוי הנוסח, אך מבקרים רואים בזה הזרקת הוראות מצד הספק. ארגונים שמריצים סוכני קוד על שרתי GitLab צריכים לבדוק אם הבלוק ai-context קיים, להגביל אילו מקורות סוכנים רשאים לבצע ולחייב אישור אנושי להרצת כלים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "GitLab"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "published": "2026-12-12"
+  },
+  {
+   "id": "i8",
+   "section": "זמינות ושירותי ענן",
+   "title": "Microsoft 365: תיקון לבעיית בקשות ההתחברות החוזרות ב-Office אמור להגיע לכל המשתמשים עד היום",
+   "body": "לפי Office Watch האירוע MO1590653 נמשך מ-18:30 UTC ביום ראשון עד 06:30 UTC ביום שני ויוחס לבאג בקוד של Microsoft, ולא למתקפת סייבר. במקביל דף הסטטוס של Microsoft הציג פגיעה בשירות ב-15 בדצמבר, ומנהלים יכולים לעקוב אחרי MO1591835 במרכז הניהול. מומלץ לבדוק את מצב ה-Tenant במרכז הניהול ולעדכן את מוקד התמיכה כדי לצמצם פניות כפולות.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "capital",
+    "realestate",
+    "logistics",
+    "automotive",
+    "incubator"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Office Watch",
+   "source_url": "https://office-watch.com/2026/office-keeps-asking-to-sign-in-microsoft-365-outages/",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i9",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare: תקלה קצרה של כ-15 דקות ב-API של Workers, ללא השבתה רחבה",
+   "body": "שירותי ניטור תיעדו ב-15 בדצמבר שגיאות ב-API של Cloudflare Workers שנמשכו כרבע שעה עד להתאוששות, לצד חלונות תחזוקה מתוכננים במרכזי נתונים בשיקגו ובניוארק. לא דווח שמדובר במתקפת סייבר ולא נמצאו דיווחים על השבתה רחבה של AWS, Google Cloud או Okta באותו יום. ארגונים שתלויים ב-Workers יכולים לבדוק התראות ויומני שגיאות סביב חלון הזמן.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "ServiceAlert",
+   "source_url": "https://servicealert.ai/incident/cloudflare/opouehn312z5",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "Lotte On הקוריאנית: מידע של כ-7.14 מיליון חברים נחשף דרך קריאות מערכת חריגות",
+   "body": "פלטפורמת המסחר המקוון של Lotte Shopping דיווחה שמידע של כ-7.14 מיליון חברים נחשף, כאשר אצל 3.78 מיליון מהם דלפו גם פרטים אישיים ופרטי חשבון נוספים. לפי הדיווח ההתחברויות הלא מורשות בוצעו דרך קריאות חריגות ממערכת חיצונית, החברה חסמה את כתובות התוקף, דיווחה לרשויות וביקשה חקירה משטרתית. הידיעה מ-10 בדצמבר. כדאי לנטר קריאות API חריגות בין מערכות ולהגביל קצב התחברויות ממערכות צד שלישי.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Lotte On"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Korea Herald",
+   "source_url": "https://koreaherald.com/article/10967830",
+   "published": "2026-12-10"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Origin Energy חוקרת גישה לא מורשית במערכות 1Bill והורידה אותן מהאוויר",
+   "body": "חברת האנרגיה האוסטרלית הודיעה ב-14 בדצמבר שהיא חוקרת אירוע סייבר ב-1Bill, עסק ניהול החשבונות הביתיים שלה, שהתגלה במהלך בדיקות אבטחה. מערכות 1Bill נותקו כאמצעי זהירות ולפי החברה אין כרגע ראיה לאיום על מערכות Origin. זה אירוע שני לחברה השנה, ועל ספקי אנרגיה ותשתיות לוודא הפרדה בין חברות בנות למערכות הליבה.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy",
+    "finance"
+   ],
+   "vendors": [
+    "Origin Energy"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Grafa",
+   "source_url": "https://grafa.com/en/news/australia/origin-energy-1bill-cyber-incident-under-investigation",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "Apple תיקנה 347 פגיעויות, כולל פגיעות ב-libxslt שנוצלה נגד משתמשי Chrome",
+   "body": "Apple פרסמה עדכוני אבטחה שמתקנים 347 פגיעויות במוצריה, בעיקר ב-macOS, ובהם CVE-2026-125350 ב-libxslt שנוצלה בפועל נגד משתמשי Chrome. לא דווח על ניצול נגד משתמשי Apple. יש לפרוס את העדכונים לצי המחשבים והטלפונים הארגוני ולוודא ש-Chrome מעודכן לגרסה האחרונה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "capital",
+    "incubator"
+   ],
+   "vendors": [
+    "Apple",
+    "Google"
+   ],
+   "cves": [
+    "CVE-2026-125350"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "Crypto Briefing",
+   "source_url": "https://cryptobriefing.com/apple-patches-347-vulnerabilities-chrome-exploit/",
+   "published": ""
+  },
+  {
+   "id": "i13",
+   "section": "איומים",
+   "title": "קבוצת הכופרה Emperador משתמשת בכלי SystemKiller עם דרייבר חתום של Microsoft כדי לנטרל מוצרי אבטחה של 30 ספקים",
+   "body": "Symantec מדווחת שהכלי, גרסה מורחבת של DefenderKiller, מנצל דרייבר חתום משנת 2011 בשיטת BYOVD כדי לסגור מוצרי EDR של Microsoft, CrowdStrike, SentinelOne, Sophos ואחרים לפני ההצפנה. הכלי נמצא בשלוש תקיפות לפחות, כולל אחת שעברה מחברת שירותים פיננסיים לחברת ייצור בקבוצה. הדיווח מ-9 בדצמבר. יש להפעיל חסימת דרייברים פגיעים, להגן על EDR מפני השבתה ולהתריע על טעינת דרייברים ישנים.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital",
+    "industry",
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Symantec"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CyberScoop",
+   "source_url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+   "published": "2026-12-09"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "קבוצות כופרה מפרסמות חברות נדל״ן חדשות באתרי הדלפה, בהן 460 Realty ו-Better Properties Eastside",
+   "body": "לפי מעקב Ransomware.live קבוצת Anubis פרסמה ב-12 בדצמבר את 460 Realty, וקבוצת N0n פרסמה ב-13 בדצמבר את משרד התיווך האמריקאי Better Properties Eastside וטענה שהמידע כבר הודלף. מדובר בטענות של התוקפים שלא אומתו ולא התקבלה תגובת החברות. חברות נדל״ן וניהול נכסים מחזיקות חוזים, דוחות שכירות ופרטי שוכרים, ולכן נדרש גיבוי מנותק, MFA בדואר ובדיקת ספקי ניהול נכסים.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/NDYwIFJlYWx0eUBhbnViaXM",
+   "published": "2026-12-12"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "דוח CYTUR: מתקפות כופרה על חברות ספנות, נמלים ומספנות זינקו ב-224 אחוז ב-2026",
+   "body": "לפי הדוח נרשמו 68 מתקפות כופרה בשלושת הענפים בין 1 בינואר ל-28 בנובמבר 2026, לעומת 21 בתקופה המקבילה אשתקד, והנמלים רשמו את העלייה החדה ביותר. במקביל Transnet עדיין מתמודדת עם עומסים בנמל דרבן, ונמל Santos בברזיל מעריך הפסדים של יותר מ-17 מיליון דולר. חברות לוגיסטיקה צריכות לבחון את תלותן במערכות תפעול מסופים ולתרגל מעבר לעבודה ידנית.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "gCaptain",
+   "source_url": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+   "published": ""
+  },
+  {
+   "id": "i16",
+   "section": "איומים",
+   "title": "ארה״ב חוקרת חשד למתקפות סייבר על עד 50 ספינות שנשאו נפט, גפ״מ וכימיקלים",
+   "body": "לפי סקירה של Holland & Knight גורמים בארה״ב חוקרים חשד לתקיפות על כ-50 ספינות שנשאו מטענים מסוכנים, וגורמים רשמיים מסרו שהעלייה לסיפון באוגוסט לא גרמה לשיבוש תפעולי. בנפרד דווח על חשד למתקפה ששיבשה פריקת מטען במכלית LNG באירופה. חברות שינוע ואנרגיה צריכות לכלול מערכות OT בספינות בהערכת הסיכונים ובדרישות מספקי ספנות.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "energy"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Holland & Knight",
+   "source_url": "https://www.hklaw.com/en/insights/publications/2026/12/suspected-cyberattacks-ships-raise-operational-commercial-risks",
+   "published": ""
+  },
+  {
+   "id": "i17",
+   "section": "ישראל",
+   "title": "גלובס: גל מתקפות על ענף התעופה, וענף התחבורה בישראל סופג פי 2.6 מהממוצע העולמי",
+   "body": "גלובס מסכם את דליפות המידע אצל Ryanair, Jet2 ו-Wizz Air, שבהן נחשפו פרטים של יותר מחצי מיליון נוסעים דרך ספק חיצוני משותף. לפי הכתבה ענף התחבורה והתעופה בישראל סופג כ-2.6 פעמים יותר מתקפות סייבר מהממוצע העולמי, ומערך הסייבר העריך את העלות של השבתת שדה תעופה ליומיים. חברות תחבורה, רכב ולוגיסטיקה בישראל צריכות למפות ספקי שירות קריטיים משותפים ולדרוש מהם דיווח מהיר על אירועים.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Ryanair",
+    "Jet2",
+    "Wizz Air"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001567392",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i18",
+   "section": "איומים",
+   "title": "יצרניות רכב בונות הגנות מול השתלטות מרחוק על רכבים מחוברים",
+   "body": "DigiTimes מדווח שיצרניות רכב בעולם מחזקות את אבטחת רכיבי התוכנה ברכב לנוכח שרשראות תקיפה רב שלביות נגד רכבים מחוברים, החל מרכיבים פיזיים כמו פנס ועד השתלטות מרחוק. הסקירה מציינת את פריצות העבר אצל יצרניות כגורם שמאיץ את המגמה. יבואני רכב וציי רכב בישראל צריכים לדרוש מהיצרנים מדיניות עדכוני תוכנה ומידע על פגיעויות בדגמים שהם מפעילים.",
+   "severity": "מידע",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DigiTimes",
+   "source_url": "https://www.digitimes.com/news/a20261215PD228/cybersecurity-automakers-automotive-software-component.html",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i19",
+   "section": "רגולציה בעולם",
+   "title": "הנציבות האירופית השיקה אתגר של 15 מיליון אירו לתיקון פגיעויות בעזרת AI",
+   "body": "ב-11 בדצמבר השיקה הנציבות האירופית אתגר בהיקף 15 מיליון אירו לתיקון פגיעויות בסיוע בינה מלאכותית, במסגרת תוכנית הפעולה לסייבר ו-AI שפורסמה ביולי. התוכנית אינה מוסיפה חובות חוקיות ואינה משנה מועדים של AI Act, NIS2, CRA או DORA. חברות טכנולוגיה ישראליות שמוכרות לאירופה יכולות לבחון השתתפות ולעקוב אחרי הכיוון הרגולטורי בתחום.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Security Boulevard",
+   "source_url": "https://securityboulevard.com/2026/12/what-the-uk-national-cyber-action-plan-and-the-eus-ai-remediation-challenge-mean-for-security-validation/",
+   "published": "2026-12-11"
+  },
+  {
+   "id": "i20",
+   "section": "רגולציה בעולם",
+   "title": "פולין הטילה קנס של 29.99 מיליון זלוטי על מעבדה אחרי מתקפת כופרה",
+   "body": "לפי סיכום שבועי של אכיפת פרטיות, רשות הגנת המידע בפולין קנסה מעבדה ב-29.99 מיליון זלוטי בעקבות אירוע כופרה, ובאותו שבוע פורסמו קנסות נוספים לפי GDPR. ההחלטה ממחישה שרגולטורים מטילים אחריות על אמצעי האבטחה ולא רק על הדיווח. ארגונים שמעבדים מידע רגיש צריכים לתעד את אמצעי ההגנה מפני כופרה כחלק מעמידה בדרישות הפרטיות.",
+   "severity": "בינוני",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Pitch Law",
+   "source_url": "https://pitch.law/academy/news/2026-12-privacy-week-7-13-december-2026",
+   "published": "2026-12-13"
+  },
+  {
+   "id": "i21",
+   "section": "רגולציה בעולם",
+   "title": "Almerys הצרפתית צפויה לקנס של 6 מיליון אירו מה-CNIL בגין דליפות מידע",
+   "body": "לפי MLex, גורם רשמי מסר שמפעילת תשלומי הבריאות Almerys עומדת בפני קנס פרטיות של 6 מיליון אירו בצרפת, בעקבות הדליפות של Viamedis ו-Almerys שפגעו ביותר מ-33 מיליון בני אדם. ההחלטה הסופית טרם פורסמה ב-CNIL. ספקי עיבוד תשלומים ומידע רפואי צריכים לצפות לאכיפה גם כלפי מעבדי מידע ולא רק כלפי בעלי המאגר.",
+   "severity": "בינוני",
+   "sectors": [
+    "health",
+    "finance"
+   ],
+   "vendors": [
+    "Almerys"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "MLex",
+   "source_url": "https://www.mlex.com/mlex/data-privacy-security/articles/2564351",
+   "published": "2026-12-08"
+  }
+ ],
+ "tasks": [
+  "לאתר את כל שרתי IIS עם ASP.NET, לוודא התקנת עדכוני 8 ו-10 בדצמבר, לבדוק Web shells ולהחליף machine keys לפני שחרור מבידוד.",
+  "לעדכן את VMware vCenter לגרסאות 8.0 U3m, 9.0.2.0300 או 9.1.2 ולבדוק יומני SSO לחיפוש סימני ניצול.",
+  "לסרוק תחנות קצה לאיתור Mailbird בגרסה 4.38.2, לבודד תחנות שנפגעו ולהחליף סיסמאות ממכשיר נקי.",
+  "לבדוק אם הארגון או ספקיו משתמשים ב-Yotpo ולהכין הערכת חובת הודעה לפי תיקון 13.",
+  "להפעיל את רשימת החסימה של Microsoft לדרייברים פגיעים ולוודא הגנה מפני השבתת EDR.",
+  "להגביל סוכני קוד AI כך שלא יריצו כלים או הוראות שמגיעים מתוכן דפים חיצוניים בלי אישור אנושי."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-18",
+   "title": "מועד התיקון הפדרלי של CISA לפגיעות VMware vCenter CVE-2026-123903",
+   "source_url": "https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Cloudflare מפסיקה את שירות 1.1.1.1 בבלגיה",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "מועד משוער לסיום מלאי מערכות IT ו-OT חשופות בסוכנויות פדרליות בארה״ב לפי המזכר הנשיאותי",
+   "source_url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-16T04:37:58Z"
+}
