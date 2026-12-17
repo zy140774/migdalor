@@ -1,0 +1,390 @@
+{
+ "date": "2026-12-17",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Cisco מאשרת ניצול פעיל של פגיעת CVSS 10 ב-VPN של חומות האש ASA ו-FTD",
+  "body": "Cisco אישרה ב-16 בדצמבר שתוקפים מנצלים את CVE-2026-131524, פגיעת הרצת קוד ללא אימות בשרת ה-VPN של ASA ו-FTD, ו-CISA הורתה לסוכנויות הפדרליות לתקן עד 19 בדצמבר. במקביל מנוצלות פגיעות קריטיות ב-FortiWeb וב-SAP NetWeaver, ו-Redis חושפת מתקפת שרשרת אספקה שהגיעה למפתח החתימה של חבילות ה-Linux שלה.",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+ },
+ "summary": [
+  "פגיעת CVE-2026-131524 בדירוג 10 ב-Cisco ASA ו-FTD מנוצלת בפועל ונוספה לקטלוג KEV.",
+  "תוקפים מנצלים את FortiWeb CVE-2026-142383 ליצירת חשבונות מנהל, ואת SAP NetWeaver CVE-2026-120017 לזיוף התחברות.",
+  "Redis מאשרת חטיפת חשבונות GitHub של מהנדסים, חשיפת סודות בתשעה מאגרים וגישה לגיבויים של 26 מסדי נתונים של לקוחות.",
+  "גל NemesIIS נמשך: משרד המשפטים האמריקאי ו-Trend Micro מאשרים פריצות.",
+  "MetLife, Allstate ו-Athene מדווחות ל-SEC על אירועי סייבר, בעוד חברות הביטוח והפנסיה הופכות ליעד מרכזי.",
+  "Oracle תיקנה את Oracle24Shell, פגיעת הרצת קוד ללא התחברות ב-Oracle Database."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "Cisco: פגיעות CVSS 10 בשרת ה-VPN של ASA ו-FTD מנוצלת בפועל, ו-CISA קבעה מועד תיקון ל-19 בדצמבר",
+   "body": "Cisco אישרה ניצול פעיל של CVE-2026-131524, פגיעת הרצת קוד מרחוק ללא אימות בשרת ה-web של ה-VPN המשותף ל-ASA ול-FTD, שפעיל בכל פעם ש-Remote Access VPN מופעל. לפי Cisco התיקון כבר נכלל בגרסאות ההקשחה מספטמבר, אין מעקף, ו-CISA הוסיפה את הפגיעות לקטלוג KEV ב-16 בדצמבר. ארגונים עם ASA או FTD חשופים לאינטרנט צריכים לשדרג מיד לגרסה מתוקנת לפי Cisco Software Checker ולבדוק סימני חדירה בהתקנים.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Cisco"
+   ],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i2",
+   "section": "איומים",
+   "title": "מתקפת שרשרת אספקה על Redis: חשבונות GitHub של שני מהנדסים נחטפו, ומפתח החתימה של חבילות Linux היה בהישג יד",
+   "body": "תוקף השתמש בחשבונות GitHub של שני מהנדסי Redis כדי לדחוף workflows שמדליפים סודות לתשעה מאגרים, בהם RediSearch, RedisJSON ו-memtier_benchmark, ואחד מהם הגיע לסביבת הבנייה שמחזיקה את המפתח הפרטי שחותם על אינדקסי ה-APT של packages.redis.io. Redis אישרה את המתקפה ב-16 בדצמבר ומסרה שהתוקף גם שלף נתוני גיבוי של 26 מסדי נתונים של לקוחות, ועדיין לא ידוע אם מפתח החתימה הועתק. ארגונים שמתקינים Redis ממאגר ה-APT הרשמי צריכים לעקוב אחר הודעת החלפת מפתח, לאמת טביעת אצבע בערוץ נפרד ולבדוק את הרשאות ה-GitHub Actions שלהם.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Redis",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "FortiWeb: פגיעת עקיפת האימות CVE-2026-142383 מנוצלת ליצירת חשבונות מנהל זדוניים",
+   "body": "Lava Security דיווחה שמלכודת FortiWeb שהציבה ב-15 בדצמבר הותקפה תוך שעתיים, ושגורמים שונים מנצלים את פגיעת ה-path traversal בממשק הניהול (CVSS 9.8) כדי ליצור חשבונות מנהל ולגנוב קבצי תצורה. Fortinet פרסמה תיקונים ב-9 בדצמבר בגרסאות 8.0.6, 7.6.10, 7.4.14 ו-7.2.13, ולפי Censys גרסה 7.4.13 אינה מתוקנת. יש לעדכן מיד, ובנוסף לבדוק ולמחוק חשבונות מנהל לא מוכרים, כי התיקון לבדו לא מסיר דלתות אחוריות שכבר נוצרו.",
+   "severity": "קריטי",
+   "sectors": [
+    "finance",
+    "capital",
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Fortinet"
+   ],
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i4",
+   "section": "פגיעויות",
+   "title": "SAP NetWeaver: פגיעת ה-SAML בדירוג 10 מנוצלת באופן אוטומטי לזיוף התחברות כמשתמשים מורשים",
+   "body": "Onapsis זיהתה בשבוע השני של דצמבר מתקפות אוטומטיות שמנצלות את CVE-2026-120017 ב-SAP NetWeaver AS ABAP, ושולחות תגובות SAML לא חתומות כדי להתחבר בשם משתמשים מורשים כמו DDIC ו-SAP*. התיקון פורסם ביום התיקונים של SAP בנובמבר, ועדיין לא דווח כמה ארגונים הותקפו או אם ההתחברויות המזויפות הצליחו. ארגונים עם SAP צריכים להחיל את התיקון, לחסום חשיפה של נקודות קצה SAML לאינטרנט כשאין בהן צורך ולחפש ביומנים רצפים של בקשות SAMLResponse.",
+   "severity": "קריטי",
+   "sectors": [
+    "industry",
+    "retail",
+    "logistics",
+    "automotive",
+    "finance"
+   ],
+   "vendors": [
+    "SAP",
+    "Onapsis"
+   ],
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "משרד המשפטים האמריקאי מאשר פריצה למערכת התרעות ישנה, כחלק מגל תקיפות מבוסס AI על כ-80 גופי ממשל",
+   "body": "משרד המשפטים האמריקאי אישר שמערכת ישנה המשמשת להתרעת עובדים בשעת חירום נפרצה והורדה מהאוויר, ולפי הדיווחים התוקפים ניצלו את פגיעת NemesIIS בשרת IIS והעתיקו קבצים ממסדי הנתונים ב-10 בדצמבר. Gambit Security גילתה את הפריצה אחרי שהתוקפים חשפו בטעות יומנים של ARTEX, מסגרת בדיקות חדירה מבוססת AI, ולפי Reuters גל התקיפות פגע גם ב-NASA, במשרד האנרגיה ובמשרד הפטנטים. ארגונים צריכים לאתר מערכות ישנות שממתינות לגריטה ועדיין חשופות לאינטרנט ולוודא שהן מעודכנות או מנותקות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Trend Micro מאשרת דליפת פרטי משתמשים וסיסמאות מפורטל השותפים אחרי ניצול NemesIIS",
+   "body": "Trend Micro הודיעה שתוקפים ניצלו את פגיעת NemesIIS בשרת IIS יפני ששימש כשרת משאבים, ולקחו שמות, שמות חברות, כתובות דוא״ל, שמות משתמש וסיסמאות של פורטל השותפים. החברה איפסה את הסיסמאות שנחשפו, לא זיהתה התחברויות לא מורשות ומסרה שהמוצרים והשירותים לא נפגעו. ארגונים ומפיצים שעובדים מול Trend Micro צריכים להחליף סיסמאות שמוחזרות במערכות אחרות ולהיזהר מפישינג בשם החברה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Trend Micro",
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Security Affairs",
+   "source_url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "MetLife מדווחת ל-SEC שמידע בפורטלי ההטבות הקבוצתיות בארה״ב נחשף באירוע מנובמבר",
+   "body": "בדיווח 8-K מ-15 בדצמבר מסרה MetLife שזיהתה ב-18 בנובמבר אירוע אבטחה בפורטלי Group Benefits בארה״ב, וכעת קבעה שמידע מסוים בהם נחשף. החברה לא פירטה אילו סוגי מידע או כמה אנשים נפגעו, ומסרה שאינה מודעת לניצול לרעה של המידע. מעסיקים וגופים פיננסיים שעובדים עם MetLife צריכים לבקש מהחברה פירוט על חשיפת נתוני העובדים שלהם ולהכין תוכנית הודעה במקרה הצורך.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "MetLife"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "Allstate מודה בדיווח ל-SEC שהשבתת המערכות הארוכה נבעה ממתקפות סייבר מבוססות AI",
+   "body": "בדיווח 8-K מ-15 בדצמבר מסרה חברת הביטוח Allstate שהחל מ-18 בנובמבר זיהתה פעילות חשודה שהיא מעריכה כעת כמתקפות סייבר מונעות AI, ושהורדת יישומים מהאוויר לצורך בלימה שיבשה שירות לקוחות, תמיכה בסוכנים ומכירות. החברה מעריכה שלאירוע לא תהיה השפעה מהותית על תוצאותיה וההיקף המלא עדיין בבדיקה. גופים פיננסיים צריכים לוודא שתוכניות הבלימה שלהם כוללות תרחיש של השבתה יזומה ממושכת ונהלי עבודה חלופיים.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Allstate"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "Athene של Apollo מדווחת על גישה לא מורשית למידע אישי",
+   "body": "חברת הביטוח והפנסיה Athene, שבבעלות קרן Apollo, דיווחה ב-SEC ב-14 בדצמבר שזיהתה פעילות לא מורשית ב-9 בדצמבר ושלפי הערכתה הייתה גישה למידע אישי. החברה לא מסרה כמה אנשים נפגעו או אילו נתונים, הורידה חלק מהמערכות מהאוויר והחמירה את אימות הבקשות לגישה למידע. בתי השקעות וקרנות צריכים להקשיח את תהליכי אימות הזהות במוקדי שירות ותמיכה, שהם יעד מועדף להנדסה חברתית.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Apollo",
+    "Athene"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Business Insurance",
+   "source_url": "https://businessinsurance.com/apollos-athene-reveals-data-breach-as-ai-fueled-hacks-surge",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i10",
+   "section": "פגיעויות",
+   "title": "Oracle24Shell: פגיעה בת 24 שנים ב-Oracle Database מאפשרת הרצת פקודות ללא התחברות",
+   "body": "חוקרי Xint חשפו את CVE-2026-127507 (CVSS 9.8) ברכיב XML DB של Oracle Database, שמאפשר לתוקף עם גישת רשת ל-listener להריץ פקודות מערכת הפעלה כמשתמש oracle בלי חשבון במסד. התיקון נכלל בעדכון האבטחה של Oracle מ-15 בדצמבר (19.33 ו-23.26.4 ומעלה), ובינתיים לא דווח ניצול. יש לתעדף את העדכון, להגביל גישה ל-listener ללקוחות מורשים בלבד ולחסום את נתיב ה-XDB HTTP אם אינו בשימוש.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech",
+    "industry",
+    "retail"
+   ],
+   "vendors": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-127507"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i11",
+   "section": "ישראל",
+   "title": "ESET: קבוצה המזוהה עם איראן תקפה חברה ישראלית בעלת קשרים למערכת הביטחון והשאירה מסרי איום בעברית",
+   "body": "לפי דוח ESET, קבוצה שקיבלה את השם Rusty Boots ומזוהה עם איראן תקפה בסוף מרץ 2026 חברה ישראלית לבנייה ולייצור מכשירים עם קשרים לתעשייה הביטחונית, והחדירה למספר מחשבים נוזקה הרסנית בשם RandReaper. הנוזקה כללה תמונות ומסרים מאיימים בעברית, והיקף הנזק אינו ידוע. חברות ייצור וספקי ביטחון בישראל צריכים לוודא גיבויים מנותקים, ניטור לנוזקות מחיקה ותרגול שחזור.",
+   "severity": "גבוה",
+   "sectors": [
+    "industry",
+    "realestate"
+   ],
+   "vendors": [
+    "ESET"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "וואלה",
+   "source_url": "https://www.walla.co.il/tech/privacy-and-security/383966270",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i12",
+   "section": "ישראל",
+   "title": "מערך הסייבר הלאומי מתריע: מחשוב קוונטי עלול לאפשר פריצה המונית למידע רפואי ופיננסי",
+   "body": "מערך הסייבר הלאומי הזהיר ב-15 בדצמבר שמחשוב קוונטי עלול לאפשר לתוקפים לפענח רשומות רפואיות ופיננסיות ולזייף זהויות ומסמכים, בהמשך לקריאת ראש המערך בתחילת החודש לעבור במהירות להצפנה עמידה לקוונטים. לפי דיווחים, הנחיות ותוכנית פעולה לאומית למגזרים קריטיים צפויות להתפרסם. ארגונים צריכים להתחיל במיפוי השימושים בהצפנה ובתכנון מעבר להצפנה פוסט קוונטית, בעיקר למידע בעל ערך לטווח ארוך.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "health",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ערוץ 7",
+   "source_url": "https://www.israelnationalnews.com/flashes/700480",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i13",
+   "section": "איומים",
+   "title": "DevGating: שמונה חבילות PyPI זדוניות מפצלות את המטען בין חבילות כדי לחמוק מסורקים",
+   "body": "חוקרים חשפו קמפיין בשם DevGating שבו שמונה חבילות Python זדוניות פורסמו ב-PyPI בארבעה גלים מאז 25 בספטמבר, כשהמטען מפוצל בין שתי חבילות מחשבונות שונים כך שסריקה של כל אחת בנפרד לא מזהה אותו. הקמפיין מכוון למפתחים ולסביבות בנייה. צוותי פיתוח צריכים להשתמש במאגר חבילות מבוקר, לנעול גרסאות ולבדוק תלויות חדשות לפני הכנסתן.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "PyPI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i14",
+   "section": "זמינות ושירותי ענן",
+   "title": "השבתת רשת ממושכת בעיריית אומהה ובמחוז דאגלס שיבשה שירותים, והסיבה טרם פורסמה",
+   "body": "תקלת רשת ממושכת פגעה מיום שני 14 בדצמבר בשירותי עיריית אומהה ומחוז דאגלס בנברסקה, עיכבה שירותים כמו בדיקות רישוי והיתרים, ווועדת הבחירות של המחוז נסגרה לקהל. מערכת 911 המשיכה לפעול, ונכון לדיווחים הרשויות לא פרסמו סיבה ולא אישרו שמדובר במתקפת סייבר. ארגונים צריכים לבדוק שיש להם נהלי עבודה ידניים ותקשורת חלופית לתקלת רשת שנמשכת ימים.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "WOWT",
+   "source_url": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i15",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של שירותי ענן מרכזיים ב-24 השעות האחרונות",
+   "body": "לא נמצאו דיווחים על השבתה רחבה של Microsoft 365, Azure, AWS, Google Cloud או Cloudflare ב-24 השעות האחרונות, אחרי תקלת Azure Storage בסוף השבוע. ב-Cloudflare נרשמו בדצמבר תקלות מקומיות בלבד במוצרים ספציפיים. מומלץ להמשיך לעקוב אחרי דוחות הסיכום הרשמיים של Microsoft על תקלת Azure ולעדכן בהתאם את הערכת הסיכון לספקי הענן.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Cloudflare",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "isinternetup",
+   "source_url": "https://www.isinternetup.com/outages",
+   "published": ""
+  },
+  {
+   "id": "i16",
+   "section": "רגולציה בעולם",
+   "title": "הצבעת חידוש סעיף 702 של FISA נדחתה בבית הנבחרים האמריקאי",
+   "body": "הנהגת הרפובליקנים בבית הנבחרים הורידה מסדר היום את ההצבעה על חידוש סעיף 702 של FISA, אחרי שה-House Freedom Caucus איים להפיל אותה בשל דרישה לצווי שיפוט. הסעיף מסדיר איסוף מודיעין על תקשורת של זרים, כולל מידע שעובר דרך ספקי ענן ותקשורת אמריקאיים. ארגונים ישראליים שמעבירים מידע אישי לספקים בארה״ב צריכים לעקוב אחר ההתפתחויות, שעשויות להשפיע על הערכות העברת מידע מחוץ לגבולות.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "State of Surveillance",
+   "source_url": "https://stateofsurveillance.org/news/daily-surveillance-briefing-december-16-2026/",
+   "published": "2026-12-16"
+  }
+ ],
+ "tasks": [
+  "לאתר כל Cisco ASA ו-FTD עם Remote Access VPN, לשדרג לגרסה מתוקנת לפי Cisco Software Checker עד 19 בדצמבר ולבדוק סימני חדירה.",
+  "לעדכן FortiWeb לגרסאות 8.0.6, 7.6.10, 7.4.14 או 7.2.13 ולמחוק חשבונות מנהל לא מוכרים.",
+  "להחיל את תיקון SAP מנובמבר ל-CVE-2026-120017, לחסום חשיפת נקודות SAML לאינטרנט ולחפש רצפי SAMLResponse ביומנים.",
+  "להתקין את עדכון Oracle מדצמבר על Oracle Database ולהגביל גישה ל-listener.",
+  "לבדוק תלות ב-Redis ממאגר ה-APT הרשמי, לעקוב אחר החלפת מפתח החתימה ולצמצם הרשאות GitHub Actions לסודות בנייה.",
+  "לוודא שמערכות ישנות שממתינות לגריטה אינן חשופות לאינטרנט ושכל שרתי IIS מעודכנים נגד NemesIIS."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-18",
+   "title": "מועד התיקון הפדרלי של CISA לפגיעות VMware vCenter CVE-2026-123903",
+   "source_url": "https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "מועד התיקון הפדרלי של CISA לפגיעות Cisco ASA ו-FTD CVE-2026-131524",
+   "source_url": "https://securityonline.info/cisco-asa-ftd-rce-cve-2026-131524-actively-exploited/"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Cloudflare מפסיקה את שירות 1.1.1.1 בבלגיה",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-17T04:37:38Z"
+}
