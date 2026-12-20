@@ -1,0 +1,541 @@
+{
+ "date": "2026-12-20",
+ "window": "מיום חמישי בבוקר",
+ "headline": {
+  "title": "Orlen ו-Tauron בפולין הותקפו באותו יום, ומנהלת ההשקעות Ardian מאשרת אירוע סייבר חמור",
+  "body": "מתקפת סייבר על Orlen שיבשה ב-17 בדצמבר תשלומים בתחנות דלק במספר מדינות, ובאותו יום דיווחה Tauron על חשש לגניבת מידע של לקוחות. במקביל Ardian הצרפתית הורידה מהאוויר את פלטפורמת המשקיעים שלה, ו-WhiteArmor טוענת לגניבת 500 גיגה ודורשת 10 מיליון דולר.",
+  "source_name": "IntelliNews",
+  "source_url": "https://intellinews.com/corpwatch-poland-sees-no-link-between-tauron-data-breach-and-orlen-cyberattack"
+ },
+ "summary": [
+  "מתקפה על Orlen שיבשה תשלומים בתחנות דלק, ו-Tauron חוששת לגניבת מידע לקוחות, ללא קשר מוכח בין האירועים.",
+  "Ardian אישרה אירוע סייבר חמור, ו-WhiteArmor טוענת לגניבת 500 גיגה, טענה שלא אומתה.",
+  "FreshBooks מושבתת מאז 17 בדצמבר בעקבות איום אבטחה, ו-Quest Diagnostics דיווחה על חשיפת מידע של 2.45 מיליון מטופלים.",
+  "לפי WSJ בנקים גדולים בארה\"ב מייחסים לסין חלק גדול מגל המתקפות מבוססות AI נגדם.",
+  "VMware פרסמה עלון תיקונים ל-ESX ו-vCenter, ו-Microsoft 365 חוותה תקלת התחברות רביעית בשישה ימים באירופה.",
+  "מערך הסייבר מזהיר מהונאות בשם משטרת ישראל, ו-Palo Alto Networks תרכוש את Clutch Security הישראלית."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "Orlen ו-Tauron בפולין הותקפו באותו יום: תשלומי כרטיס בתחנות דלק שובשו ומידע של לקוחות חשמל אולי נגנב",
+   "body": "Orlen דיווחה ב-17 בדצמבר על מתקפת סייבר ששיבשה תשלומי כרטיס בתחנות דלק ועצרה מסחר בגז בבורסת האנרגיה הפולנית, ובליטא נסגרו כ-30 תחנות כאמצעי זהירות, בעוד שבאותו יום Tauron גילתה גישה לא מורשית למידע אישי של בסיס לקוחות משמעותי ביחידות המכירה שלה. לפי הדיווחים Orlen כבר החזירה את פעילות התחנות, והרשויות בפולין אינן רואות כרגע קשר בין שני האירועים. ארגונים עם רשתות תחנות, ציי רכב או ספקי אנרגיה צריכים להכין נוהל חלופי לתשלום ותדלוק ולוודא הפרדה בין מערכות התשלום לרשת הארגונית.",
+   "severity": "קריטי",
+   "sectors": [
+    "energy",
+    "automotive",
+    "logistics",
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "IntelliNews",
+   "source_url": "https://intellinews.com/corpwatch-poland-sees-no-link-between-tauron-data-breach-and-orlen-cyberattack",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "מנהלת ההשקעות Ardian מאשרת אירוע סייבר חמור, ו-WhiteArmor טוענת לגניבת 500GB ודורשת 10 מיליון דולר",
+   "body": "Ardian הצרפתית אישרה אירוע סייבר שפגע במערכות פנימיות והורידה מהאוויר את פלטפורמת המשקיעים Trustview עד להודעה חדשה. קבוצת WhiteArmor טוענת שגנבה יותר מ-500 גיגה של נתונים, כולל מיילים ומסמכי KYC, ודורשת כופר של 10 מיליון דולר בקריפטו, טענות ש-Reuters לא הצליחה לאמת ולכן הן אינן מאומתות. גופי השקעה צריכים להזהיר משקיעים מפני הודעות מתחזות בשם קרנות, לחייב אימות טלפוני לכל שינוי פרטי העברה ולבדוק הרשאות ב-Microsoft Dynamics 365 ו-Dataverse.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Insurance Journal",
+   "source_url": "https://www.insurancejournal.com/news/international/2026/12/17/896296.htm",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "FreshBooks הורידה את פלטפורמת הנהלת החשבונות והתשלומים מהאוויר בעקבות איום אבטחה",
+   "body": "FreshBooks השביתה את הפלטפורמה ב-17 בדצמבר, תחילה בתואנה של תחזוקת חירום, ורק למחרת הודתה שמדובר בצעד בלימה בעקבות אירוע אבטחה. לפי דף הסטטוס כל עשרת רכיבי השירות, כולל תשלומים, שכר, חשבוניות ואפליקציות, היו בהשבתה מלאה גם ביום שבת, והחברה לא מסרה מה היה האיום והאם נגנב מידע. עסקים שמשתמשים ב-FreshBooks צריכים לעבור לתהליך חלופי להפקת חשבוניות, להחליף סיסמאות ולבחון חיובים וקישורי תשלום חריגים.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "FreshBooks"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "Quest Diagnostics מדווחת ל-SEC: מידע רפואי של כ-2.45 מיליון מטופלים נחשף דרך מערכת הזמנת הבדיקות",
+   "body": "בדיווח 8-K מ-18 בדצמבר מסרה Quest Diagnostics שתוקף חדר באוקטובר למערכת Quanum Lab Services Manager, שבה ספקי בריאות מזמינים בדיקות מעבדה וצופים בתוצאות. המידע שנחשף עשוי לכלול מספרי Social Security, תוצאות בדיקות וקודי אבחנה, אך לפי החברה לא פרטי בנק או כרטיסי אשראי. ארגוני בריאות צריכים לבחון גישה של צדדים שלישיים לפורטלי הזמנה ותוצאות ולוודא ניטור הרשאות ושימוש חריג בממשקים אלה.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Quest Diagnostics"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i5",
+   "section": "איומים",
+   "title": "WSJ: בנקים גדולים בארה\"ב מעריכים שסין ומדינות נוספות עומדות מאחורי גל המתקפות מבוססות AI נגדם",
+   "body": "לפי דיווח ב-Wall Street Journal מ-17 בדצמבר, כמה מהבנקים הגדולים בארה\"ב הגיעו למסקנה פנימית שגורמים ממלכתיים, בעיקר סין, אחראים לחלק משמעותי מגל המתקפות האחרון, שנראה ממוקד באיסוף מודיעין על המערכת הפיננסית. רבות מהמתקפות נשענו על Artex, פלטפורמה שמתאמת צוותי סוכני AI להפעלת כלי פריצה, ו-CrowdStrike קושרת אותה לקבוצה Vapor Panda, אך ה-FBI לא ייחס את המתקפות על הבנקים רשמית. מוסדות פיננסיים צריכים לקצר את זמני התיקון של מערכות חשופות ולהוסיף כללי זיהוי לסריקות ולתנועה רוחבית אוטומטית ומהירה.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "CrowdStrike"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Next Web",
+   "source_url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Konami: פריצה לחנות Konami Style חשפה עד 2.24 מיליון רשומות לקוחות ועד 6 מיליון רשומות משלוח",
+   "body": "Konami הודיעה שגורם לא מורשה חדר לחנות המקוונת היפנית Konami Style ב-16 בדצמבר, והחנות מושבתת מאז. המידע שעלול להיחשף כולל עד 2.24 מיליון רשומות רישום לקוחות מאז 2003 ועד 6 מיליון רשומות משלוח, וגם קודים דיגיטליים של משחקים, אך לפי החברה לא סיסמאות ולא פרטי כרטיסי אשראי. אתרי מסחר צריכים לצמצם את תקופת שמירת המידע ההיסטורי ולמחוק רשומות לקוחות ומשלוח ישנות שאינן נדרשות.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Konami"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i7",
+   "section": "פגיעויות",
+   "title": "VMware פרסמה את VMSA-2026-0012 עם תיקונים ל-ESX, vCenter, Workstation ו-Fusion",
+   "body": "Broadcom פרסמה ב-17 בדצמבר את עלון VMSA-2026-0012 שמטפל במספר פגיעויות ב-VMware ESX, vCenter, Workstation, Fusion ו-Remote Console, ולפי המרכז הקנדי לסייבר גם VMware Cloud Foundation ו-vSphere Foundation מושפעים בגרסאות שלפני ESXi-9.1.2.0. העלון מגיע ימים ספורים אחרי שפגיעת עקיפת האימות ב-vCenter, CVE-2026-123903, נוספה לקטלוג KEV בגלל ניצול פעיל. ארגונים צריכים למפות את כל שרתי ESXi ו-vCenter, להחיל את העדכונים לפי עלון Broadcom ולוודא שממשקי הניהול אינם נגישים מהאינטרנט.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "VMware",
+    "Broadcom"
+   ],
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Canadian Centre for Cyber Security",
+   "source_url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i8",
+   "section": "זמינות ושירותי ענן",
+   "title": "Microsoft 365: תקלת התחברות באירופה ב-17 בדצמבר, הרביעית תוך שישה ימים, ולא מדובר במתקפה שדווחה",
+   "body": "Microsoft דיווחה על אירוע MO1596765 שבו חלק מהמשתמשים באירופה לא הצליחו להתחבר לאפליקציות Microsoft 365, עם בקשות התחברות חוזרות ושגיאות HTTP 503, והשירות הוכרז כמשוחזר במלואו ב-13:31 UTC. Microsoft לא פרסמה סיבת שורש ולא קשרה את האירוע למתקפת סייבר, ולפי הדיווחים זהו האירוע הרביעי בשירותי Microsoft 365 בתוך שישה ימים. ארגונים צריכים לעקוב אחר Service health במרכז הניהול, להחזיק ערוץ תקשורת חלופי ולתעד את ההשבתות לצורך דרישות SLA.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Windows Report",
+   "source_url": "https://windowsreport.com/microsoft-365-outage-causes-sign-in-issues-triggering-repeated-login-prompts-and-503-errors-across-multiple-apps/",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i9",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare: האטה בתגובות HTTP במספר מרכזי נתונים ובעיות השהיה בהודו, ללא השבתה רחבה",
+   "body": "דף הסטטוס של Cloudflare הציג מאז 17 בדצמבר שירות במצב ירידה חלקית בזמן הפצת תיקון לתגובות HTTP איטיות בכמה מרכזי נתונים, וב-18 בדצמבר דווחו גם השהיה ואובדן חבילות במומבאי ובניו דלהי. Cloudflare לא הציגה את האירועים כמתקפת סייבר ולא דווח על השבתה רחבה של אתרים. ארגונים שנשענים על Cloudflare צריכים לוודא שקיימות התראות על זמני תגובה של האתרים העסקיים ותוכנית מעבר לנתיב חלופי.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "retail",
+    "finance"
+   ],
+   "vendors": [
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "StatusGator",
+   "source_url": "https://statusgator.com/services/cloudflare/outage-history",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "ממשלת אלברטה מאשרת: מידע אישי של תושבים פורסם ברשת אחרי פריצה של 500 גיגה",
+   "body": "ממשלת אלברטה בקנדה הודיעה שקבוצה עבריינית פרסמה ברשת מידע אישי של תושבים לאחר פריצה שכללה כ-500 גיגה של נתונים, כולל שמות, תאריכי לידה, כתובות, מספרי ביטוח בריאות ומספרי Social Insurance. לפי RansomLook הקבוצה Azur Group פרסמה את הטענה כבר ב-12 בדצמבר, ונתוני ההיקף שמפרסם התוקף אינם מאומתים. ארגונים שמחזיקים מידע אזרחי צריכים לבדוק ספקים ושירותי ענן שמחזיקים עותקי נתונים ולהכין הודעת חשיפה מראש.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CTV News",
+   "source_url": "https://www.ctvnews.ca/edmonton/article/cybersecurity-breach-included-albertans-social-insurance-health-care-numbers-province/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "GLS ספרד מאשרת גישה לא מורשית לאקסטרנט, והמידע של ספקים ונמענים נחשף",
+   "body": "חברת השילוח GLS בספרד אישרה גישה לא מורשית לאקסטרנט שלה שחשפה מידע של ספקים ונמענים של משלוחים, בלי לפרט את מספר הנפגעים. לפי הדיווח אין עדיין סימנים לשימוש לרעה במידע, והאירוע מצטרף לשורת מתקפות על חברות בספרד בדצמבר, כולל חברת השילוח SEUR. חברות לוגיסטיקה צריכות להפעיל אימות רב שלבי בכל פורטלי השותפים, לנטר שליפות חריגות של רשומות משלוח ולהזהיר לקוחות מפני הודעות SMS מזויפות על חבילות.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "TodoAlicante",
+   "source_url": "https://www.todoalicante.es/english/joins-spain-black-december-20261219031200-nt.html",
+   "published": "2026-12-19"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "Emperador טוענת לפריצה ל-Bain Capital, טענה שלא אומתה",
+   "body": "לפי אתר המעקב Breachsense, קבוצת Emperador פרסמה ב-18 בדצמבר טענה לפריצה ל-Bain Capital, קרן ההשקעות האלטרנטיביות מבוסטון, עם דליפה קטנה מאוד בהיקף מדווח של כ-768KB. Bain Capital לא הגיבה בפומבי והטענה אינה מאומתת, אך Emperador פעילה במיוחד בחודשים האחרונים ופרסמה גם את Fannie Mae. קרנות השקעה צריכות לבדוק חשיפת מיילים וחשבונות של עובדים, להתריע לחברות הפורטפוליו ולחזק אימות בקשות כספיות.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Breachsense",
+   "source_url": "https://www.breachsense.com/breaches/bain-capital-data-breach/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "Emperador פרסמה את ענקית המשכנתאות Fannie Mae באתר ההדלפות, ללא אישור מהחברה",
+   "body": "קבוצת Emperador טוענת שתקפה את Fannie Mae ופרסמה אותה באתר ההדלפות שלה ב-15 בדצמבר, כחלק מ-34 קורבנות שהקבוצה טענה להם ב-60 הימים האחרונים. Fannie Mae לא אישרה את האירוע, ו-SOCRadar מציינת שלא מצאה התאמות ביומני גונבי מידע, כך שהטענה אינה מאומתת. הפריט בן חמישה ימים, ומופיע בגלל היעדר אירועים חדשים בענף הנדל\"ן ב-24 השעות האחרונות. חברות משכנתאות ונדל\"ן צריכות לנטר הודעות מתחזות ללווים ולוודא אימות כפול לשינויי פרטי חשבון בנק.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SOCRadar",
+   "source_url": "https://socradar.io/data-breach/fannie-mae-emperador-ransomware-2026/",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "חברת ניהול הנדל\"ן Princeton Management דיווחה על דליפה שכללה מספרי Social Security ופרטי חשבונות",
+   "body": "רשומה באתר התובע הכללי של מסצ'וסטס, שפורסמה ב-15 בדצמבר, מראה ש-Princeton Management דיווחה על אירוע שבו נחשפו שמות, מספרי Social Security, מספרי רישיון נהיגה ופרטי חשבונות פיננסיים. מועדי האירוע ומספר הנפגעים לא פורסמו. חברות ניהול נכסים שמחזיקות מסמכי שוכרים צריכות להצפין קבצי KYC ושכירות, להגביל גישה אליהם ולמחוק עותקים שאינם נדרשים.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Strauss Borrelli",
+   "source_url": "https://straussborrelli.com/2026/12/16/princeton-management-data-breach-investigation/",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "מתקפה על ספקית הבריאות Vimo: מידע של 63 אלף לקוחות בבורסת הביטוח של אילינוי נחשף",
+   "body": "מתקפה על Vimo, שמספקת את מערכות ההרשמה לכמה בורסות ביטוח בריאות מדינתיות בארה\"ב, השביתה אתרים בכמה מדינות בעיצומה של תקופת ההרשמה, ובאילינוי נחשף מידע של 63,126 לקוחות. Pennsylvania ו-Illinois החזירו את הפלטפורמות לפעילות, ומועדי ההרשמה הוארכו. ארגונים צריכים לבדוק ספקי SaaS שמחזיקים מידע לקוחות בשמם ולוודא שבחוזה יש חובת דיווח מהיר ותוכנית המשכיות.",
+   "severity": "בינוני",
+   "sectors": [
+    "health",
+    "tech"
+   ],
+   "vendors": [
+    "Vimo"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Chicago Sun-Times",
+   "source_url": "https://chicago.suntimes.com/crime/2026/12/16/personal-information-of-63k-illinois-residents-exposed-in-health-insurance-marketplace-cyberattack",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i16",
+   "section": "זמינות ושירותי ענן",
+   "title": "מערכת התשלומים של מדינת אילינוי חזרה לפעול אחרי אירוע הסייבר אצל ספקית CGI",
+   "body": "מערכת SAMS של המבקר הכללי באילינוי, שמטפלת בתשלומי המדינה לספקים, גמלאים וארגוני רווחה, הושבתה אחרי שספקית התוכנה CGI זיהתה פעילות חשודה בפלטפורמת CGI Advantage, ולפי הדיווח השחזור המלא הושלם ב-17 בדצמבר. CGI מסרה שלא מצאה ראיות לגניבת מידע לקוחות, אך ביקורות קודמות באילינוי הצביעו על פערים בפיקוח על אבטחת ספקים. ארגונים צריכים לבחון את התלות בספקי ERP מנוהלים ולתרגל תשלומים ידניים למקרה השבתה.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "vendors": [
+    "CGI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "WGLT",
+   "source_url": "https://www.wglt.org/illinois/2026-12-17/a-cybersecurity-incident-took-down-the-comptrollers-payment-system-dozens-of-other-state-agencies-may-still-be-at-risk",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i17",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Yotpo: Barnes & Noble ו-Ledger בין הנפגעים, ו-Ledger השעתה את האינטגרציה",
+   "body": "רשימת הלקוחות שנפגעו מהפריצה לחברה הישראלית Yotpo ממשיכה לגדול וכוללת את Barnes & Noble, Paper Source ו-Ledger, לצד רשתות באוסטרליה כמו David Jones ו-Kathmandu. לפי Yotpo האירוע נבלם עד 14 בדצמבר, המידע שנחשף כולל שמות, מיילים, טלפונים ופרטי הזמנות אך לא מידע פיננסי, והחברה טרם זיהתה את התוקף ולא פרסמה מספר כולל. חברות שמשתמשות ב-Yotpo צריכות לבדוק אילו נתונים הוזרמו לשירות, להחליף מפתחות API ולהזהיר לקוחות מפני פישינג בנושא הזמנות.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Yotpo",
+    "Ledger"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "CyberDelegate",
+   "source_url": "https://www.cyberdelegate.com/yotpo-data-breach-exposes-customer-data-across-multiple-global-retailers/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i18",
+   "section": "ישראל",
+   "title": "מערך הסייבר מזהיר מגל הודעות מתחזות למשטרת ישראל שמטרתן גניבת כספים",
+   "body": "מערך הסייבר הלאומי פרסם אזהרה מפני הודעות שמתחזות למשטרת ישראל ומנסות לגרום לנמענים למסור פרטים או להעביר כסף, ומבקש לדווח על הודעות כאלה למוקד 119. במקביל עיריית באר שבע הזהירה מפני הונאה שמכוונת למבקשי היתרי בנייה. ארגונים צריכים להעביר לעובדים תזכורת שמשטרה וגופי ממשל אינם דורשים תשלום בהודעה, ולוודא שקיים ערוץ פנימי מהיר לדיווח על הודעות חשודות.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "וואלה",
+   "source_url": "https://www.walla.co.il/tech/privacy-and-security/383966301",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i19",
+   "section": "ישראל",
+   "title": "Palo Alto Networks תרכוש את הסטארט-אפ הישראלי Clutch Security לאבטחת זהויות של סוכני AI",
+   "body": "Palo Alto Networks הודיעה על כוונתה לרכוש את Clutch Security הישראלית, שמתמחה באבטחת זהויות שאינן אנושיות, והטכנולוגיה תשולב בפלטפורמת Prisma AIRS. תנאי העסקה לא פורסמו, ולפי TechCrunch מדובר בכ-500 מיליון דולר, נתון שהחברות לא אישרו, ובמקביל דווח ש-CrowdStrike קרובה לרכישת Novee הישראלית. ארגונים צריכים למפות חשבונות שירות, מפתחות API וסוכני AI עם הרשאות בסביבת הענן ולקבוע בעלים לכל זהות כזו.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Palo Alto Networks",
+    "Clutch Security",
+    "CrowdStrike"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist CTech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i20",
+   "section": "ישראל",
+   "title": "חברות הסייבר הישראליות גייסו 5.1 מיליארד דולר ב-2026 בפחות סבבים",
+   "body": "לפי נתונים שפרסמה CTech, חברות סייבר ישראליות גייסו בשנת 2026 כ-5.1 מיליארד דולר ב-96 סבבים, לעומת 136 סבבים בשנה הקודמת, וחמש חברות הפכו ליוניקורן. הנתונים מצביעים על ריכוז ההון בפחות חברות, מה שמחייב קרנות וחממות להעמיק את בדיקות הנאותות הטכנולוגיות. קרנות הון סיכון וחממות צריכות לכלול בדיקת בשלות אבטחה ופרטיות בכל השקעה ולוודא שחברות הפורטפוליו עומדות בדרישות תיקון 13.",
+   "severity": "מידע",
+   "sectors": [
+    "incubator",
+    "tech",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist CTech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/b1cbidsxmx",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i21",
+   "section": "איומים",
+   "title": "CYFIRMA: פרסומי כופרה נגד ענף הרכב עלו ב-48 אחוז ברבעון השלישי, וסוכנויות רכב הן היעד המרכזי",
+   "body": "דוח CYFIRMA מ-15 בדצמבר מונה 108 פרסומים של קבוצות כופרה נגד ענף הרכב ברבעון השלישי של 2026, עלייה של 48 אחוז לעומת הרבעון הקודם, מהם 28 נגד סוכנויות וקבוצות דילרים ו-15 נגד יצרניות רכב. הדוח מציין שהתאריכים משקפים את מועד הפרסום באתרי ההדלפה ולא את מועד המתקפה. הפריט בן חמישה ימים ומופיע בגלל היעדר אירועים חדשים בענף. יבואני רכב וסוכנויות צריכים לבדוק גישת ספקי DMS, לחזק גיבויים מנותקים ולנטר כניסות מרחוק של טכנאים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CYFIRMA via Hendry Adrian",
+   "source_url": "https://cyber.hendryadrian.com/article/21786/cyfirma-report-automotive-ransomware-leak-site-listings-rose-48-in-q3-2026",
+   "published": "2026-12-15"
+  },
+  {
+   "id": "i22",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "AI Hulud: מעל 300 חבילות npm ו-PyPI זדוניות מכוונות לסוכני AI לכתיבת קוד",
+   "body": "חוקרים חשפו קמפיין שרשרת אספקה בשם AI Hulud שמפרסם חבילות npm ו-PyPI מתחזות, שנועדו להיבחר ולהיות מותקנות על ידי סוכני AI לכתיבת קוד, ונכון לדיווח זוהו יותר מ-300 חבילות והקמפיין מוסיף גרסאות חדשות מדי יום. הפריט בן שבוע ומופיע בגלל היעדר אירועי שרשרת אספקה חדשים בתחום הפיתוח. צוותי פיתוח צריכים לחייב רשימת חבילות מאושרות לסוכני AI, לחסום התקנה אוטומטית ללא בדיקה ולסרוק תלויות חדשות לפני מיזוג.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "npm",
+    "PyPI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Daily AI Report",
+   "source_url": "https://dailyai.report/story/82b37bf3-2b84-4949-a3df-e96d591492dc",
+   "published": "2026-12-13"
+  },
+  {
+   "id": "i23",
+   "section": "רגולציה בעולם",
+   "title": "צרפת אישרה סופית את חוק יישום NIS2, שכולל גם את הנחיית CER והתאמות ל-DORA",
+   "body": "הפרלמנט הצרפתי אישר סופית ב-15 בדצמבר את החוק שמיישם את NIS2, את הנחיית CER ואת ההתאמות הנלוות ל-DORA, אך רבות מהחובות יתבהרו רק לאחר פרסום צווי היישום. חברות ישראליות עם פעילות, לקוחות או ספקים בצרפת עשויות להיכלל בהיקף החוק כגופים חיוניים או חשובים. יש למפות את הפעילות בצרפת, לבדוק סיווג תחת NIS2 ולהיערך לחובות דיווח אירועים וניהול סיכוני שרשרת אספקה.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital",
+    "logistics",
+    "health",
+    "energy",
+    "tech",
+    "industry"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Lexology",
+   "source_url": "https://www.lexology.com/library/detail.aspx?g=b000d240-3066-48a9-87ff-1fc97ef9ff88",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i24",
+   "section": "רגולציה בעולם",
+   "title": "DORA: מרשם ההסדרים עם ספקי ICT לשנת 2027 צריך לשקף את המצב נכון ל-31 בדצמבר",
+   "body": "לפי לוח המועדים של DORA, מרשם ההסדרים החוזיים עם ספקי שירותי ICT שיוגש ב-2027 צריך לשקף את המצב נכון ל-31 בדצמבר 2026. גופים פיננסיים באיחוד האירופי וספקים שלהם צריכים לוודא שהמרשם מעודכן בכל החוזים, כולל ספקי ענן וספקי משנה. חברות טכנולוגיה ישראליות שמספקות שירותים לבנקים וחברות השקעה אירופיות צריכות להיערך לבקשות מידע מלקוחותיהן לקראת המועד.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Nexus GRC",
+   "source_url": "https://academy.nexusgrc.net/en/blog/grc-compliance-news-december-2026-ai-act-dora-nis2",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לוודא שלספקי האנרגיה, התדלוק וציי הרכב יש נוהל חלופי לתשלום ותדלוק במקרה השבתה דומה לזו של Orlen.",
+  "להזהיר משקיעים ולקוחות מפני הודעות מתחזות בשם קרנות השקעה ולחייב אימות טלפוני לכל שינוי פרטי העברה.",
+  "למפות שימוש ב-FreshBooks, Yotpo ו-Vimo בארגון ובקרב ספקים, להחליף מפתחות API וסיסמאות ולבדוק חיובים חריגים.",
+  "להחיל את עדכוני VMSA-2026-0012 על ESX ו-vCenter ולוודא שממשקי הניהול אינם חשופים לאינטרנט.",
+  "להגביל סוכני AI לכתיבת קוד לרשימת חבילות מאושרת ולסרוק תלויות חדשות לפני מיזוג.",
+  "לבדוק את סיווג הפעילות בצרפת תחת NIS2 ולעדכן את מרשם ספקי ה-ICT לפי DORA לקראת 31 בדצמבר."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-31",
+   "title": "תאריך הייחוס למרשם ההסדרים עם ספקי ICT לפי DORA",
+   "source_url": "https://academy.nexusgrc.net/en/blog/grc-compliance-news-december-2026-ai-act-dora-nis2"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Cloudflare מפסיקה את שירות 1.1.1.1 בבלגיה",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-20T04:38:02Z"
+}
