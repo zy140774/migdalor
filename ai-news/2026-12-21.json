@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-21",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "פריצה לספק מערכות ההזמנות של רשתות המלונות בישראל: פרטי אורחים נחשפו ומופצות הודעות התחזות",
+  "body": "האקרים חדרו למערכת ניהול הזמנות של ספק חיצוני שמשמש את רוב רשתות המלונות הגדולות בישראל ומלונות בעולם, ופרטי אורחים שטרם הגיעו נחשפו. מערך הסייבר הלאומי והתאחדות המלונות מזהירים מהודעות וואטסאפ שכוללות פרטי הזמנה אמיתיים ודורשות פרטי אשראי, והיקף הדליפה עדיין לא ידוע.",
+  "source_name": "TheMarker",
+  "source_url": "https://www.themarker.com/news/2026-12-20/ty-article/.premium/000001a2-9454-d678-aff2-fffc40ca0000"
+ },
+ "summary": [
+  "פריצה לספק מערכות ההזמנות של רשתות המלונות בישראל חשפה פרטי אורחים, ובמקביל דווח על דליפות בספרייה הלאומית דרך ActiveTrail ובעמותת אלו\"ט.",
+  "פגיעות עקיפת האימות CVE-2026-127227 ב-Keycloak מנוצלת לפי הדיווחים להשתלטות על חשבונות מנהל ויש לשדרג ל-26.8.3.",
+  "CISA הוסיפה ל-KEV שמונה פגיעויות מנוצלות ב-Mitel MiCollab, והמועד הפדרלי לתיקון הוא היום.",
+  "מפעילת הגרעין הקוריאנית KHNP דיווחה על גניבת פרטי כ-17 אלף עובדים דרך חולשת אימות במערכת אינטרנט.",
+  "באוסטרליה נמשך גל התקיפות עם אירועים במשרד הפנים, ב-Kmart וב-Aldi.",
+  "Booking.com ו-Deloitte מדווחות על דליפות, הראשונה דרך ספק אימות זהות והשנייה של רשומות שכר של 389,450 עובדים."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "ישראל",
+   "title": "פריצה למערכת הזמנות של ספק שמשרת את רוב רשתות המלונות בישראל: פרטי אורחים נחשפו ומופצות הודעות התחזות",
+   "body": "האקרים חדרו למערכת ניהול הזמנות של ספק חיצוני שמשמש רשתות מלונות בישראל ובעולם, ולפי ynet מדובר ב-Priority Hospitality (Silverbyte), פרט שהחברה עוד לא אישרה. בין הרשתות שהושפעו לפי הדיווחים פתאל, דן ואטלס, ומערך הסייבר הלאומי והתאחדות המלונות מזהירים מהודעות וואטסאפ שכוללות פרטי הזמנה אמיתיים ודורשות פרטי אשראי. ארגונים שעובדים עם ספקי PMS והזמנות צריכים לבדוק את חשיפתם, להזהיר לקוחות ועובדים ולהיערך לחובות הדיווח לפי תיקון 13.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Priority",
+    "Silverbyte"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "TheMarker",
+   "source_url": "https://www.themarker.com/news/2026-12-20/ty-article/.premium/000001a2-9454-d678-aff2-fffc40ca0000",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "פגיעות קריטית ב-Keycloak מנוצלת לפי הדיווחים להשתלטות על חשבונות, כולל חשבונות מנהל",
+   "body": "BleepingComputer מדווח שפגיעות עקיפת האימות CVE-2026-127227 ב-Keycloak, בדירוג CVSS 9.6, מנוצלת בתקיפות, וצוותי תגובה חוקרים אירועים שבהם היא שימשה ככל הנראה לגישה ראשונית. הפגיעות משפיעה על שרתים עם ספק זהות חיצוני (identity brokering) ומאפשרת התחברות כמשתמש מקומי אחר, וקיים קוד PoC פומבי. יש לשדרג ל-Keycloak 26.8.3 או לגרסאות המתוקנות של Red Hat build of Keycloak ו-RH-SSO, כי אין מעקף מתועד.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Keycloak",
+    "Red Hat"
+   ],
+   "cves": [
+    "CVE-2026-127227"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "מפעילת הגרעין הקוריאנית KHNP: האקר ניצל חולשת אימות ושלף פרטים של כ-17 אלף עובדים",
+   "body": "Korea Hydro and Nuclear Power הודיעה ב-20 בדצמבר שתוקף חיצוני ניצל חולשה בתהליך האימות של מערכת אינטרנט ב-17 בדצמבר וצפה בשמות, מספרי עובד, מחלקות ושלוחות של כ-17 אלף עובדים. לפי החברה רשת הבקרה של הכורים מופרדת פיזית ולא נפגעה, ובאותו יום דווח גם על פריצה ל-HRD Korea שהעלתה את מספר הנפגעים הכולל לכ-98 אלף. ארגוני תשתית צריכים לבדוק מנגנוני אימות במערכות פורטל חשופות לאינטרנט ולוודא הפרדה בין רשתות IT ו-OT.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "KHNP"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Korea JoongAng Daily",
+   "source_url": "https://www.koreajoongangdaily.com/business/cyberattack-leaks-personal-data-of-17000-employees-at-koreas-nuclear-operator/13032169",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i4",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה ל-KEV שמונה פגיעויות מנוצלות ב-Mitel MiCollab ו-MiVoice Business, והמועד הפדרלי לתיקון הוא היום",
+   "body": "CISA הוסיפה ב-18 בדצמבר שמונה פגיעויות של Mitel לקטלוג KEV עם מועד תיקון פדרלי ל-21 בדצמבר, ו-Mitel אישרה ניצול פעיל בעדכון 3.0 של MISA-2026-0015. בין הפגיעויות מופיעות הזרקת פקודות והסלמת הרשאות, כולל CVE-2026-146888 שניתנת לניצול ללא אימות. ארגונים עם מערכות טלפוניה של Mitel צריכים להתקין MiCollab 10.3 HF1 ואת עדכון MiVB SVI, ולבדוק סימני חדירה בשרתים החשופים.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "logistics",
+    "realestate"
+   ],
+   "vendors": [
+    "Mitel"
+   ],
+   "cves": [
+    "CVE-2026-146888",
+    "CVE-2026-146859",
+    "CVE-2026-155117",
+    "CVE-2026-155111"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "Brandefense",
+   "source_url": "https://brandefense.io/security-news/mitel-micollab-misa-2026-0015-cisa-kev-alert/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "גל התקיפות באוסטרליה: משרד הפנים הוריד פורטלים מהאוויר, Kmart אישרה דליפה דרך Yotpo ו-Aldi מדווחת על אירוע אבטחה",
+   "body": "משרד הפנים האוסטרלי (Home Affairs) הודיע ב-20 בדצמבר על אירוע סייבר במספר מצומצם של שירותים מקוונים שאינם ליבתיים והוריד טפסים ופורטלים מהאוויר כאמצעי זהירות. Kmart הודיעה שנחשפו שמות, כתובות דוא\"ל, מספרי הזמנה והיסטוריית רכישות דרך הספק Yotpo, ו-Aldi אישרה אירוע שפגע ביישומים פנימיים ובחלק ממערכות הספקים בלי לשבש את שרשרת האספקה. קמעונאים צריכים למפות ספקי SaaS עם גישה לנתוני לקוחות ולהזהיר לקוחות מפני פישינג ממוקד.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "logistics"
+   ],
+   "vendors": [
+    "Yotpo"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Express Tribune",
+   "source_url": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Booking.com מזהירה: ספק אימות זהות חיצוני נפרץ ופרטי מסמכי זיהוי ותמונות סלפי עלולים להיחשף",
+   "body": "Booking.com הודיעה ללקוחות שגורם לא מורשה אולי ניגש למידע שנמסר לספק אימות זהות חיצוני, כולל פרטי מסמכי זיהוי, תמונות שהועלו לאימות ותוצאות הבדיקה. החברה לא ציינה את שם הספק, את מספר הנפגעים או את מועד הפריצה, ואומרת שמערכותיה שלה לא נפגעו. ארגונים שמשתמשים בספקי KYC ואימות זהות צריכים לבדוק את תנאי שמירת הנתונים אצלם ולצמצם את משך השמירה של מסמכי זיהוי.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "retail"
+   ],
+   "vendors": [
+    "Booking.com"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "Deloitte בארה\"ב: רשומות שכר של 389,450 עובדים, כולל מספרי Social Security ופרטי בנק, נחשפו",
+   "body": "לפי דיווח לתובע הכללי של טקסס, פריצה לרשומות השכר הפנימיות של Deloitte בארה\"ב פגעה ב-389,450 בני אדם, והמידע כולל שמות, מספרי Social Security, תאריכי לידה, פרטי שכר ובחלק מהמקרים חשבונות בנק. החברה זיהתה את האירוע בספטמבר, לא ייחסה אותו לגורם מסוים ומסרה שלקוחות לא נפגעו. ארגונים צריכים לבחון את בקרות הגישה למערכות שכר ומשאבי אנוש, שהן יעד מועדף לגניבת זהויות.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Deloitte"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i8",
+   "section": "ישראל",
+   "title": "הספרייה הלאומית: פרטי מנויים דלפו דרך ספק הדיוור ActiveTrail, ובמקביל דיווח על דליפה בעמותת אלו\"ט",
+   "body": "הספרייה הלאומית הודיעה למנוייה שפרטיהם ככל הנראה דלפו מחברת ActiveTrail, שמשמשת אותה לשליחת ניוזלטרים והודעות SMS, והמידע כולל שמות, כתובות דוא\"ל ולחלק מהנמענים טלפון ועיר. לפי הספרייה אין בידי הספק מידע פיננסי ומערכותיה לא נפגעו, ובמקביל דווח על דליפת שמות, טלפונים ודוא\"ל בעמותת אלו\"ט שמקורה טרם התברר. ארגונים שמשתמשים בפלטפורמות דיוור צריכים לבדוק אם הם לקוחות של ActiveTrail ולהזהיר את הנמענים מהונאות מותאמות אישית.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "ActiveTrail"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ynet",
+   "source_url": "https://www.ynet.co.il/news/article/rygvxkbw7l",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i9",
+   "section": "איומים",
+   "title": "תוקפים מפרסמים תיקונים מזויפים ב-GitHub Issues של OpenAI Codex ו-Claude Code שמתקינים נוזקה",
+   "body": "חוקר מנה 50 תגובות זדוניות מ-36 חשבונות ב-45 מאגרים, שבהן מוצע למפתחים שדיווחו על באג להריץ פקודת PowerShell שמורידה קובץ הרצה המתחזה לכלי WinObj של Microsoft. במקרה אחד לפחות נראה שהמפתח הריץ את הפקודה, ואין עדות לפגיעה בהפצות הרשמיות של הכלים. יש להנחות מפתחים לא להריץ פקודות מתגובות בפורומים ובמאגרים ציבוריים ולנטר הרצות PowerShell חריגות בתחנות פיתוח.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "GitHub",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "published": "2026-12-19"
+  },
+  {
+   "id": "i10",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "חמש פגיעויות ב-LiteLLM Proxy: כל מפתח וירטואלי תקף יכול לגנוב את מפתח המאסטר ומפתחות ספקי ה-AI",
+   "body": "מפתחי LiteLLM פרסמו ב-18 בדצמבר חמש הודעות אבטחה, שתיים מהן קריטיות, והמובילה GHSA-6g5v-v6mm-qqfv בדירוג CVSS 9.9 מאפשרת למפתח בעל הרשאות נמוכות לעקוף אימות בקשות ולחשוף את מפתח המאסטר וסודות הסביבה. גרסאות מתוקנות שוחררו באותו יום ולא דווח על ניצול לפני השחרור. ארגונים שמפעילים LiteLLM כשער ל-AI צריכים לעדכן, להחליף את מפתח המאסטר ומפתחות הספקים ולבדוק את יומני השימוש.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "LiteLLM",
+    "BerriAI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i11",
+   "section": "איומים",
+   "title": "100 חודשי מאסר לאזרח רוסי שמימן את קבוצת Sector16 שתקפה מערכות SCADA בתחום הנפט והגז",
+   "body": "Artem Revenskii, בן 31 ממוסקבה, נידון בארה\"ב ל-100 חודשי מאסר על קשירת קשר עם קבוצת Sector16 הנתמכת בידי ממשלת רוסיה, שפרצה בין מרץ לאוקטובר 2025 לכמה מערכות SCADA במתקני נפט וגז בארה\"ב ובאירופה. לפי משרד המשפטים האמריקאי הוא פעל בעיקר כמממן ומתווך גישה. ארגוני תשתית ואנרגיה צריכים לוודא שממשקי SCADA אינם חשופים לאינטרנט ושהגישה אליהם מחייבת אימות חזק.",
+   "severity": "מידע",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i12",
+   "section": "זמינות ושירותי ענן",
+   "title": "מערכות דמי האבטלה בכמה מדינות בארה\"ב עדיין מוגבלות, ומינהל הביטוח הלאומי האמריקאי ניתק את החיבורים אליהן",
+   "body": "ה-Social Security Administration ניתק זמנית את החיבורים למערכות ביטוח האבטלה של המדינות כדי למנוע התפשטות של גל המתקפות שהחל ב-4 בדצמבר, ולפי CNBC מדינות כמו קנזס, מרילנד, מיזורי וטקסס עדיין מגבילות את הגישה למערכות המקוונות. זהו אירוע זמינות שנגרם ממתקפות סייבר, ומספר מדינות לא קבעו מועד חזרה מלא. ארגונים שתלויים בממשקים לגופי ממשל צריכים להחזיק תהליכי אימות חלופיים למקרה של ניתוק.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "קרן הנדל\"ן Vornado Realty Trust שולחת הודעות דליפה: מספרי Social Security ופרטי חשבונות פיננסיים נחשפו",
+   "body": "Vornado Realty Trust שלחה ב-18 בדצמבר מכתבי הודעה שלפיהם נחשפו שמות, מספרי Social Security ומידע על חשבונות פיננסיים, לפי דיווח לרגולטור במסצ'וסטס. החברה מסרה שאיפסה הרשאות, הוסיפה ניטור והקשיחה בקרות גישה, אך לא ציינה מתי התרחש האירוע, כיצד ומה מספר הנפגעים. חברות נדל\"ן צריכות להתייחס למידע של שוכרים ומשקיעים כמידע רגיש ולהזהיר מפני הונאות שינוי פרטי תשלום.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate",
+    "capital"
+   ],
+   "vendors": [
+    "Vornado Realty Trust"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Massachusetts Office of Consumer Affairs",
+   "source_url": "https://www.mass.gov/doc/2026-2283-vornado-realty-trust/download",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "שתי חברות ניהול נכסים בדרום אפריקה, Pretor Group ו-Angor, מדווחות על אירועי סייבר",
+   "body": "Pretor Group החלה ב-15 בדצמבר להודיע ללקוחות על אירוע שפגע בשרתים שמארחים את שירותיה המקוונים ולא שללה חשיפה של כתובות דוא\"ל, ו-Angor Management דיווחה על אירוע מ-11 בדצמבר בלי ממצא על גישה למידע אישי. שתי החברות מנהלות יחד יותר מ-120 אלף יחידות דיור. הפריט ותיק מ-24 השעות האחרונות ונכלל בשל מיעוט אירועים חדשים בענף הנדל\"ן, והלקח הוא לאמת כל בקשה לשינוי פרטי תשלום בערוץ מוכר.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [
+    "Pretor Group",
+    "Angor Management"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "MyBroadband",
+   "source_url": "https://mybroadband.co.za/news/security/683881-people-who-own-houses-in-complexes-and-estates-exposed-by-two-data-breaches-at-prominent-managing-agents.html",
+   "published": ""
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "Atlas Copco ניתקה את היישומים החשופים לאינטרנט בעקבות אירוע סייבר, והחזרה נעשית בהדרגה",
+   "body": "קבוצת התעשייה השוודית Atlas Copco דיווחה ב-14 בדצמבר על אירוע סייבר והפעלת צעדי טיפול, וניתקה את היישומים החשופים לאינטרנט עד להחזרת שלמות המערכות. החברה לא פרסמה את סוג המתקפה או מועד סיום, ולפי הדיווחים אף קבוצת כופרה לא לקחה אחריות. הפריט בן שבעה ימים ונכלל כי לא דווח בגיליונות קודמים, וארגונים שעובדים עם פורטלי שירות של Atlas Copco צריכים להיערך לזמינות חלקית.",
+   "severity": "בינוני",
+   "sectors": [
+    "industry",
+    "logistics"
+   ],
+   "vendors": [
+    "Atlas Copco"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Atlas Copco",
+   "source_url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "ספקית תוכנת המסחר המקוון הגרמנית Afterbuy הותקפה, המערכת ירדה ונתונים כנראה הוצאו",
+   "body": "Afterbuy מקרפלד הורידה את המערכת מהאוויר ב-17 בדצמבר לאחר שזיהתה סימני תקיפה, והודיעה שהיא מניחה שנתונים יצאו ממערכותיה, אך עוד לא פירטה אילו. סוחרים שעובדים דרכה נאלצו לטפל בהזמנות, משלוחים וחשבוניות ידנית, וסנכרון המלאי בין ערוצים נפגע. סוחרים שמשתמשים בפלטפורמה צריכים לבדוק את חובת הדיווח העצמאית שלהם לרגולטור תוך 72 שעות.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "logistics",
+    "tech"
+   ],
+   "vendors": [
+    "Afterbuy"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "wortfilter.de",
+   "source_url": "https://wortfilter.de/afterbuy-ausfall-update/",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i17",
+   "section": "אירועים בארגונים",
+   "title": "Rolex באוסטרליה מאשרת שנתוני לקוחות הועתקו ממערכות שמופעלות בידי Rolex SA",
+   "body": "הזרוע האוסטרלית של Rolex הודיעה שגורם לא ידוע ניגש למערכות שמופעלות בידי Rolex SA והעתיק נתוני לקוחות, וההודעות ללקוחות החלו ב-18 בדצמבר. המידע כולל שמות, טלפונים, כתובות ודוא\"ל, ולפי החברה לא נחשפו סיסמאות או פרטי בנק. קמעונאי יוקרה צריכים להזהיר לקוחות מפני פישינג שמנצל את פרטי הרכישה.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Rolex"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/rolex-australia-data-breach",
+   "published": ""
+  },
+  {
+   "id": "i18",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של Microsoft 365, Azure, AWS או Google ב-24 השעות האחרונות, Cloudflare מנטרת בעיית ביצועים בסאו פאולו",
+   "body": "לא נמצאו דיווחים על השבתה רחבה של שירותי הענן המרכזיים ב-20 בדצמבר. Cloudflare דיווחה על בעיית ביצועים ברשת בסאו פאולו שבברזיל שהייתה במצב ניטור ב-20 בדצמבר, תקלה אזורית בלבד, ולא נמסר שמדובר במתקפת סייבר. מומלץ להמשיך לעקוב אחר דפי הסטטוס הרשמיים לקראת עומסי סוף השנה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cloudflare Status",
+   "source_url": "https://www.cloudflarestatus.com/history",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i19",
+   "section": "רגולציה בעולם",
+   "title": "ENISA פרסמה טיוטת הנחיה טכנית להגנה מפני איומים מבוססי AI לגופים תחת NIS2, והערות עד 21 בינואר",
+   "body": "ENISA פרסמה טיוטת Technical Advisory on Defending against AI-Powered Threats שמיועדת לגופים חיוניים וחשובים תחת NIS2, וניתן להגיש הערות עד 21 בינואר 2027. לפי הפרשנות הטיוטה צפויה לשמש רשויות לאומיות כנקודת ייחוס לאמצעים הנדרשים לפי סעיף 21. חברות ישראליות שפועלות באיחוד צריכות לבחון את הטיוטה ולשקול הגשת הערות.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance",
+    "energy",
+    "logistics"
+   ],
+   "vendors": [
+    "ENISA"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "ENISA",
+   "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+   "published": ""
+  },
+  {
+   "id": "i20",
+   "section": "רגולציה בישראל",
+   "title": "גל הדליפות בישראל מחדד את חובת הדיווח: העיצום הראשון לפי תיקון 13 הוטל בגין אי דיווח על אירוע אבטחה חמור",
+   "body": "על רקע הדליפות במלונות, בספרייה הלאומית ובעמותת אלו\"ט, כדאי לזכור שהעיצום הכספי הראשון שהטילה הרשות להגנת הפרטיות מכוח תיקון 13, בסך 256 אלף ש\"ח על מכבי, ניתן ביולי 2026 בגין אי דיווח מיידי על אירוע אבטחה חמור. העיצומים לפי התיקון מוגבלים לחמישה אחוזים ממחזור העסקאות השנתי. ארגונים שנפגעו דרך ספק צריכים לבחון מיד את חובת הדיווח לרשות ולא להמתין לדיווח של הספק.",
+   "severity": "גבוה",
+   "sectors": [
+    "realestate",
+    "logistics",
+    "automotive",
+    "capital",
+    "tech",
+    "incubator"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "שבלת עורכי דין",
+   "source_url": "https://www.shibolet.com/%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%90%D7%9B%D7%99%D7%A4%D7%94-%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA-%D7%AA%D7%99%D7%A7%D7%95%D7%9F-13-%D7%94%D7%A8%D7%A9%D7%95/",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לבדוק מול ספקי PMS, הזמנות ודיוור (כולל Silverbyte ו-ActiveTrail) אם מידע של הארגון או לקוחותיו נחשף, ולתעד החלטה על דיווח לרשות להגנת הפרטיות.",
+  "לאתר שרתי Keycloak עם ספק זהות חיצוני ולשדרג ל-26.8.3 או לגרסת Red Hat המתוקנת עוד היום.",
+  "לוודא התקנת MiCollab 10.3 HF1 ועדכון MiVB SVI בכל מערכות Mitel ולבדוק סימני חדירה.",
+  "לעדכן את LiteLLM Proxy ולהחליף את מפתח המאסטר ומפתחות ספקי ה-AI.",
+  "להפיץ לעובדים ולקוחות אזהרה מפני הודעות וואטסאפ ו-SMS שמשתמשות בפרטי הזמנה אמיתיים ודורשות פרטי אשראי.",
+  "להנחות מפתחים לא להריץ פקודות PowerShell מתגובות ב-GitHub Issues ולנטר הרצות חריגות בתחנות פיתוח."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-21",
+   "title": "מועד התיקון הפדרלי של CISA לשמונה פגיעויות Mitel MiCollab ו-MiVoice Business",
+   "source_url": "https://brandefense.io/security-news/mitel-micollab-misa-2026-0015-cisa-kev-alert/"
+  },
+  {
+   "date": "2027-01-21",
+   "title": "סיום הערות הציבור לטיוטת ENISA על הגנה מפני איומים מבוססי AI לגופים תחת NIS2",
+   "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-21T04:37:33Z"
+}
