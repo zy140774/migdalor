@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-22",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Ivanti השעתה את שירות ה-ITSM בענן אחרי שפרטי גישה של לקוחות נגנבו ושימשו לחדירה ל-Microsoft 365",
+  "body": "Ivanti השעתה ב-21 בדצמבר את כל סביבות ה-ITSM בענן לאחר שתוקפים ניגשו למאגר פרטי גישה שלקוחות שיתפו עם הפלטפורמה. Microsoft מייחסת את הפעילות לקמפיין Storm-3429 שמופעל בכלי תקיפה מבוססי AI. לקוחות צריכים להחליף מיד סודות של Exchange, Graph ו-Entra ID ולבדוק יומני התחברות של אפליקציות.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+ },
+ "summary": [
+  "Ivanti השעתה את ה-ITSM בענן אחרי שפרטי גישה של לקוחות שימשו לחדירה ל-Microsoft 365, ו-Microsoft מקשרת זאת ל-Storm-3429.",
+  "בישראל, רשת דן דיווחה על פריצת API אצל ספק מערכת ההזמנות, ו-Coinbase מדווחת על דליפה אצל הספקית הישראלית AU10TIX.",
+  "1Password חשפה שראיון עבודה מזויף ו-release tag לא מוגן הובילו לקוד זדוני בייצור.",
+  "Eurostar דיווחה על דליפה דרך ספק, ומתקפה על חברת התקשורת של לוב שיבשה אתרי ממשלה.",
+  "כמעט 5,000 מיומנויות מזויפות לסוכני AI ב-skills.sh מפיצות נוזקה, ו-HMRC ננזפה על דליפה של 8.5 מיליון רשומות.",
+  "מועד התיקון הפדרלי לחולשת PAN-OS המנוצלת CVE-2026-0342 הוא 24 בדצמבר."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "Ivanti השעתה את כל סביבות ה-ITSM בענן אחרי שתוקפים השתמשו בפרטי גישה גנובים כדי להיכנס ל-Microsoft 365 של לקוחות",
+   "body": "Ivanti השעתה ב-21 בדצמבר את כל סביבות ה-ITSM המתארחות בענן, לאחר שתוקפים ניגשו למאגר של פרטי גישה שלקוחות שיתפו עם הפלטפורמה וחלקם שימשו להתחברויות לא מורשות ל-Microsoft 365. לפי Ivanti אין עדות לחולשת zero-day וההשעיה היא צעד בלימה ולא הוכחה שכל הלקוחות נפגעו. לקוחות Ivanti ITSM צריכים להחליף מיד סודות של Exchange, Microsoft Graph ו-Entra ID, לזהות את אפליקציות Entra הקשורות ל-Ivanti ולבדוק יומני התחברות של service principals.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Ivanti",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i2",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "Microsoft מקשרת את ניצול פרטי הגישה של Ivanti לקמפיין Storm-3429 שמופעל בכלי תקיפה מבוססי AI כולל ARTEX",
+   "body": "לפי Microsoft, הקבוצה Storm-3429 השתמשה בפרטי גישה של אפליקציות כדי לגשת ל-Microsoft Graph, לבצע סיור, לחפש בתיבות דואר ולהשיג אחיזה קבועה, במתקפה אוטומטית שמקורה בכלי AI כולל ARTEX. הדיווחים חלוקים לגבי מועד תחילת הפעילות, 17 או 19 בדצמבר. ארגונים צריכים לצמצם הרשאות Graph לאפליקציות צד שלישי ולהגדיר התראות על שימוש חריג ב-service principals.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Ivanti",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i3",
+   "section": "ישראל",
+   "title": "עדכון בפריצה לספק מערכות ההזמנות של המלונות: רשת דן דיווחה לבורסה על פריצת ממשק API אצל ספק חיצוני",
+   "body": "רשת דן דיווחה כי האירוע החל ב-20 בדצמבר, ככל הנראה דרך ממשק API של ספק חיצוני שמפעיל את מערכת ההזמנות שלה, וכי לא זוהתה פגיעה בתשתיות שלה. האירוע דווח למערך הסייבר הלאומי ולרשות להגנת הפרטיות, ובפרסומים נקשרה הדליפה ל-Priority Hospitality (סילברבייט) ולרשתות פתאל, דן ואטלס, טענה שלא אושרה רשמית. ארגונים צריכים להזהיר לקוחות מהודעות וואטסאפ עם פרטי הזמנה אמיתיים ולבדוק את ממשקי ה-API של ספקי SaaS קריטיים.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "Priority Hospitality"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "ice",
+   "source_url": "https://www.ice.co.il/digital-140/news/article/1142238",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "1Password פרסמה תחקיר: ראיון עבודה מזויף הוביל לגניבת טוקן GitHub ולפריסת קוד זדוני לייצור",
+   "body": "לפי דוח שורש הבעיה של 1Password, מפתח הריץ מבחן קוד של מגייס מזויף ב-LinkedIn על מחשב אישי, התוקף גנב טוקן GitHub ודחף release tag שעקף את דרישת הסוקר השני, והקוד הזדוני רץ בייצור כ-24 דקות. לפי הדיווחים נשלפו רשומות חשבון של לקוחות מסביבת ארה\"ב והכספות המוצפנות לא נפגעו. ארגוני פיתוח צריכים להגן גם על יצירת tags ו-releases ולא רק על מיזוג קוד, ולאסור הרצת מבחני מגייסים על ציוד עם גישה לקוד.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "1Password",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
+   "published": ""
+  },
+  {
+   "id": "i5",
+   "section": "רגולציה בעולם",
+   "title": "רשות הגנת המידע הבריטית נזפה ב-HMRC: חולשת Oracle WebLogic לא תוקנה שנים ונתוני 8.5 מיליון איש הועתקו",
+   "body": "ה-ICO קבע ב-18 בדצמבר כי הפריצה לרשות המסים הבריטית ניתנת הייתה למניעה, לאחר שתוקפים ניצלו חולשה ידועה ב-Oracle WebLogic והעתיקו רשומות קשר של כ-8.5 מיליון איש, והפריצה התגלתה רק אחרי התרעה של ה-NCSC. HMRC עדיין לא עדכנה את הנפגעים וטוענת שהסיכון נמוך. הלקח לארגונים הוא לאכוף בפועל את מדיניות התיקון של 30 יום לחולשות בסיכון גבוה ולבדוק מערכות מורשת חשופות.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Oracle"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Eurostar מדווחת על דליפת מידע של לקוחות דרך אפליקציה של ספק צד שלישי",
+   "body": "מפעילת הרכבות המהירות Eurostar הודיעה כי תוקפים ניגשו לפרטים אישיים ופרטי נסיעה של לקוחות לאחר פריצה לאפליקציה של ספק שלא נחשף. לפי החברה לא נפגעו פרטי תשלום, פרטי התחברות או מסמכי נסיעה, ומספר הנפגעים לא פורסם. חברות תחבורה ולוגיסטיקה צריכות למפות אילו ספקים מחזיקים נתוני לקוחות ולוודא סעיפי דיווח מהיר בחוזים.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Eurostar"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "Coinbase מדווחת על דליפת נתוני אימות זהות אצל הספקית הישראלית AU10TIX ומפסיקה לעבוד איתה",
+   "body": "Coinbase הודיעה ב-18 בדצמבר לחלק מלקוחותיה כי פריצה אצל ספקית אימות הזהות AU10TIX חשפה חלק מנתוניהם, ולפי דיווח לתובע הכללי של טקסס נפגעו 17,382 תושבי המדינה. לפי AU10TIX הגישה הלא מורשית החלה ב-25 בנובמבר, והחשיפה ללקוחות הגיעה 23 ימים לאחר הגילוי, ולקוחות נוספים של הספקית לא נחשפו בשמם. ארגונים פיננסיים שמשתמשים בספקי KYC צריכים לבדוק איזה מידע נשמר אצלם, לכמה זמן, ומה זמני הדיווח שנקבעו בחוזה.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech"
+   ],
+   "vendors": [
+    "Coinbase",
+    "AU10TIX"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i8",
+   "section": "איומים",
+   "title": "כמעט 5,000 מיומנויות מזויפות לסוכני AI הציפו את דירוגי skills.sh והפיצו נוזקה לגניבת מידע ב-Windows",
+   "body": "JFrog קישרה לפחות 4,980 מיומנויות מזויפות במאגר skills.sh לקמפיין נוזקה לגניבת מידע ב-Windows, ולפי הדיווח עדיין לא ידוע על נפגעים. זהו המשך למגמה של מיומנויות טרויאניות לכלי קוד מבוססי AI שמחפשות מפתחות SSH ופרטי גישה לענן. צוותי פיתוח צריכים לאשר רק מיומנויות ממקורות מאומתים ולהריץ סוכני קוד בסביבה מבודדת ללא סודות ייצור.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "JFrog",
+    "Vercel"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "מתקפה על חברת התקשורת הממשלתית של לוב LTT שיבשה אתרי ממשלה והפעילה תוכנית חירום לאומית",
+   "body": "שרתים של Libya Telecom and Technology בטריפולי הותקפו ב-19 בדצמבר, והשיבוש הגיע לכמה אתרי ממשלה, לפי הודעה משותפת של הרשויות. רשות אבטחת המידע של לוב הפעילה תוכנית חירום, התוקפים לא זוהו ולא פורסם אם נגנב מידע. האירוע מזכיר שתלות של שירותים דיגיטליים בספק תקשורת יחיד היא סיכון המשכיות שצריך להופיע בתוכניות BCP.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "Libya Telecom and Technology"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i10",
+   "section": "איומים",
+   "title": "Okta: מפעיל שמשרת אינטרסים סיניים משתמש במסגרת ARTEX נגד יצרניות שבבים, גופים פדרליים וכלי תקשורת בארה\"ב",
+   "body": "Okta מתארת אשכול פעילות שמשתמש במסגרת התקיפה האוטונומית ARTEX נגד יצרניות שבבים ומעבדי AI, גופים פדרליים וגופי תקשורת, אך מציינת שאין לה ודאות גבוהה בייחוס. לפי ה-FBI, ARTEX מאפשרת לחלק מהחדירות להגיע להרשאות מיוחסות תוך פחות משלוש שעות. ארגונים צריכים לקצר את זמני הזיהוי והתגובה ולהתמקד בניטור זהויות ותנועה רוחבית.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "industry"
+   ],
+   "vendors": [
+    "Okta"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Guitar Center: דליפת נתוני כרטיסי תשלום עשויה להשפיע על כ-4.4 מיליון איש",
+   "body": "לפי דיווח לרשויות במדינת אורגון שסוקר ב-SecurityWeek, האירוע התגלה ב-27 בנובמבר ודווח ב-16 בדצמבר, ואף קבוצה לא לקחה אחריות. אתר מעקב אחר כתב על כ-128 אלף נפגעים, כך שההיקף עדיין לא ברור. קמעונאים צריכים לבדוק את שלמות דפי התשלום ולוודא שנתוני כרטיס אינם נשמרים מחוץ לסביבת PCI.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Guitar Center"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i12",
+   "section": "איומים",
+   "title": "פלטפורמת ההשקעות המזויפת AuroraEx מפיצה נוזקת Android שמשיגה root ונוזקת iOS שמכוונת ל-150 ארנקי קריפטו",
+   "body": "ESET זיהתה את GhostBroker ל-Android, עם 133 פרופילי ניצול להשגת הרשאות root, ואת DarkSwordBroker ל-iOS שמתחזה ל-VPN וגונבת סיסמאות ונתוני ארנקים. שתי הנוזקות מופצות ישירות מאתר AuroraEx במסגרת הונאת השקעות. ארגונים צריכים לאסור התקנת אפליקציות מחוץ לחנויות הרשמיות במכשירים שמחוברים למערכות הארגון.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "ESET"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices",
+   "published": ""
+  },
+  {
+   "id": "i13",
+   "section": "ישראל",
+   "title": "קבוצת האקרים טוענת לפריצה למערכת Salesforce של חברת ה-AI הישראלית Vast Data ולגניבת 300 אלף רשומות",
+   "body": "קבוצה בשם Handsome Boy Hacking Club פרסמה את Vast Data באתר ההדלפות שלה ב-18 בדצמבר וטוענת לגניבת יותר מ-300 אלף רשומות ממערכת Salesforce. הטענה לא אומתה על ידי החברה או חוקרים עצמאיים. הידיעה בת ארבעה ימים ונכללת בשל היעדר אירועים חדשים בתחום, וחברות טכנולוגיה צריכות לבדוק הרשאות guest ואינטגרציות OAuth ב-Salesforce.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Vast Data",
+    "Salesforce"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Calcalist Tech",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/ozrcmahci",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "סטארט-אפ התשלומים Ontop השבית את הפלטפורמה לשישה ימים, ומשקיע הון סיכון מזהיר מפריצות שמחסלות חברות פינטק",
+   "body": "Fortune דיווחה כי Ontop, שמגובה בין היתר בידי Tiger Global ו-Point72 Ventures, השעתה גישה לפלטפורמה כשישה ימים אחרי פעילות חריגה, לאחר שהמשקיע Rob Hadick כתב ששני סטארט-אפים ממומנים היטב ספגו פריצות שרוקנו חשבונות בנק. Ontop טוענת שכספי הלקוחות בטוחים ולא אישרה פריצה. הידיעה מ-17 בדצמבר, וקרנות הון סיכון צריכות לדרוש מחברות הפורטפוליו בקרות על הרשאות העברת כספים.",
+   "severity": "בינוני",
+   "sectors": [
+    "incubator",
+    "finance"
+   ],
+   "vendors": [
+    "Ontop"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Fortune",
+   "source_url": "https://fortune.com/2026/12/17/vc-well-funded-fintech-firms-company-ending-hacks/",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת הכופרה INC טוענת לפריצה לחברת ניהול הנכסים Property Management People במרילנד",
+   "body": "חברה שמנהלת אגודות קהילתיות ודירות להשכרה במרילנד הופיעה ברשימת ההדלפות של INC ב-16 בדצמבר, ולא נמצאה הודעה מצד החברה. מדובר בטענה של אתר ההדלפות שלא אומתה, והידיעה בת שישה ימים. חברות ניהול נכסים מחזיקות מספרי זהות ופרטי חשבונות של דיירים וצריכות להצפין אותם ולצמצם שמירה.",
+   "severity": "מידע",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [
+    "Property Management People"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BreachSense",
+   "source_url": "https://www.breachsense.com/breaches/property-management-people-data-breach/",
+   "published": "2026-12-16"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "Abbott: הפריצה לחטיבת אבחון הסרטן לשעבר Exact Sciences נוגעת לפי אתרי מעקב לכ-14.5 מיליון איש",
+   "body": "אתרי מעקב אחר דיווחים רגולטוריים מציגים 14,458,982 נפגעים, ו-SecurityWeek לא הצליחה לאמת את הנתון, כאשר בטקסס בלבד מדובר בכ-1.3 מיליון. המידע כולל מספרי Social Security, פרטים פיננסיים ורשומות רפואיות, הכניסה הייתה דרך הנדסה חברתית טלפונית, ו-ShinyHunters לקחה אחריות והדליפה את הנתונים. ארגונים צריכים לחזק אימות מול מוקדי תמיכה ולנטר מערכות מורשת שנרכשו במיזוגים.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Abbott",
+    "Exact Sciences"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
+   "published": ""
+  },
+  {
+   "id": "i17",
+   "section": "פגיעויות",
+   "title": "Palo Alto PAN-OS: המועד הפדרלי לתיקון החולשה המנוצלת CVE-2026-0342 באימות SAML הוא 24 בדצמבר",
+   "body": "החולשה בבדיקת החתימה של SAML ב-PAN-OS מאפשרת לתוקף לא מאומת לגרום להשבתה או לבקשות לא מורשות לשירותים פנימיים, וחלה רק על התקנים עם פרופיל SAML פעיל. Palo Alto מדווחת על ניסיונות ניצול, ו-CISA קבעה מועד תיקון ל-24 בדצמבר. מי שטרם התקין את הגרסאות המתוקנות צריך להגביל גישה לממשק הניהול ול-Captive Portal ולהסיר זמנית את SAML מ-GlobalProtect.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Palo Alto"
+   ],
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "published": ""
+  },
+  {
+   "id": "i18",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של שירותי ענן מרכזיים ב-24 השעות האחרונות, ב-Microsoft 365 דווח עיכוב בהתראות רשומות שיחה",
+   "body": "Microsoft רשמה תקלה שנפתרה שבה התראות שינוי של רשומות שיחה התעכבו עד 12 שעות, ולא פורסם שמדובר במתקפה. לא נמצאו דיווחים על השבתה רחבה ב-Azure, AWS, Google או Cloudflare. השבתת ה-ITSM בענן של Ivanti היא אירוע ההמשכיות הבולט היום, והיא נובעת מאירוע סייבר.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "365fanatic",
+   "source_url": "https://www.365fanatic.com/m365-status/",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i19",
+   "section": "רגולציה בעולם",
+   "title": "רשות הגנת המידע הפולנית: קנס של 2.73 מיליון אירו לחברת השילוח DPD Polska",
+   "body": "ה-EDPB פרסם ב-17 בדצמבר את ההחלטה, שכוללת קנס על היעדר הסכמי עיבוד מידע עם המובילים וקנס נוסף על אמצעי אבטחה ארגוניים לא מספקים. מועד ההחלטה הסופית לפי ה-EDPB הוא פברואר 2026. חברות לוגיסטיקה צריכות לוודא הסכמי עיבוד מידע עם כל קבלני המשנה שמקבלים פרטי נמענים.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [
+    "DPD"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "EDPB",
+   "source_url": "https://www.edpb.europa.eu/node/894_en",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i20",
+   "section": "רגולציה בעולם",
+   "title": "פולין קנסה את פלטפורמת המשלוחים Glovo ב-1.4 מיליון אירו",
+   "body": "ה-EDPB פרסם ב-17 בדצמבר קנס של 1,404,000 אירו שהטילה רשות הגנת המידע הפולנית על Glovo. הקנס מצטרף לקנס על DPD ומעיד על מיקוד אכיפה בפלטפורמות משלוחים. חברות משלוחים צריכות לבחון מחדש את היקף איסוף הנתונים על שליחים ולקוחות.",
+   "severity": "מידע",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [
+    "Glovo"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "EDPB",
+   "source_url": "https://www.edpb.europa.eu/node/895_en",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i21",
+   "section": "ישראל",
+   "title": "גלובס: חולשה קריטית ב-ASP.NET של Microsoft עומדת מאחורי חלק מגל אירועי הסייבר בעולם, ומערך הסייבר מזהיר ארגונים שלא עדכנו",
+   "body": "לפי מערך הסייבר הלאומי, גל התקיפות הנוכחי נובע מניצול חולשות נפוצות, ובהן חולשת ASP.NET מעדכון דצמבר של Microsoft שעליה התריע המערך כבר ב-9 בדצמבר תוך פנייה ישירה לארגונים חשופים. עדיין לא ברור אם כל הדליפות שדווחו בישראל קשורות לחולשה הזו. ארגונים שמריצים IIS עם ASP.NET על .NET Framework צריכים לוודא שהעדכון מותקן ולחפש web shells.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "retail"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "israel": true,
+   "top": false,
+   "source_name": "גלובס",
+   "source_url": "https://globes.co.il/news/article.aspx?did=1001568411",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לבדוק אם הארגון או לקוחותיו משתמשים ב-Ivanti ITSM בענן, ואם כן להחליף את כל הסודות של Exchange, Graph ו-Entra ID ולסקור יומני service principals.",
+  "למפות ספקי SaaS שמחזיקים נתוני לקוחות, כולל מערכות הזמנות וספקי KYC, ולוודא חובת דיווח מהירה בחוזה ובדיקת ממשקי API.",
+  "להגן על יצירת tags ו-releases במאגרי הקוד באותה רמה כמו מיזוג קוד, ולהעביר הדרכה על ראיונות עבודה מזויפים למפתחים.",
+  "לוודא התקנת התיקון ל-CVE-2026-0342 ב-PAN-OS עד 24 בדצמבר ואת עדכון ASP.NET לחולשת CVE-2026-142748 בשרתי IIS.",
+  "לאשר רק מיומנויות ותוספים לסוכני AI ממקורות מאומתים ולהריץ אותם בסביבה ללא סודות ייצור.",
+  "להפיץ ללקוחות ולעובדים אזהרה מהודעות וואטסאפ עם פרטי הזמנה אמיתיים שמבקשות פרטי אשראי."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-24",
+   "title": "מועד התיקון הפדרלי של CISA לחולשת Palo Alto PAN-OS CVE-2026-0342",
+   "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+  },
+  {
+   "date": "2027-01-21",
+   "title": "סיום הערות הציבור לטיוטת ENISA על הגנה מפני איומים מבוססי AI לגופים תחת NIS2",
+   "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-22T04:38:27Z"
+}
