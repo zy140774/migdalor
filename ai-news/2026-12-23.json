@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-23",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "USPS מאשר מתקפת סייבר אחרי שקבוצת הסחיטה The Cabal טענה לגניבת נתוני לקוחות ועובדים",
+  "body": "שירות הדואר האמריקאי אישר שזיהה ובלם חדירה למערכותיו, אך לא אישר אם נגנב מידע. The Cabal, שקשורה גם לפריצות ב-DoorDash וב-Nestlé, טוענת להחזקת אלפי פרטי גישה ורשומות לקוחות, עובדים ותשלומים. הטענות לא אומתו, והאירוע מגיע בשיא עונת המשלוחים.",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+ },
+ "summary": [
+  "USPS אישר מתקפת סייבר אחרי ש-The Cabal טענה לגניבת נתוני לקוחות, עובדים ותשלומים, והטענות עדיין לא אומתו.",
+  "סביבות ה-ITSM בענן של Ivanti עדיין מושבתות בעולם, והלקוחות נדרשים להחליף סודות אינטגרציה ולחסום 23 כתובות IP.",
+  "CISA הוסיפה לקטלוג KEV את ServiceNow CVE-2026-138442 ואת Apple CVE-2026-145459 עם מועד תיקון 25 בדצמבר.",
+  "Akamai חוקרת גישה לא מורשית לסביבת Guardicore הישראלית, ומערך הסייבר מדווח על פגיעה בשלושה ספקי שירות דיגיטליים.",
+  "בענף הרכב דווחו דליפות ב-Clarens Automobiles וב-Renault Retail Group, ו-TheGentlemen טוענת לתקיפת סוכנויות בגרמניה ובברזיל."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "USPS מאשר מתקפת סייבר אחרי שקבוצת הסחיטה The Cabal טענה לגניבת נתוני לקוחות, עובדים ותשלומים",
+   "body": "שירות הדואר האמריקאי אישר שזיהה ובלם חדירה למערכותיו וכי השירות ממשיך לפעול בעונת החגים, אך לא אישר אם נגנב מידע. The Cabal פרסמה את USPS באתר ההדלפות ב-19 בדצמבר וטוענת להחזקת כ-5,700 פרטי גישה עם סיסמאות גלויות ורשומות של לקוחות, עובדים ותשלומים, ולפי הדיווחים המידע קשור למערכת PostalOne. הטענות לא אומתו. ארגונים שעובדים עם ממשקי USPS כדאי שיחליפו סיסמאות ויתכוננו לפישינג בנושא משלוחים.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics",
+    "retail"
+   ],
+   "vendors": [
+    "USPS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Ivanti: כל סביבות ה-ITSM בענן עדיין מושבתות בעולם, והחברה פרסמה 23 כתובות IP חשודות",
+   "body": "לפי הדיווחים, נכון ל-22 בדצמבר כל סביבות ה-ITSM בענן של Ivanti נשארו מושבתות ללא מועד חזרה, ו-Ivanti מעריכה שרק מספר קטן של לקוחות נפגע ואינה סבורה שנוצלה חולשת zero-day. Microsoft עוקבת אחר הפעילות כ-Storm-3429 שתוקפת service principals של Ivanti ב-Entra ID מאז 19 בדצמבר. לקוחות צריכים להחליף מיד כל סוד אינטגרציה שנשמר בשירות, בעדיפות לדואר, שיתוף פעולה וזהויות, ולחסום ולחפש בלוגים את 23 הכתובות שפורסמו.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Ivanti",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Cybersecurity Dive",
+   "source_url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i3",
+   "section": "פגיעויות",
+   "title": "CISA הוסיפה לקטלוג KEV את חולשת ServiceNow AI Platform CVE-2026-138442 ואת חולשת iOS CVE-2026-145459, מועד תיקון 25 בדצמבר",
+   "body": "CISA הוסיפה ב-22 בדצמבר שתי חולשות מנוצלות: בריחה מ-sandbox ללא אימות ב-ServiceNow AI Platform בציון CVSS 4.0 של 9.3, ו-SQL injection ב-iOS ו-iPadOS. ServiceNow דיווחה על ניצול מוגבל לפני התיקון, פרסה תיקון לסביבות המתארחות וזמין ללקוחות self-hosted, והקטלוג דורש גם בדיקה פורנזית. ארגונים עם התקנות ServiceNow מקומיות צריכים לעדכן מיד ולבדוק סימני חדירה.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "health"
+   ],
+   "vendors": [
+    "ServiceNow",
+    "Apple"
+   ],
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i4",
+   "section": "פגיעויות",
+   "title": "Apple שחררה עדכון חירום iOS 27.3.1 לחולשת zero-day ב-MobileBackup שנוצלה נגד יעדים ממוקדים",
+   "body": "החולשה CVE-2026-145459 ברכיב MobileBackup מאפשרת הרצת קוד באמצעות מסד נתונים SQLite זדוני, ו-Apple מסרה שייתכן שנוצלה במתקפה מתוחכמת נגד אנשים ספציפיים. החולשה דווחה על ידי Maddie Stone ו-Bill Marczak מ-Citizen Lab, והעדכון מכסה iPhone 11 ומעלה ומתקן גם תקלה בהגנת Private Relay. יש לאכוף עדכון ל-iOS 27.3.1 דרך מערכת ה-MDM, בעדיפות להנהלה ולבעלי תפקידים רגישים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Apple"
+   ],
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i5",
+   "section": "ישראל",
+   "title": "Akamai חוקרת גישה לא מורשית לסביבת Guardicore, חברת הסייבר הישראלית שרכשה ב-2021",
+   "body": "Akamai הודיעה ב-20 בדצמבר שהיא חוקרת גישה לא מורשית מוגבלת לסביבת Guardicore, ולדבריה אין ראיות לגישה לסביבות לקוחות או לפגיעה בשירותים אחרים. החברה לא מסרה מי התוקף, איך נכנס ומתי, ואף קבוצה לא לקחה אחריות. לקוחות Guardicore צריכים לבדוק את ההודעות מהחברה, להחליף מפתחות ואסימוני API של הקונסולה ולעקוב אחר שינויים חריגים במדיניות הסגמנטציה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Akamai",
+    "Guardicore"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "כלכליסט",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/qf4am6zc5",
+   "published": "2026-12-20"
+  },
+  {
+   "id": "i6",
+   "section": "ישראל",
+   "title": "מערך הסייבר: שלושה ספקי שירות דיגיטליים נפגעו בשבוע האחרון, הספרייה הלאומית ואלו\"ט מדווחות על דליפה דרך ActiveTrail",
+   "body": "בתמונת מצב מ-21 בדצמבר מסר מערך הסייבר ששלושה ספקי שירותים דיגיטליים לעסקים נפגעו ונחשפו אלפי רשומות עם שמות, כתובות וטלפונים, ללא פרטי אשראי וללא פגיעה בתשתיות קריטיות. הספרייה הלאומית הודיעה למנוייה שפרטיהם ככל הנראה דלפו מ-ActiveTrail ושמערכותיה לא נפגעו, ואלו\"ט דיווחה על דליפת שמות, טלפונים ודוא\"ל, כשהקשר לאירוע ב-ActiveTrail טרם הוכח. ארגונים שמשתמשים בספקי דיוור צריכים לבדוק אילו רשימות הועברו אליהם ולהזהיר לקוחות מפני פישינג ממוקד.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "ActiveTrail"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "ynet",
+   "source_url": "https://www.ynet.co.il/digital/article/bkd4p9szqe",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i7",
+   "section": "ישראל",
+   "title": "הארץ: גל מתקפות על לפחות שבע חברות טכנולוגיה ישראליות מתחיל להבריח לקוחות בינלאומיים",
+   "body": "לפי הארץ, סדרת מתקפות על לפחות שבע חברות טכנולוגיה ישראליות שהתגלתה בסוף דצמבר מתחילה לפגוע ביחסים עם לקוחות, ו-Coinbase הפסיקה לעבוד עם ספקית אימות זהות ישראלית. עוד דווח כי ייתכן ש-Booking.com מושפעת מאותה פריצה. חברות SaaS ישראליות צריכות להכין מראש מענה ללקוחות על אירועים, כולל תיעוד בקרות ותוכנית תקשורת משברית.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator",
+    "finance"
+   ],
+   "vendors": [
+    "Coinbase",
+    "Booking.com"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "Haaretz",
+   "source_url": "https://www.haaretz.com/israel-news/tech-news/2026-12-21/ty-article/.premium/global-clients-wary-as-wave-of-cyberattacks-hits-israeli-tech-firms/000001a2-998a-d3ee-a9eb-bbaf6f460000",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i8",
+   "section": "רגולציה בישראל",
+   "title": "הרשות להגנת הפרטיות מזהירה מפני הונאות ופישינג שמבוססים על מידע מדליפות האחרונות",
+   "body": "הרשות להגנת הפרטיות הזהירה כי הודעות התחזות עשויות לכלול פרטים אישיים מדויקים שמקורם בדליפות האחרונות, ולכן אין בכך הוכחה שהפנייה אמיתית. במקביל מזכירה הרשות שחלה חובה חוקית לדווח לה מיד על אירוע אבטחה חמור במאגר מידע. ארגונים שנפגעו דרך ספק צריכים לבחון את חובת הדיווח שלהם עצמם ולא להסתמך על דיווח הספק בלבד.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "finance",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "קול ברמה",
+   "source_url": "https://www.emess.co.il/radio/1987904",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i9",
+   "section": "איומים",
+   "title": "The Cabal מתבססת כקבוצת סחיטה מובילה: DoorDash, Nestlé ועכשיו USPS",
+   "body": "לפי CyberScoop, The Cabal היא קבוצת גניבת מידע וסחיטה חדשה שקשורה לפריצות ב-DoorDash וב-Nestlé ולאירוע ב-USPS, ולפי נציג שלה הותקפה DoorDash בעזרת מסגרת AI בשם ARTEX. ב-Nestlé פורסמו רשומות Entra ID שחופפות לנתונים שטענה להם גם קבוצת Emperador, דבר שמרמז על מקור משותף. ארגונים צריכים להקשיח את Entra ID, לנטר שאילתות Graph חריגות ולבדוק חשיפת סודות אפליקציה.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "logistics",
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "CyberScoop",
+   "source_url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת הסוכנויות הצרפתית Clarens Automobiles מדווחת על גישה לא מורשית לקבצי לקוחות",
+   "body": "הקבוצה, שמפעילה כ-70 סוכנויות רכב, זיהתה גישה במרמה לקבצים עם מידע אישי ב-11 בדצמבר והודיעה ללקוחות ב-21 בדצמבר, ולפי הדיווח נגנבו כתובות דוא\"ל ומספרי טלפון. לקוחות הסוכנויות חשופים כעת לפישינג שמתחזה לסוכנות או לשירות. סוכנויות רכב צריכות לבדוק הרשאות גישה לקבצי לקוחות ולהפעיל ניטור על ייצוא נתונים מה-DMS.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "Clarens Automobiles"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "French Breaches",
+   "source_url": "https://frenchbreaches.com/en/alertes/clarens-automobiles-cyberattack-customer-data-leak-peugeot-citroen-mxyq7spazb5d92cjq6",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "Renault Retail Group נפגעה בעקיפין מאירוע אצל ספק מוקד שירות הלקוחות",
+   "body": "רשת הסוכנויות של Renault בצרפת מסרה שנפגעה מאירוע סייבר אצל ספק שמטפל בשיחות ובפניות לקוחות, שהתרחש ב-14 בדצמבר, ו-CNIL קיבלה הודעה ב-17 בדצמבר. לפי הדיווחים נחשפו גם מספרי רישוי של רכבים. יבואנים וסוכנויות צריכים למפות ספקי מוקד ו-CRM שמחזיקים מידע לקוחות ולוודא סעיפי דיווח מהיר בחוזים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "Renault"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "French Breaches",
+   "source_url": "https://frenchbreaches.com/en/alertes/renault-retail-group-rrg-mxyj9rrqmk6dnh3x",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "TheGentlemen טוענת לתקיפת סוכנויות רכב בגרמניה ובברזיל",
+   "body": "קבוצת הכופרה TheGentlemen פרסמה ב-22 בדצמבר את סוכנות הרכב הגרמנית Lackas Rhein-Ruhr וב-23 בדצמבר את סוכנות המשאיות והאוטובוסים Miriam Minas Mercedes-Benz בברזיל, ואיימה להדליף מידע. הטענות לא אומתו על ידי החברות. הקבוצה פעילה מאוד בענף הרכב, וסוכנויות צריכות לוודא גיבויים מנותקים ו-MFA על גישה מרחוק.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/thegentlemen-targets-lackas-rhein-ruhr-gmbh-in-ransomware-attack/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "Vestwell, פלטפורמת חיסכון פנסיוני, מדווחת על דליפה שפוגעת בכ-675 אלף איש",
+   "body": "לפי הדיווח, Vestwell גילתה את החדירה ב-30 בנובמבר והמידע שנחשף כולל מספרי ביטוח לאומי אמריקאיים, והודעות לנפגעים נשלחות מ-11 בדצמבר. מדובר באחת הדליפות הגדולות החודש בתחום ניהול החיסכון. גופי השקעה שמשתמשים בפלטפורמות צד שלישי לניהול חיסכון צריכים לבקש מהן דוח אירוע ולבדוק את היקף המידע המשותף.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Vestwell"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "ClaimDepot",
+   "source_url": "https://www.claimdepot.com/data-breach/vestwell-2026-12",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "Olympus Insurance בפלורידה שיחזרה מערכות אחרי מתקפת כופרה חשודה ששיבשה תשלומים כשבועיים",
+   "body": "חברת הביטוח מסרה שהמערכות שוחזרו אחרי אירוע ששיבש תשלומי פרמיות וחידושי פוליסות, והיא תכבד תשלומים שהוחמצו בין 4 ל-19 בדצמבר. שירות הלקוחות עדיין דיווח על תקלות לאחר מכן. גופים פיננסיים צריכים לבדוק תוכנית המשכיות לתהליכי גבייה ותשלום במקרה של השבתה ממושכת.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Olympus Insurance"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Beinsure",
+   "source_url": "https://beinsure.com/news/olympus-insurance-restores-systems-after-suspected-ransomware-attack/",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "TheGentlemen טוענת לפריצה לחברת ניהול הנכסים המסחריים Dana Butcher Associates בקליפורניה",
+   "body": "הטענה נרשמה ב-18 בדצמבר, לפני חמישה ימים, ונכללת כאן מאחר שלא נמצא אירוע חדש יותר בענף הנדל\"ן. היקף המידע אינו ידוע והטענה לא אומתה על ידי החברה. חברות ניהול נכסים מחזיקות מידע של שוכרים ובעלי נכסים, ונדרשים ניטור גישה למערכות ניהול הנכסים ו-MFA לכל חשבונות הניהול.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Breachsense",
+   "source_url": "https://www.breachsense.com/breaches/dana-butcher-associates-data-breach/",
+   "published": "2026-12-18"
+  },
+  {
+   "id": "i16",
+   "section": "איומים",
+   "title": "גרסה זדונית של pymilvus 3.0.6 פורסמה ב-PyPI עם גונב פרטי גישה",
+   "body": "לפי Futurum Group, ב-22 בדצמבר פורסמה ב-PyPI גרסה 3.0.6 של pymilvus, ספריית הלקוח של מסד הווקטורים Milvus, עם קוד לגניבת פרטי גישה בקובץ __init__.py. הגרסה הוסרה ו-Mend פרסמה את ההתרעה MSC-2026-14722. צוותי פיתוח ו-AI צריכים לבדוק אם הגרסה הותקנה בסביבות או ב-CI ולהחליף כל סוד שהיה נגיש לה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Milvus",
+    "PyPI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Futurum Group",
+   "source_url": "https://futurumgroup.com/insights/pymilvus-306-ai-infrastructure-is-now-a-credential-theft-target/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i17",
+   "section": "איומים",
+   "title": "קמפיין של 37 חבילות npm זדוניות שמתחזות לספריות פנימיות",
+   "body": "LibSentra דיווחה על 37 חבילות npm זדוניות בקמפיין שרשרת אספקה, שגרסאותיהן הופיעו לראשונה ב-21 וב-22 בדצמבר ושמותיהן מחקים ספריות פנימיות של ארגונים. מדובר בדיווח ממקור יחיד. ארגונים צריכים להגדיר scope פרטי לחבילות פנימיות ולחסום התקנה של שמות זהים מהמאגר הציבורי.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "npm"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DEV Community",
+   "source_url": "https://dev.to/libsentra/37-malicious-npm-packages-a-supply-chain-alert-1jpi",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i18",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת הכופרה Brain Cipher טוענת לגניבת 616GB מתאגיד המים של וושינגטון DC Water",
+   "body": "Brain Cipher פרסמה את DC Water באתר ההדלפות שלה וטוענת לגניבת 616GB של מידע, והרישום נצפה ב-22 בדצמבר. הטענה לא אומתה ולא נמצאה הודעה של התאגיד. גופי תשתית צריכים לוודא הפרדה בין רשת IT ל-OT ובדיקת תוכנית תגובה לסחיטה.",
+   "severity": "גבוה",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "DC Water"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/ransomware/brain-cipher-ransomware-group-claims-616gb-data-theft-from-dc-water/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i19",
+   "section": "אירועים בארגונים",
+   "title": "Dark Project טוענת לגניבת 348GB מקבוצות רפואת השיניים Premier Care Dental Management ו-Dental365",
+   "body": "הקבוצה מאיימת לפרסם את המידע אם דרישותיה לא ייענו עד 30 בדצמבר, והטענה לא אומתה על ידי החברות. מידע רפואי של מטופלים הוא יעד מועדף לסחיטה כפולה. ארגוני בריאות צריכים לבדוק ניטור יציאת נתונים ולהכין הודעה לנפגעים מראש.",
+   "severity": "בינוני",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/ransomware/dark-project-claims-theft-of-348gb-from-premier-care-dental-management-and-dental365/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i20",
+   "section": "אירועים בארגונים",
+   "title": "גוף הנפקת תעודות העיתונאי בצרפת CCIJP אישר מתקפה שחשפה פרטי עשרות אלפי עיתונאים",
+   "body": "CCIJP אישרה ב-22 בדצמבר את המתקפה, ולפי הדיווח נחשפו כתובות מגורים, תמונות ובחלק מהמקרים זהויות אמיתיות שמאחורי שמות עט, אחרי שהאקר בכינוי hanot1 טען לפריצה יום קודם. מדובר במידע שעלול לסכן עיתונאים פיזית. ארגונים שמחזיקים מידע על אנשים בסיכון צריכים לסווג אותו כרגיש במיוחד ולצמצם את שמירתו.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "CCIJP"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "IT-Connect",
+   "source_url": "https://www.it-connect.tech/ccijp-cyberattack-exposes-journalists-addresses-photos-and-pseudonyms/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i21",
+   "section": "אירועים בארגונים",
+   "title": "TheGentlemen טוענת לתקיפת ספקית הטכנולוגיה Paul Bunyan Technologies במינסוטה",
+   "body": "הקבוצה טענה ב-22 בדצמבר לאחריות למתקפה, ולפי הדיווח שירותי ה-IT של החברה משובשים. הטענה לא אומתה על ידי החברה. ספקי תקשורת ו-IT אזוריים הם נקודת כניסה ללקוחות רבים, ולכן כדאי לבדוק חיבורי ניהול מרחוק של ספקים כאלה לרשת הארגון.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/thegentlemen-ransomware-attack-on-paul-bunyan-technologies/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i22",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של שירותי ענן ארגוניים, Xbox Live חווה השבתה ו-Microsoft 365 ו-Azure דווחו תקינים",
+   "body": "ב-22 בדצמבר דווח על השבתה של Xbox Live, ולפי דף הסטטוס של Microsoft שירותי Microsoft 365 ו-Azure המשיכו לפעול. לא פורסמה סיבה רשמית ולא דווח שמדובר במתקפת סייבר. ב-Cloudflare נרשמו תקלות מקומיות באתרי שיקגו וסאו פאולו, ובענן AWS נמשכת ההשבתה באזורי בחריין ואיחוד האמירויות מאז מרץ, ובנוסף השבתת ה-ITSM של Ivanti נמשכת בעקבות אירוע סייבר.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Cloudflare",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Geo News",
+   "source_url": "https://www.geo.tv/latest/696147-is-xbox-down-everything-to-know",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i23",
+   "section": "רגולציה בעולם",
+   "title": "FTC הודיעה על הסדר של מיליארד דולר עם Google בגין הפרת כללי COPPA, והנציבות האירופית קנסה את TikTok ב-1.91 מיליארד אירו",
+   "body": "ה-FTC הודיעה ב-16 בדצמבר על הסדר בסך מיליארד דולר עם Google, הגדול ביותר אי פעם בגין הפרת כללי הגנת הפרטיות של ילדים, וההסדר עדיין ממתין לחתימת שופט. יום לאחר מכן קנסה הנציבות האירופית את TikTok ב-1.91 מיליארד אירו. הפריטים מלפני כשבוע ונכללים בשל היקפם, והם מראים שקנסות בהיקף של מיליארדים הפכו לשגרה ומחייבים בחינה מחודשת של תהליכי הסכמה ונתוני קטינים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Google",
+    "TikTok"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "MLex",
+   "source_url": "https://www.mlex.com/mlex/data-privacy-security/articles/2569487",
+   "published": "2026-12-17"
+  },
+  {
+   "id": "i24",
+   "section": "רגולציה בעולם",
+   "title": "CalPrivacy פרסמה עדכון אינפלציה לספי CCPA ולסכומי הקנסות לשנת 2027",
+   "body": "רשות הפרטיות של קליפורניה הודיעה על התאמת הספים הכספיים של CCPA ושל סכומי הקנסות והעיצומים לשנת 2027, ולפי הדיווחים העדכון הוא כ-7 אחוזים. חברות ישראליות שפועלות מול צרכנים בקליפורניה צריכות לבדוק מחדש אם הן חוצות את סף התחולה ולעדכן את הערכת החשיפה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Hunton Andrews Kurth",
+   "source_url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts",
+   "published": ""
+  },
+  {
+   "id": "i25",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "רשויות מדינת ניו יורק מזהירות מפני עלייה באיומי סייבר שמופעלים בבינה מלאכותית",
+   "body": "פקידי מדינת ניו יורק הזהירו ב-22 בדצמבר מפני גידול באיומי סייבר מבוססי AI, על רקע מתקפה על מערכות ה-IT של מחוז Erie שאושרה השבוע. האזהרה מצטרפת לדיווחים על קמפיינים כמו Storm-3429 ושימוש במסגרת ARTEX. ארגונים צריכים להניח שקצב הניצול מתקצר ולהאיץ את זמני התיקון והחלפת הסודות.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "WXXI News",
+   "source_url": "https://www.wxxinews.org/2026-12-22/new-york-state-officials-warn-of-growing-ai-generated-cybersecurity-threats",
+   "published": "2026-12-22"
+  }
+ ],
+ "tasks": [
+  "להחליף את כל סודות האינטגרציה שנשמרו ב-Ivanti ITSM בענן ולחפש בלוגי Entra ID את 23 כתובות ה-IP שפורסמו.",
+  "לעדכן התקנות ServiceNow מקומיות לגרסה המתוקנת של CVE-2026-138442 ולבצע בדיקת סימני חדירה עד 25 בדצמבר.",
+  "לאכוף עדכון iOS 27.3.1 דרך MDM לכל המכשירים הארגוניים, בעדיפות להנהלה.",
+  "לבדוק אם pymilvus 3.0.6 או חבילות npm חשודות הותקנו בסביבות הפיתוח וה-CI ולהחליף סודות חשופים.",
+  "למפות ספקי דיוור, מוקד ו-CRM שמחזיקים מידע לקוחות ולוודא חובת דיווח מהירה בחוזים לאור גל הדליפות בישראל.",
+  "ללקוחות Guardicore: להחליף מפתחות API של הקונסולה ולעקוב אחר שינויים חריגים במדיניות."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-24",
+   "title": "מועד התיקון הפדרלי של CISA לחולשת Palo Alto PAN-OS CVE-2026-0342",
+   "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "מועד התיקון של CISA לחולשות ServiceNow CVE-2026-138442 ו-Apple CVE-2026-145459",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-23T04:38:00Z"
+}
