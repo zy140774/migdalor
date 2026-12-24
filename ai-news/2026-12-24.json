@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-24",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "רשות החדשנות מדווחת על אירוע סייבר וסימנים לדליפת מידע",
+  "body": "רשות החדשנות, שמממנת את חברות ההזנק בישראל ומחזיקה מידע עסקי וטכנולוגי רגיש, הודיעה שזיהתה אירוע סייבר במערכותיה ושנמצאו סימנים לדליפת מידע. האירוע נבדק עם מערך הסייבר הלאומי, וסוג המידע והיקפו טרם פורסמו. חברות שעובדות מול הרשות צריכות להיערך לפישינג ממוקד.",
+  "source_name": "Calcalist",
+  "source_url": "https://www.calcalistech.com/ctechnews/article/ska112ukb7l"
+ },
+ "summary": [
+  "רשות החדשנות מדווחת על אירוע סייבר עם סימנים לדליפת מידע, וההיקף עדיין לא ידוע.",
+  "Fidelity International מאשרת גניבת נתוני לקוחות בבריטניה דרך מערכת דיוור, האירוע השלישי בפלטפורמות השקעה בריטיות החודש.",
+  "Microsoft: התוקפים של Ivanti יצרו סודות אפליקציה משלהם בטננטים של לקוחות, ולכן החלפת פרטי הגישה בלבד לא מספיקה.",
+  "עיריית אומהה מאשרת כופרה וגניבת מידע, וקנזס הכריזה על מצב חירום אחרי מתקפה על מערכת האבטלה.",
+  "פריצות דרך ספקים ממשיכות: Sompo עם עד 27.57 מיליון רשומות, Cegid עם ניסיונות בדיקה בחשבונות בנק, ו-Redis עם שימוש בפרטי גישה גנובים.",
+  "Grafana תיקנה חולשה קריטית ב-SQL Expressions, ונחשפה חולשת DNSSEC ב-BIND, Knot ו-PowerDNS."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "ישראל",
+   "title": "רשות החדשנות מדווחת על אירוע סייבר במערכותיה ועל סימנים לדליפת מידע",
+   "body": "רשות החדשנות, שמממנת חברות הזנק ומחזיקה מידע עסקי וטכנולוגי של חברות הייטק, הודיעה שזיהתה אירוע סייבר ושבבדיקה נמצאו סימנים לדליפת מידע. לדברי הרשות האירוע הסתיים ככל הידוע לה, והיא בודקת אותו עם מערך הסייבר הלאומי ויחידת ההגנה הממשלתית, אך טרם פורסם איזה מידע דלף ובאיזה היקף. חברות שהגישו בקשות מימון לרשות צריכות להיערך לפישינג ממוקד שמתחזה לרשות, לבדוק אילו מסמכים הועברו אליה ולעדכן את ההנהלה.",
+   "severity": "גבוה",
+   "sectors": [
+    "incubator",
+    "tech"
+   ],
+   "vendors": [
+    "רשות החדשנות"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "Calcalist",
+   "source_url": "https://www.calcalistech.com/ctechnews/article/ska112ukb7l",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "Fidelity International מאשרת גניבת נתוני לקוחות בבריטניה דרך מערכת לשליחת דוא\"ל ללקוחות",
+   "body": "Fidelity International הודיעה שגורם לא מורשה השיג שמות, כתובות דוא\"ל, תאריכי לידה ומיקודים של לקוחות פעילות ההשקעה האישית וחשבונות הפנסיה העצמאית בבריטניה, דרך תוכנה ששימשה לשליחת דוא\"ל ללקוחות ושנפרדת ממערכות ההשקעות. לפי דיווחים עד 1.2 מיליון מתוך 1.7 מיליון לקוחות עשויים להיות בסיכון, והחברה לא אישרה את המספר, דיווחה ל-ICO ול-DPC ומסרה שכספי הלקוחות בטוחים. זהו האירוע השלישי בפלטפורמות השקעה בריטיות החודש אחרי Hargreaves Lansdown ו-AJ Bell, ולכן גופים פיננסיים צריכים לבדוק את הרשאות ספקי הדיוור וה-CRM ולהזהיר לקוחות מפני פישינג.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Fidelity International"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "City AM",
+   "source_url": "https://www.cityam.com/cyberattack-on-fidelity-breaches-customer-data-as-hacking-epidemic-deepens/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Ivanti: לפי Microsoft התוקפים יצרו סודות אפליקציה משלהם בטננטים של לקוחות והתחברו איתם",
+   "body": "Microsoft מדווחת שהתוקפים שפרצו לשירות ה-ITSM בענן של Ivanti לא הסתפקו בפרטי הגישה הגנובים אלא יצרו סודות אפליקציה חדשים בטננטים של Microsoft אצל לקוחות והתחברו באמצעותם. המשמעות היא שהחלפת פרטי הגישה שנגנבו בלבד עלולה לא לנתק את הגישה. לקוחות Ivanti צריכים לסקור ב-Entra ID כל service principal שקשור ל-Ivanti, למחוק סודות ותעודות שלא הם יצרו ולבדוק פעילות Microsoft Graph חריגה.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Ivanti",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Redis: פרטי הגישה שנגנבו בפריצה למערכות הפיתוח שימשו לגישה לא מורשית",
+   "body": "Redis עדכנה שפרטי גישה שנגנבו בפריצה למערכות הפיתוח וה-CI שלה שימשו לגישה לא מורשית, בנוסף ל-8.4MB של גיבויים מ-26 מסדי נתונים של לקוחות בשכבה הבסיסית שנחשפו כבר. החברה טוענת שהתוכנה עצמה לא שונתה ושאין צורך להתקין מחדש, אך לא פרסמה כיצד התוקף נכנס לראשונה. לקוחות Redis Cloud צריכים להחליף סיסמאות ומפתחות API של מסדי הנתונים ולבדוק לוגים של התחברויות חריגות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Redis",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Crypto Briefing",
+   "source_url": "https://cryptobriefing.com/redis-breach-credentials-backups-26-users",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "הצרפתית Cegid הותקפה, ותוקפים בודקים חשבונות בנק של עסקים שמחוברים לפלטפורמות שלה",
+   "body": "ספקית תוכנות הנהלת החשבונות הצרפתית Cegid השביתה שתי פלטפורמות שמחברות לקוחות לבנקים אחרי מתקפת סייבר, ולאחר מכן זוהו ניסיונות של תוקפים לבדוק חשבונות בנק עסקיים. Qonto מסרה שזיהתה ניסיונות בדיקה בסכומים נמוכים במספר מצומצם מאוד של חשבונות לקוחות. ארגונים שמחברים מערכת הנהלת חשבונות לבנק דרך EBICS או API צריכים לבדוק העברות קטנות חריגות, להחליף אישורי חיבור ולהגביל הרשאות תשלום.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "vendors": [
+    "Cegid",
+    "Qonto"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "עדכון: עיריית אומהה מאשרת שמדובר במתקפת כופרה ושמידע נגנב, ו-INC טוענת לאחריות",
+   "body": "עיריית אומהה במדינת נברסקה אישרה שהשבתת הרשתות שהחלה ב-13 בדצמבר ופגעה בכ-70 גופים של העירייה והמחוז היא מתקפת כופרה ושמידע נגנב. לפי דיווחים מדובר במידע שקשור לכמעט 500 אלף תושבים, וקבוצת INC פרסמה את מחוז דאגלס באתר ההדלפות עם ספירה לאחור של שבעה ימים, טענה שלא אומתה. המקרה מדגים את הסיכון בתשתית IT משותפת לכמה גופים, ולכן ארגונים צריכים להפריד רשתות ולוודא גיבויים מנותקים.",
+   "severity": "גבוה",
+   "sectors": [],
+   "vendors": [
+    "INC"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "קנזס הכריזה על מצב חירום אחרי מתקפה על מערכת דמי האבטלה שאולי חשפה מספרי Social Security ופרטי בנק",
+   "body": "מושלת קנזס הכריזה על מצב חירום אחרי מתקפה על מערכת דמי האבטלה שלפי הרשויות בוצעה בסיוע בינה מלאכותית. מי שהגיש תביעה בין 1 ביולי 2018 ל-9 בדצמבר 2026 עשוי להיות מושפע, והמידע שאולי נחשף כולל שמות, תאריכי לידה, מספרי Social Security ופרטי בנק, אך לא נמצאו סימנים לשינוי תביעות או לתביעות מזויפות. ארגונים צריכים לצפות לגל התחזויות ולבדוק בקשות לשינוי פרטי חשבון בנק של עובדים וספקים.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "KCUR",
+   "source_url": "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "פריצה לספק סקרים חשפה עד 27.57 מיליון רשומות של חברת הביטוח היפנית Sompo",
+   "body": "Sompo Japan מסרה שתוקפים פרצו למערכת הסקרים i-entry שמפעילה הספקית Scala Communications והחזיקו בגישה כ-15 שעות. עד 27.57 מיליון רשומות בסיכון, מתוכן עד 16.3 מיליון עם שמות, פרטי קשר ומספרי פוליסה, והחברה מסרה שלא אותרה דליפה של פרטי בנק או כרטיסי אשראי. זה האירוע השני השנה אצל אותה ספקית, ולכן ארגונים צריכים לבדוק אילו נתוני לקוחות מועברים לכלי סקרים ושירות חיצוניים ולצמצם אותם.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Sompo",
+    "Scala Communications"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "Voya Financial מדווחת על פריצה לשני פורטלים מקוונים וגניבת מידע אישי של יועצים פיננסיים",
+   "body": "Voya Financial מסרה שתוקפים נכנסו בחודש אוקטובר לשניים מהפורטלים המקוונים שלה ולקחו מידע אישי של יועצים פיננסיים. דיווחים לרשויות בטקסס ובדרום קרוליינה מראים לפחות 7,696 נפגעים, החברה לא פרסמה מספר כולל ואף קבוצה לא לקחה אחריות. גופי השקעות צריכים לחזק אימות רב שלבי בפורטלים של שותפים ויועצים ולנטר התחברויות חריגות.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital",
+    "finance"
+   ],
+   "vendors": [
+    "Voya Financial"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "אפליקציית התזונה Yazio: נתוני 26.5 מיליון משתמשים נחשפו לפי רגולטור גרמני",
+   "body": "Yazio הגרמנית מסרה שתוקף נכנס בנובמבר לסביבת אנליטיקה פנימית באמצעות פרטי גישה טכניים שנפרצו, וחשף שמות, כתובות דוא\"ל, תאריכי לידה ונתוני משקל וכושר. לפי רשות הגנת מידע גרמנית מספר הנפגעים מגיע ל-26.5 מיליון ברחבי העולם, החברה לא פרסמה מספר בעצמה ולפי הדיווח סירבה לדרישת כופר של 25 אלף אירו. ארגונים צריכים לוודא שפרטי גישה טכניים לסביבות אנליטיקה מתחלפים באופן קבוע ומוגנים באימות חזק.",
+   "severity": "בינוני",
+   "sectors": [
+    "health",
+    "tech"
+   ],
+   "vendors": [
+    "Yazio"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת הכופרה Play טוענת לתקיפת רשת שירותי הרכב הקנדית CARSTAR",
+   "body": "קבוצת Play פרסמה ב-23 בדצמבר את CARSTAR, רשת מוסכי תיקון רכב בקנדה, באתר ההדלפות שלה ומאיימת לפרסם מידע אם לא תיענה. הטענה לא אומתה והחברה לא הגיבה בפומבי. מוסכים וסוכנויות רכב מחזיקים מידע אישי ופרטי ביטוח של לקוחות, ולכן כדאי לבדוק גישה מרחוק לא מאובטחת ולוודא גיבויים מנותקים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "CARSTAR",
+    "Play"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/play-ransomware-strikes-canadian-automotive-leader-carstar/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "קבוצת n0n טוענת לפריצה ל-Lyft ומאיימת לחשוף את כל המידע",
+   "body": "קבוצת n0n פרסמה ב-23 בדצמבר את Lyft, פלטפורמת הנסיעות האמריקאית, וטוענת שתחשוף את כל המידע אם לא ייפתח משא ומתן. הטענה לא אומתה ו-Lyft לא אישרה אירוע. חברות תחבורה ושיתוף נסיעות צריכות להיערך לפישינג נגד נהגים ולקוחות ולבדוק גישה של ספקים לנתוני משתמשים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive",
+    "tech"
+   ],
+   "vendors": [
+    "Lyft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/n0n-ransomware-group-targets-lyft-inc/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "MedusaLocker טוענת לתקיפת חברת הלוגיסטיקה של Volkswagen",
+   "body": "קבוצת MedusaLocker פרסמה ב-19 בדצמבר את Volkswagen Konzernlogistik, זרוע הלוגיסטיקה של קבוצת Volkswagen בגרמניה, באתר ההדלפות שלה. מדובר בטענה מלפני חמישה ימים שלא אומתה, ואין הודעה מהחברה. ספקים ושותפי שרשרת אספקה של יצרניות רכב צריכים לבדוק חיבורי VPN וממשקים לספקים ולהגביל תנועה בין רשתות.",
+   "severity": "בינוני",
+   "sectors": [
+    "logistics",
+    "automotive"
+   ],
+   "vendors": [
+    "Volkswagen",
+    "MedusaLocker"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/medusalocker-strikes-volkswagen-konzernlogistik-gmbh-co-ohg/",
+   "published": "2026-12-19"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "Aurora טוענת לפריצה לחברת ניהול הנכסים הגרמנית BI Management וגניבת קבצי משאבי אנוש",
+   "body": "קבוצת הכופרה Aurora טוענת שתקפה ב-23 בדצמבר את BI Management GmbH, חברת ניהול נכסים בגרמניה, ולקחה רשומות משאבי אנוש וקבצים תפעוליים. זו טענה של התוקפים שלא אומתה. חברות ניהול נכסים צריכות להזהיר דיירים ובעלי נכסים מפני הודעות מזויפות לשינוי פרטי תשלום.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [
+    "BI Management",
+    "Aurora"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/aurora-ransomware-strikes-german-property-manager-bi-management-gmbh/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i15",
+   "section": "אירועים בארגונים",
+   "title": "TheGentlemen טוענת לפריצה לחברת ההשקעות הבלגית AtlasInvest",
+   "body": "אתר המעקב Breachsense רשם ב-23 בדצמבר טענה של קבוצת TheGentlemen לפריצה ל-AtlasInvest, חברת השקעות מבלגיה. הטענה לא אומתה ואין פרטים על היקף המידע. גופי השקעות צריכים לבדוק את חשיפת שירותי הגישה מרחוק ולתרגל תרחיש של דליפת נתוני משקיעים.",
+   "severity": "בינוני",
+   "sectors": [
+    "capital"
+   ],
+   "vendors": [
+    "AtlasInvest",
+    "TheGentlemen"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Breachsense",
+   "source_url": "https://www.breachsense.com/breaches/2026/december/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i16",
+   "section": "פגיעויות",
+   "title": "Grafana תיקנה חולשה קריטית ב-SQL Expressions שמאפשרת למשתמש צפייה להפיל את השרת ואולי להריץ קוד",
+   "body": "Grafana Labs פרסמה תיקון לחולשה קריטית ברכיב SQL Expressions, שמאפשרת למשתמש בתפקיד Viewer בלבד לגרום לקריסת השרת ואולי להריץ קוד שרירותי. Grafana נפוצה בצוותי פיתוח ותפעול ומחוברת לעיתים קרובות למקורות נתונים רגישים. יש לעדכן לגרסה המתוקנת בהקדם, ועד אז לבדוק אם התכונה sqlExpressions מופעלת ולצמצם משתמשי Viewer לא נחוצים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Grafana"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i17",
+   "section": "פגיעויות",
+   "title": "חולשה באימות DNSSEC גרמה ל-BIND, Knot Resolver ו-PowerDNS Recursor לסמן תשובות מזויפות כמאומתות",
+   "body": "חוקרים חשפו חולשה באימות DNSSEC שאפשרה לשלושת שרתי ה-DNS הנפוצים BIND, Knot Resolver ו-PowerDNS Recursor להחזיר תשובות מזויפות לשמות שאינם קיימים ולסמן אותן כמאומתות. מדובר בפגיעה במנגנון שארגונים סומכים עליו כדי למנוע הרעלת DNS. ארגונים שמפעילים שרתי resolver פנימיים צריכים לעקוב אחר ייעוצי ISC, CZ.NIC ו-PowerDNS ולהתקין את התיקונים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "ISC BIND",
+    "Knot Resolver",
+    "PowerDNS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i18",
+   "section": "פגיעויות",
+   "title": "פרויקט הליבה של Linux פרסם 548 מזהי CVE ביום אחד, כולל חולשת TUN בת 14 שנים",
+   "body": "פרויקט ליבת Linux פרסם 548 מזהי CVE ביום אחד, לעומת 320 שהוכרזו בין 8 ל-21 בדצמבר. במנה נכללת חולשה בת 14 שנים במנהל ההתקן TUN שעלולה לחשוף זיכרון ליבה למשתמשים מקומיים בחלק מהמערכות. הכמות מקשה על תעדוף, ולכן כדאי להתמקד בעדכוני ליבה של ההפצה ולתעדף שרתים מרובי משתמשים וסביבות קונטיינרים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Linux"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i19",
+   "section": "איומים",
+   "title": "נוזקת WA Sync גונבת סשנים של WhatsApp Web, עוגיות דפדפן וסיסמאות שמורות מעסקים קטנים ובינוניים",
+   "body": "חוקרים חשפו קמפיין נגד עסקים קטנים ובינוניים באסיה ובעיקר בדרום מזרח אסיה, שבו נוזקה בשם WA Sync גונבת סשנים פעילים של WhatsApp Web, עוגיות דפדפן וסיסמאות שמורות. גניבת סשנים מאפשרת לתוקף להשתלט על חשבון בלי לעקוף אימות רב שלבי. ארגונים צריכים להגביל שמירת סיסמאות בדפדפן ולנתק סשנים פעילים של WhatsApp Web בתחנות שנחשדות כנגועות.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail",
+    "tech"
+   ],
+   "vendors": [
+    "WhatsApp"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i20",
+   "section": "איומים",
+   "title": "מתקפת כופרה על יצרנית מוני החשמל החכמים Osaki Electric נכנסה דרך חשבון VPN ללא אימות רב שלבי",
+   "body": "יצרנית מוני החשמל החכמים היפנית Osaki Electric נפגעה ממתקפת כופרה שנכנסה דרך חשבון VPN שלא היה מוגן באימות רב שלבי. זהו וקטור חוזר במתקפות על יצרנים וספקי תשתית. יש לוודא שכל חשבונות ה-VPN, כולל חשבונות שירות וספקים, מחייבים אימות רב שלבי ולבטל חשבונות רדומים.",
+   "severity": "בינוני",
+   "sectors": [
+    "industry",
+    "energy"
+   ],
+   "vendors": [
+    "Osaki Electric"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Security Boulevard",
+   "source_url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-23-2026/",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i21",
+   "section": "ישראל",
+   "title": "מערך הסייבר מזהיר מהודעות וואטסאפ שמתחזות למערך ומפיצות אפליקציית אנטי וירוס מזויפת",
+   "body": "מערך הסייבר הלאומי מזהיר מגל הודעות וואטסאפ שמתחזות למערך, טוענות שהמכשיר נגוע ומפנות להתקנת אפליקציית אנטי וירוס מזויפת לאנדרואיד שמתחזה לחנות Google Play. המערך מדגיש שהוא אינו שולח קישורים כאלה ושמי שהתקין צריך לנתק את המכשיר מהרשת מיד, כי מחיקת האפליקציה לבדה אינה מספיקה. ארגונים צריכים להפיץ את האזהרה לעובדים ולחסום התקנה ממקורות לא מוכרים במכשירים מנוהלים.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "WhatsApp",
+    "Google Play"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "ישראל היום",
+   "source_url": "https://www.israelhayom.co.il/news/local/article/22126348",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i22",
+   "section": "ישראל",
+   "title": "גלובס: ארגון ממוצע בישראל ספג 2,589 מתקפות סייבר בשבוע בחודש האחרון לפי Check Point",
+   "body": "לפי נתוני Check Point שפורסמו בגלובס, בין 23 בנובמבר ל-20 בדצמבר ספג ארגון ממוצע בישראל 2,589 מתקפות סייבר בשבוע, ואלפי עסקים נפגעו בגל של עשרה ימים. הגל כולל דליפות דרך ספקי דיוור ומערכות הזמנה, בהן ActiveTrail ומערכות של בתי מלון. ארגונים צריכים למפות ספקי SaaS שמחזיקים מידע לקוחות ולוודא שקיימת אצלם חובת דיווח מהירה.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Check Point",
+    "ActiveTrail"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001568581",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i23",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של Microsoft 365, Azure, AWS או Cloudflare ב-24 השעות האחרונות, ושירות הגיוס iCIMS מדווח על השבתה",
+   "body": "לא דווחה השבתה רחבה של Microsoft 365, Azure, AWS או Cloudflare ב-23 בדצמבר, ושירות ניטור הזמינות Uptime הציג את Azure כתקין. דף הסטטוס הרשמי של פלטפורמת הגיוס iCIMS הציג את השירות כמושבת ומשתמשים דיווחו על תקלות, החברה לא פרסמה סיבה ואין דיווח שמדובר במתקפת סייבר. ארגונים שמשתמשים ב-iCIMS צריכים לתכנן חלופה זמנית לתהליכי גיוס ולעקוב אחר הודעות הספק.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "iCIMS",
+    "Microsoft",
+    "AWS",
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "StatusGator",
+   "source_url": "https://statusgator.com/services/icims",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i24",
+   "section": "רגולציה בעולם",
+   "title": "כתב אישום בארה\"ב נגד שני צרפתים שלפי החשד חברים ב-ShinyHunters והקימו את BreachForums",
+   "body": "התביעה הפדרלית בסיאטל חשפה כתב אישום נגד Rafael Lenoir ו-El Mainy, אזרחי צרפת, בחשד לקשירת קשר לפריצה ולגניבת מידע מיותר מ-60 חברות בשנים 2020 ו-2021 ולהקמת פורום BreachForums. El Mainy מואשם גם בהשתתפות בסחיטה של לפחות 30 קורבנות בין 2023 ל-2025. השניים נעצרו בצרפת ב-2025 וממתינים שם למשפט, ומדובר בהאשמות בלבד.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [
+    "ShinyHunters",
+    "BreachForums"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i25",
+   "section": "רגולציה בעולם",
+   "title": "ה-EDPB פרסם טיוטת הנחיות להטלת קנסות לפי GDPR",
+   "body": "מועצת הגנת המידע האירופית פרסמה טיוטת הנחיות שמסבירות מתי הפרה מובילה לקנס ומתי תיקון ההפרה בלבד אינו מספיק כדי להימנע ממנו. ההנחיות רלוונטיות לחברות ישראליות שמעבדות מידע של תושבי האיחוד. כדאי לתעד את פעולות התיקון אחרי כל אירוע ואת לוחות הזמנים שלהן כדי להראות שיתוף פעולה עם הרגולטור.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "EDPB"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Herbert Smith Freehills Kramer",
+   "source_url": "https://www.hsfkramer.com/notes/data/2026-posts/edpb-guidelines-on-imposing-fines",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i26",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "דיווח: סוכן ה-AI של Meta בוואטסאפ, Muse, חושף משתמשים לסיכוני פרטיות ו-prompt injection",
+   "body": "GBHackers מדווח שסוכן ה-AI החדש Muse של Meta בוואטסאפ חושף משתמשים לסיכוני פרטיות ולמתקפות prompt injection. סוכן שקורא תוכן שיחות ופועל בשם המשתמש עלול לבצע פעולות לפי הוראות שהוטמנו בהודעות. ארגונים שעובדים מול לקוחות בוואטסאפ צריכים לקבוע מדיניות לשימוש בסוכני AI בערוצי תקשורת ארגוניים ולהגביל שיתוף מידע רגיש בהם.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Meta",
+    "WhatsApp"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "GBHackers",
+   "source_url": "https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users",
+   "published": "2026-12-23"
+  }
+ ],
+ "tasks": [
+  "לסקור ב-Entra ID את כל ה-service principals שקשורים ל-Ivanti, למחוק סודות ותעודות לא מוכרים ולבדוק פעילות Graph חריגה.",
+  "לעדכן את Grafana לגרסה המתוקנת ולצמצם משתמשים בתפקיד Viewer עד להתקנה.",
+  "לחברות שעובדות מול רשות החדשנות: להזהיר את ההנהלה ואת צוותי הכספים מפני פישינג שמתחזה לרשות ולבדוק אילו מסמכים הועברו אליה.",
+  "לבדוק חיבורים בין מערכות הנהלת חשבונות לבנקים, להחליף אישורי חיבור ולהגדיר התראה על העברות קטנות חריגות.",
+  "לחייב אימות רב שלבי בכל חשבונות ה-VPN, כולל חשבונות ספקים ושירות, ולבטל חשבונות רדומים.",
+  "להפיץ לעובדים את אזהרת מערך הסייבר על הודעות וואטסאפ מתחזות ולחסום התקנה ממקורות לא מוכרים במכשירים מנוהלים."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-25",
+   "title": "מועד התיקון של CISA לחולשות ServiceNow CVE-2026-138442 ו-Apple CVE-2026-145459",
+   "source_url": "https://scworld.com/brief/cisa-adds-servicenow-and-apple-vulnerabilities-to-known-exploited-catalog"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-24T04:37:36Z"
+}
