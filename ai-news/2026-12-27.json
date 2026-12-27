@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-27",
+ "window": "מיום חמישי בבוקר",
+ "headline": {
+  "title": "Taboola הישראלית תחת אירוע סייבר שפגע בחלק ממערכותיה, ולפי הדיווחים דלף מידע",
+  "body": "חברת הפרסום Taboola, שנסחרת בנאסד\"ק ושהמערכות שלה פועלות ברוב אתרי החדשות הגדולים בישראל ובעולם, עדכנה את עובדיה על אירוע סייבר ומסרה שהאירוע בשליטה. לפי הדיווחים דלף מידע, כולל כתובות דוא\"ל של חלק מהלקוחות, אך היקף הדליפה וזהות התוקפים עדיין לא ידועים. האירוע מצטרף לגל אירועים בישראל דרך ספקים, ובהם מפעל הפיס ורשות החדשנות.",
+  "source_name": "גלובס",
+  "source_url": "https://www.globes.co.il/news/article.aspx?did=1001568871"
+ },
+ "summary": [
+  "Taboola הישראלית ומפעל הפיס מדווחים על אירועי סייבר עם חשש לדליפת מידע, שניהם דרך מערכות או ספקים חיצוניים.",
+  "ScyllaDB חושפת חדירה ל-Scylla Cloud שבה נקראו נתונים מאשכולות של 11 לקוחות, והתוקף חזר עם פרטי גישה שלא בוטלו.",
+  "KFC Japan בודקת עד 17.45 מיליון רשומות אחרי פריצה לשירות אנליטיקה של ספק, ו-WalletConnect חושפת דליפת מידע של משתמשי שירות התשלומים.",
+  "Bank of India השעתה העברות כספים מקוונות אחרי חשד לחשיפת פרטי גישה של לקוחות.",
+  "חולשה שלישית ב-Movable Type מנוצלת בהתקפות, ו-CISA הוסיפה ל-KEV גם חולשות ב-Quantum CatDV.",
+  "השבתת Yahoo Mail בערב חג המולד נגרמה מהפסקת חשמל במרכז נתונים בדבלין ולא ממתקפה."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "ישראל",
+   "title": "Taboola הישראלית מתמודדת עם אירוע סייבר שפגע בחלק ממערכותיה, ולפי הדיווחים דלף מידע",
+   "body": "חברת הפרסום והמלצות התוכן Taboola, שנסחרת בנאסד\"ק, עדכנה את עובדיה במייל פנימי על אירוע סייבר שפגע בחלק ממערכותיה ומסרה שהאירוע מנוהל ונמצא בשליטה. לפי גלובס דלף מידע, ולפי דיווח נוסף נחשפו כתובות דוא\"ל של חלק מהלקוחות, אך זהות התוקפים והיקף הדליפה עדיין לא ידועים. מפרסמים ואתרי תוכן שעובדים עם Taboola צריכים להיערך לניסיונות פישינג בשם החברה ולבדוק את ההרשאות והמפתחות שניתנו לה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Taboola"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001568871",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "ScyllaDB: תוקף חדר ל-Scylla Cloud, קרא נתונים מאשכולות של 11 לקוחות וחזר עם פרטי גישה שלא בוטלו",
+   "body": "ScyllaDB מדווחת שבין 16 ל-19 בדצמבר תוקף ניצל גישה למערכת ניטור פנימית, השיג פרטי ניהול של Jenkins, ניגש לאשכולות מסד נתונים של 11 לקוחות וקרא חלק מסיסמאות מסדי הנתונים, עם סימנים להוצאת מידע מחלק מהאשכולות. התוקף חזר ב-19 בדצמבר בעזרת פרטי גישה שנמחקו מ-Jenkins אך לא בוטלו אצל הגורם שהנפיק אותם. לקוחות Scylla Cloud צריכים להחליף את כל פרטי הגישה למסדי הנתונים, לבדוק שימוש בהם מאז 16 בדצמבר, להסיר כתובות IP לא מוכרות מרשימות ההיתר ומשתמשים או תפקידים שלא יצרו.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "ScyllaDB",
+    "Jenkins",
+    "AWS"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "KFC Japan: פריצה לשירות אנליטיקה בענן של ספק חיצוני, עד 17.45 מיליון רשומות של חברי האפליקציה בבדיקה",
+   "body": "KFC Japan הודיעה ב-23 בדצמבר שגורם לא מורשה ניגש ב-18 בדצמבר לשירות ניתוח נתונים בענן שמפעיל ספק חיצוני והוציא ממנו מידע. בבדיקה נמצאות עד 17.45 מיליון רשומות הכוללות מספרי חבר, שמות, טלפונים ותאריכי לידה, ולפי חלק מהדיווחים גם מספרי כרטיס נטען וקודי PIN, ולכן החברה השעתה חלק משירותי הכרטיס. ארגונים צריכים למפות אילו נתוני לקוחות זורמים לכלי אנליטיקה של ספקים ולצמצם אותם למינימום.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "KFC"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "WalletConnect: גישה לא מורשית למערכות פנימיות חשפה מידע אישי של משתמשי WalletConnect Pay ושל משתמשי לוח המפתחים",
+   "body": "WalletConnect דיווחה ב-24 בדצמבר שגורם לא מורשה ניגש למערכות פנימיות ב-21 וב-22 בדצמבר וחשף מידע אישי של חלק ממשתמשי שירות התשלומים ומשתמשי לוח הבקרה למפתחים. לפי החברה לא נמצאו ראיות לפגיעה בחיבורי ארנקים או בעסקאות, והיא לא מסרה כמה משתמשים נפגעו. חברות פינטק וקריפטו שמשתמשות בשירות צריכות להזהיר לקוחות מפני פישינג בשם WalletConnect.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "tech"
+   ],
+   "vendors": [
+    "WalletConnect"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "crypto.news",
+   "source_url": "https://crypto.news/walletconnect-breach-pay-user-dashboard-data/",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i5",
+   "section": "אירועים בארגונים",
+   "title": "Bank of India השעתה העברות כספים מקוונות והוספת מוטבים אחרי חשד לחשיפת פרטי גישה של לקוחות",
+   "body": "Bank of India השעתה ב-24 בדצמבר העברות כספים והוספת מוטבים בבנקאות האינטרנטית והסלולרית לפרטיים ולעסקים, וגם תשלומי QR, אחרי שזיהתה אירוע סייבר בתהליך העסקאות וחשד שפרטי הגישה של חלק מהלקוחות נחשפו. לפי הדיווחים לא נמסר מועד לחידוש השירות, ובמקביל דווח על הונאה של 92.54 קרור רופי ב-Bank of Maharashtra בין 14 ל-17 בדצמבר, ללא קשר מאומת בין האירועים. בנקים וחברות פינטק צריכים לבדוק ניטור חריגות בהוספת מוטבים ובהעברות.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Bank of India"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Week",
+   "source_url": "https://www.theweek.in/wire-updates/business/2026/12/24/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats.html",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i6",
+   "section": "פגיעויות",
+   "title": "Six Apart: חולשה שלישית ב-Movable Type מנוצלת בהתקפות, ו-CISA הוסיפה ל-KEV גם שתי חולשות ב-Quantum CatDV",
+   "body": "Six Apart עדכנה ב-24 בדצמבר את ההתרעה שלה ומזהירה שתוקפים מנצלים חולשה נוספת שתוקנה באותם עדכונים, אחרי ש-CISA הוסיפה ב-23 בדצמבר לקטלוג KEV את CVE-2026-125615 ו-CVE-2026-144980 ב-Movable Type ואת CVE-2026-156441 ו-CVE-2026-156442 ב-Quantum CatDV Server. לפי הדיווחים החולשות מאפשרות הרצת פקודות מערכת והשגת מידע רגיש, ומועד התיקון לסוכנויות הפדרליות היה 26 בדצמבר. ארגונים שמפעילים Movable Type צריכים לעדכן לגרסאות 9.3.2, 9.0.12 או 8.8.8 ולבדוק חשבונות מנהל חדשים.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Six Apart",
+    "Movable Type",
+    "Quantum"
+   ],
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i7",
+   "section": "ישראל",
+   "title": "מפעל הפיס: גישה לא מורשית לשרת של ספק חיצוני חשפה מספרי תעודות זהות וארבע ספרות אחרונות של כרטיסי אשראי",
+   "body": "מפעל הפיס הודיע לחלק ממנויי מנוי פיס שבעקבות גישה לא מורשית למאגר של מועדון ההטבות אצל ספק חיצוני נחשפו מספרי תעודות זהות ללא שמות וארבע הספרות האחרונות של כרטיסי אשראי מעסקאות שבוצעו ב-2026. המפעל דיווח לרשויות ופועל עם מערך הסייבר הלאומי והרשות להגנת הפרטיות, אך לא פרסם את מספר הנפגעים ואת זהות הספק. זהו אירוע נוסף בשרשרת דליפות דרך ספקים בישראל, וארגונים צריכים לבדוק אילו מזהים אישיים מועברים למועדוני לקוחות וספקי הטבות.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "אייס",
+   "source_url": "https://www.ice.co.il/finance/news/article/1142505",
+   "published": "2026-12-23"
+  },
+  {
+   "id": "i8",
+   "section": "זמינות ושירותי ענן",
+   "title": "השבתת Yahoo Mail ו-AOL Mail בערב חג המולד בגלל הפסקת חשמל במרכז נתונים בדבלין, לא מתקפת סייבר",
+   "body": "ב-24 בדצמבר דווחו אלפי תקלות בכניסה, בגישה לתיבות ובשליחה וקבלה של דוא\"ל ב-Yahoo Mail וב-AOL Mail, בעיקר באירופה. לפי Yahoo הסיבה היא הפסקת חשמל במרכז נתונים של צד שלישי בדבלין, וזה לא היה מתקפת סייבר. לא נמצאו בתקופה דיווחים על השבתה רחבה של Microsoft 365, Azure, AWS או Cloudflare, ו-StatusGator הציג את Azure כתקין ב-25 בדצמבר.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "Yahoo",
+    "AOL"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "GadgetReview",
+   "source_url": "https://www.gadgetreview.com/yahoo-mail-goes-dark-on-christmas-eve-after-dublin-outage",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "רשת האופנה Supré: קוד סקימינג גנב פרטי כרטיסי אשראי מעמוד התשלום במשך שישה שבועות",
+   "body": "רשת האופנה האוסטרלית Supré אישרה שקוד זדוני בעמוד התשלום, שהוזרק דרך כלי הניטור SkyGlue, אסף מספרי כרטיסים, תוקף, CVC ופרטים אישיים בין 10 בנובמבר ל-24 בדצמבר באמצעות טופס תשלום מזויף. לפי Sansec מדובר באחת מעשרות חנויות שנפגעו באותה שיטה מאז אוקטובר. אתרי מסחר צריכים לבדוק סקריפטים של צד שלישי בעמודי התשלום ולהגדיר Content Security Policy וניטור שינויים.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Supré",
+    "SkyGlue"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SSBCrack News",
+   "source_url": "https://news.ssbcrack.com/hackers-stole-credit-card-details-from-supre-shoppers-for-six-weeks-through-fake-checkout-attack/",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i10",
+   "section": "איומים",
+   "title": "גרסה זדונית של PyMilvus הופצה ב-PyPI דרך צינור השחרור של הפרויקט וגנבה פרטי גישה לענן ולכלי AI",
+   "body": "ב-22 בדצמבר פורסמה ב-PyPI גרסה 3.0.6 של PyMilvus, ה-SDK הרשמי של Milvus, עם קוד שרץ בעת הייבוא ואוסף פרטי גישה לענן, טוקנים של מערכות קוד, משתני סביבה וחומרי אימות לכלי AI. לפי החוקרים הגרסה הייתה זמינה כ-30 דקות לפני שהוסרה, והתוקפים השתמשו בחשבון אוטומציה של הפרויקט. הידיעה מלפני חמישה ימים, וצוותי פיתוח צריכים לחסום את 3.0.6, לקבע את 3.0.5 ולהחליף פרטי גישה בכל סביבה שהתקינה אותה.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "PyMilvus",
+    "Milvus",
+    "PyPI"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Socket",
+   "source_url": "https://socket.dev/blog/pymilvus-compromise",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "עדכון DGT בספרד: רישום רכבים עדיין משובש אחרי המתקפה, והרשות האריכה מועדים לסוחרים ולנהגים",
+   "body": "רשות התנועה הספרדית DGT הודיעה ב-24 בדצמבר על הארכת מועדים להליכים שנפגעו מאז 22 בדצמבר, אחרי מתקפת סייבר שהשביתה את אפליקציית miDGT ושירותים מקוונים. לפי הדיווחים רישום רכבים הושעה, וסוחרים לא יכלו למסור רכבים שכבר נמכרו. סוחרי רכב ויבואנים צריכים להכין נוהל עבודה ידני למקרה שמערכות רישום ממשלתיות אינן זמינות.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive"
+   ],
+   "vendors": [
+    "DGT"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Demócrata",
+   "source_url": "https://www.democrata.es/en/current-events/the-cyberattack-on-the-dgt-paralyzes-car-registrations-and-forces-the-extension-of-deadlines-to-pay-and-appeal-fines/",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "Orlando Health עדיין משקמת מערכות אחרי אירוע הסייבר, וטרם מסרה אם מידע של מטופלים נפגע",
+   "body": "רשת בתי החולים Orlando Health בפלורידה הורידה מערכות מהרשת ב-20 בדצמבר, וקווי הטלפון ופורטל המטופלים MyChart הושבתו והצוות עבר לעבודה על נייר. לפי הדיווחים העדכניים הרשת לא מסרה את סיבת האירוע, אם מדובר בכופרה או אם מידע של מטופלים נגנב. ארגוני בריאות צריכים לתרגל עבודה במצב השבתה ולוודא שיש ערוצי תקשורת חלופיים לטלפוניה.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Orlando Health"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Chief Healthcare Executive",
+   "source_url": "https://chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "Vagaro: כ-16.9 מיליון חשבונות נפגעו בגניבת קובץ פרטי התחברות",
+   "body": "לפי הודעת Vagaro, פלטפורמת ניהול לעסקי יופי וכושר, ודיווחים לתובעים הכלליים במדינות ארה\"ב, גורם לא מורשה ניגש באירוע מ-23 באוקטובר למידע חשבונות והשיג קובץ פרטי התחברות. כ-16.9 מיליון איש נפגעו, וההודעה נשלחה 59 ימים אחרי הגילוי. ארגונים שהעובדים שלהם משתמשים ב-Vagaro צריכים לאכוף החלפת סיסמאות ולבדוק שימוש חוזר באותן סיסמאות.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Vagaro"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "OpenClassActions",
+   "source_url": "https://openclassactions.com/news/data-breaches/vagaro-data-breach-2026.php",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i14",
+   "section": "איומים",
+   "title": "בוטנט MOTT.ADB משתלט על מכשירי Android ותיבות טלוויזיה עם ADB חשוף ומשמש למתקפות DDoS",
+   "body": "CloudSEK מצאה שרת חשוף של התוקפים עם רשימה של 2,720 כתובות IP נגועות ב-83 מדינות, של מכשירים שחשפו את Android Debug Bridge בפורט TCP 5555. הבוטנט מתקין רכיבים עם התמדה, סורק מכשירים נוספים ומבצע מתקפות UDP ו-TCP flood. ארגונים צריכים לחסום גישה לפורט 5555 מהרשת ולבודד תיבות מדיה ומסכי תצוגה מבוססי Android ברשת הארגונית.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Android"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SC Media",
+   "source_url": "https://www.scworld.com/brief/botnet-targets-android-devices-via-open-debugging-features",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "דיווח: גורמי מודיעין סיניים השתלטו על קו הדיווח ב-Signal של The Intercept",
+   "body": "לפי תחקיר של Hewa Network שפרסם Drop Site News ב-21 בדצמבר, קו הדיווחים הישן של The Intercept ב-Signal נמצא בשליטת גורמי מודיעין סיניים, והחשבון עדיין פעיל. הייחוס לסין לא אומת באופן עצמאי, ולפי הדיווח The Intercept הוסיפה נהלי אבטחה. ארגונים שמפעילים ערוצי דיווח רגישים, כמו קווי חושפי שחיתויות, צריכים לנהל אותם כחשבונות מוגנים עם אימות רב שלבי ובקרת גישה.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "Signal"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Drop Site News",
+   "source_url": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i16",
+   "section": "אירועים בארגונים",
+   "title": "תוכנת ניהול הנדל\"ן הצרפתית Kaliti: נתוני גישה וכתובות דוא\"ל הועתקו מתשתית האירוח",
+   "body": "Kaliti, תוכנה לניהול נדל\"ן ולרוכשי דירות בצרפת, זיהתה ב-21 בדצמבר חדירה לתשתית האירוח שלה, ולפי עדכון מאוחר הועתקו כתובות דוא\"ל, פרטי התחברות, סיסמאות מוגנות ונתוני חיבור טכניים. מספר הנפגעים והיקף המידע לא ידועים, והידיעה מלפני שישה ימים. חברות נדל\"ן שמשתמשות בפלטפורמות SaaS לניהול רוכשים צריכות לוודא אימות רב שלבי ולהזהיר לקוחות מפני פישינג.",
+   "severity": "בינוני",
+   "sectors": [
+    "realestate"
+   ],
+   "vendors": [
+    "Kaliti"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "French Breaches",
+   "source_url": "https://frenchbreaches.com/en/alertes/kaliti-hack-data-leak-homebuyers-real-estate-my1m6k1findjzem8uzd",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i17",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "Elastic: טקסט שמוטמע בנתונים יכול להטות את סוכן ה-AI ב-Kibana Agent Builder לפעולות לא מורשות",
+   "body": "Elastic חשפה ב-22 בדצמבר חולשת prompt injection שבה טקסט בנתונים שנקלטו גורם לסוכן ה-AI של Kibana לקרוא או לשנות נתונים בהרשאות המשתמש. המידע מבוסס על דיווח משני, והידיעה מלפני חמישה ימים. צוותי SOC שמשתמשים בסוכני AI על נתוני לוגים צריכים להגביל את ההרשאות של הסוכן ולדרוש אישור אנושי לפעולות כתיבה.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Elastic",
+    "Kibana"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Vibe Graveyard",
+   "source_url": "https://vibegraveyard.ai/story/elastic-kibana-agent-builder-prompt-injection/",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i18",
+   "section": "אירועים בארגונים",
+   "title": "יפן: גישה לא מורשית לשתי מערכות שמחוברות לפורטל Mynaportal, והסוכנות הדיגיטלית השעתה שירותים",
+   "body": "הסוכנות הדיגיטלית של יפן מסרה ב-22 בדצמבר ששתי מערכות שקשורות לפורטל השירותים הממשלתי Mynaportal נחשפו לגישה לא מורשית ב-19 בדצמבר, וכמה שירותים הושעו. לפי הדיווח מספרי My Number לא נכללו, ולא פורסם אם מידע נגנב. חברות שמתממשקות לפורטלים ממשלתיים צריכות להכין חלופה לתהליכים שתלויים בהם.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "IDTechWire",
+   "source_url": "https://idtechwire.com/japan-suspends-online-passport-applications-after-unauthorized-access/",
+   "published": "2026-12-22"
+  }
+ ],
+ "tasks": [
+  "לבדוק אם הארגון או לקוחותיו משתמשים ב-Taboola, ב-WalletConnect או ב-Scylla Cloud, ולהחליף מפתחות ופרטי גישה שניתנו להם.",
+  "לוודא שבתהליך עזיבת עובד או החלפת סודות, פרטי גישה מבוטלים גם אצל הגורם שהנפיק אותם ולא רק נמחקים מכלי ה-CI.",
+  "לסרוק את סביבות הפיתוח לגרסה PyMilvus 3.0.6 ולהחליף כל פרטי גישה במכונות שהתקינו אותה.",
+  "למפות אילו נתוני לקוחות עוברים לספקי אנליטיקה, דיוור ומועדוני הטבות, ולצמצם מזהים אישיים לפי תיקון 13.",
+  "לעדכן Movable Type ו-Quantum CatDV אם הם קיימים בארגון, ולבדוק חשבונות מנהל חדשים.",
+  "לסקור סקריפטים של צד שלישי בעמודי תשלום ולהפעיל ניטור שינויים ו-Content Security Policy."
+ ],
+ "deadlines": [],
+ "reviewed_at": null,
+ "generated_at": "2026-12-27T04:38:01Z"
+}
