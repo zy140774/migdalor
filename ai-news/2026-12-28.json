@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-28",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Coinbase: באג בעיבוד הפקדות נוצל ביום חג המולד לגניבת כספי החברה, לפי הערכות כ-85.6 מיליון דולר",
+  "body": "Coinbase אישרה שתוקפים ניצלו באג בעיבוד ההפקדות ב-25 בדצמבר וגנבו כספים של החברה, ומסרה שהבאג תוקן וכספי הלקוחות לא נפגעו. Lookonchain קישרה 40 ארנקים לגניבה והעריכה אותה ב-85.6 מיליון דולר, ו-Coinbase לא מסרה סכום רשמי.",
+  "source_name": "Cointelegraph",
+  "source_url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+ },
+ "summary": [
+  "Coinbase אישרה ניצול של באג בעיבוד הפקדות בחג המולד, והגניבה מוערכת בכ-85.6 מיליון דולר מכספי החברה.",
+  "Vodafone UK ו-Nexi מדווחות על דליפות שכוללות פרטי חשבונות בנק ונתוני כרטיסי אשראי, בחלקם עם CVV.",
+  "Springer Nature מושבתת מאז 24 בדצמבר בגלל אירוע סייבר, והחזרה צפויה בהדרגה השבוע.",
+  "Google חשפה דלת אחורית בת שנה ב-anacron של Debian שמאפשרת הרצת קוד כ-root, וב-Adminer נמצאה חולשת RCE קריטית ללא אימות.",
+  "במזרח אסיה נחשפו פריצה לאתר המכס של דרום קוריאה עם מידע של כ-860,000 נוסעים ומתקפות בסיוע AI על יותר מ-50 חברות תשלומים בסין.",
+  "לא נרשמה השבתה רחבה של שירותי ענן מרכזיים, ו-X חוותה שיבוש בכמה מדינות בלי סיבה רשמית."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "Coinbase: תוקפים ניצלו באג בעיבוד הפקדות ביום חג המולד ומשכו כספים של החברה, לפי הערכות כ-85.6 מיליון דולר",
+   "body": "Coinbase אישרה שבאג בתהליך עיבוד ההפקדות נוצל ב-25 בדצמבר כדי לגנוב סכום שהיא מכנה קטן מכספי החברה, ומסרה שהבאג תוקן וכספי הלקוחות לא נפגעו. פלטפורמת Lookonchain קישרה 40 ארנקים לגניבה והעריכה אותה ב-85.6 מיליון דולר, ו-Coinbase עצמה לא מסרה סכום. ארגונים פיננסיים ופינטק צריכים לבדוק בקרות התאמה בזמן אמת בין רישום פנימי של הפקדות לבין אישור בפועל ברשת, ולהגדיר התראות על משיכות חריגות.",
+   "severity": "קריטי",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Coinbase"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Cointelegraph",
+   "source_url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "Springer Nature: אתרי Nature, SpringerLink ו-BMC ומערכת הגשת המאמרים מושבתים מאז 24 בדצמבר בגלל אירוע סייבר",
+   "body": "המו\"ל המדעי Springer Nature כיבה בעצמו מערכות ב-24 בדצמבר כאמצעי הגנה, ואתרים כמו nature.com ו-link.springer.com החזירו שגיאות. החברה מסרה שאין כרגע עדות לפגיעה בנתוני לקוחות ושהיא מצפה להחזיר מערכות בהדרגה במהלך השבוע הקרוב. ארגונים שמסתמכים על פלטפורמות תוכן ומנויים חיצוניים צריכים להיערך לניסיונות פישינג בשם הספק ולבדוק תוכנית המשכיות לשירותים חיצוניים קריטיים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Springer Nature"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Forbes",
+   "source_url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+   "published": "2026-12-26"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "Vodafone UK: גישה לא מורשית למערכות חשפה מידע של פחות מ-25,000 לקוחות, אצל חלקם גם פרטי חשבון בנק",
+   "body": "Vodafone גילתה ב-22 בדצמבר גישה לא מורשית למערכותיה, ניתקה את המערכות שנפגעו, דיווחה ל-ICO והחלה ב-27 בדצמבר לשלוח הודעות ללקוחות. לפי ההודעה לא נחשפו קודי PIN, פרטי כניסה לבנקאות מקוונת או סיסמאות, אך אצל חלק מהלקוחות ייתכן שנחשפו מספר חשבון וקוד סניף. החברה לא מסרה איך התוקף נכנס, וארגונים צריכים להזהיר עובדים ולקוחות מפני הונאות בשם ספקי תקשורת ובנקים.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Vodafone"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published": "2026-12-27"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "Nexi: תוקפים גנבו נתוני כרטיסי אשראי מכ-42,000 עסקאות, ובחלק מהמקרים גם את קוד ה-CVV",
+   "body": "קבוצת התשלומים האיטלקית Nexi זיהתה גישה לא מורשית ב-10 בדצמבר ופרסמה עליה ב-21 בדצמבר, ובהבהרה מאוחרת יותר מסרה שנחשפו נתוני כרטיס מכ-42,000 עסקאות. במספר מוגבל של מקרים נחשף גם קוד ה-CVV ובמספר קטן עוד יותר גם פרטי קשר, והחברה לא מסרה כמה כרטיסים או מוצרים מעורבים. סוחרים ומנפיקים צריכים להגביר ניטור הונאות ולהזכיר ללקוחות ששום גוף לא מבקש CVV או קוד חד פעמי בקישור.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "retail"
+   ],
+   "vendors": [
+    "Nexi"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published": "2026-12-26"
+  },
+  {
+   "id": "i5",
+   "section": "איומים",
+   "title": "דלת אחורית בחבילת anacron של Debian שהתקיימה כשנה אפשרה הרצת קוד כ-root, נפגעו גם Ubuntu 26.10 ו-Kali",
+   "body": "חוקר מ-Google חשף דלת אחורית בגרסאות anacron מ-2.3-46 עד 2.3-53 שהופצו בענפי unstable, testing ו-experimental של Debian, וגם ב-Ubuntu 26.10 וב-Kali. הקוד מריץ כ-root קובץ בגודל 4KB שתואם hash מסוים, והמטען המקורי עדיין לא אותר, וצוות האבטחה של Debian הסיר את הקוד בגרסה 2.3-53.1. ארגונים צריכים לאתר שרתים ותחנות עם הגרסאות שנפגעו, לעדכן מיד ולבדוק קבצים חשודים בתיקיית tmp.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Debian",
+    "Ubuntu",
+    "Kali Linux"
+   ],
+   "cves": [
+    "CVE-2026-159651"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "דרום קוריאה: פריצה חשודה בסיוע AI לאתר הצהרות המכס חשפה מידע של כ-860,000 נוסעים",
+   "body": "שירות המכס של דרום קוריאה זיהה גישה חריגה לאתר הצהרות הנוסעים ב-22 בדצמבר ופרסם על כך ב-25 בדצמבר. המידע שעלול היה להיחשף כולל שמות, תאריכי לידה, שלושת התווים הראשונים של מספר הדרכון ופרטי הצהרות מכס שנאספו לאורך כחמש שנים, והחשד לשימוש ב-AI לא הוסבר. חברות שילוח, מכס ולוגיסטיקה צריכות לבדוק ניטור על פורטלים ציבוריים ולהגביל שליפה המונית של רשומות.",
+   "severity": "גבוה",
+   "sectors": [
+    "logistics"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Korea Times",
+   "source_url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "i7",
+   "section": "איומים",
+   "title": "סין: יותר מ-50 חברות תשלומים צד שלישי הותקפו בשבוע חג המולד במתקפות בסיוע AI",
+   "body": "לפי הדיווחים, יותר מ-50 חברות תשלומים צד שלישי בסין נפגעו במתקפות בסיוע כלי AI, והתוקפים פרצו לתוכנת ERP כדי להפעיל העברות בנקאיות לא מורשות. זהות החברות והיקף הנזק לא פורסמו. ארגונים פיננסיים צריכים לבדוק הרשאות של מערכות ERP ליזום תשלומים, ולדרוש אישור כפול לכל העברה שנוצרת אוטומטית.",
+   "severity": "גבוה",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SC Media",
+   "source_url": "https://scworld.com/brief/ai-driven-attacks-target-over-50-chinese-payment-firms",
+   "published": "2026-12-27"
+  },
+  {
+   "id": "i8",
+   "section": "פגיעויות",
+   "title": "Adminer: חולשת RCE קריטית ללא אימות דרך דף ההתחברות, ותמונת ה-Docker הרשמית עדיין מפיצה גרסה פגיעה",
+   "body": "חולשה בדירוג 9.8 שמסומנת GHSA-ppcf-545x-q33p מאפשרת למבקר לא מזוהה להריץ קוד על שרת האינטרנט דרך דף ההתחברות של Adminer, בגרסאות 6.3.3 ומטה, והיא תוקנה בגרסה 6.3.4. לפי הדיווחים, התגיות latest ו-standalone של התמונה הרשמית ב-Docker עדיין מכילות את גרסה 6.3.2, ולכן משיכה מחדש לא פותרת את הבעיה. ארגונים צריכים לאתר מופעי Adminer חשופים, לעדכן ידנית ל-6.3.4 או להסיר אותם מהרשת, ולהחליף סיסמאות מסדי נתונים שהוזנו בהם.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Adminer",
+    "Docker"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "Electrolux באוסטרליה השעתה תשלומים מקוונים בחמישה אתרים אחרי שנמצא בהם קוד לגניבת כרטיסי אשראי",
+   "body": "Electrolux השעתה תשלומים באתרי Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ ו-Unilux אחרי שנמצאה תוכנת סקימינג בעמודי התשלום, וחברת Dvuln אימתה את קיומה. לפי נתוני סריקה ציבוריים, אתר Westinghouse תקשר עם השרת הזדוני כבר ב-30 בנובמבר, והחברה טרם מסרה כמה לקוחות נפגעו. קמעונאים צריכים לסקור סקריפטים בעמודי תשלום ולהפעיל ניטור שינויים ו-Content Security Policy.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Electrolux"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "ChannelNews",
+   "source_url": "https://www.channelnews.com.au/electrolux-australia-hit-by-cyberattack-five-appliance-websites-compromised-as-earlier-ransomware-claims-emerge/",
+   "published": "2026-12-26"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "אוניברסיטת Yonsei בסיאול: תקיפה חדשה בערב 24 בדצמבר ומיילים עם דרישת תשלום לשחזור נתונים",
+   "body": "לפי הדיווחים, שרת של אוניברסיטת Yonsei הותקף בערב 24 בדצמבר והאוניברסיטה קיבלה מיילים מאיימים שדרשו תשלום לשחזור נתונים, חודשיים אחרי פריצה קודמת לפורטל. האוניברסיטה בודקת אם דלף מידע אישי ולא נקבע קשר בין שני האירועים. ארגונים שחוו אירוע צריכים לוודא שהסגירה כללה החלפת כל פרטי הגישה ובדיקת דלתות אחוריות, כי תוקפים חוזרים לא פעם.",
+   "severity": "בינוני",
+   "sectors": [],
+   "vendors": [
+    "Yonsei University"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "News1",
+   "source_url": "https://www.news1.kr/en/national/1000023888",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "W3C איפס את כל סיסמאות החשבונות אחרי שתוקף חדר דרך חולשה ב-Nu HTML Checker והגיע לקוד ולגיבויים",
+   "body": "תוקף ניצל חולשת RCE קריטית בדירוג 9.8 ב-Nu HTML Checker, השירות שמריץ את בודק ה-HTML של W3C, ובמשך 32 שעות השתמש במפתחות SSH ובסיסמאות שמצא כדי להגיע לניהול תצורה, גיבויים ומאגרי קוד. לפי הדיווחים הועתקו hash של סיסמאות, תיבות דואר של צוות והנהלה וקוד מקור, ו-W3C ביטל מפתחות ואסימונים. הידיעה פורסמה ב-22 בדצמבר, וארגונים שמריצים Nu HTML Checker צריכים לעדכן ולבדוק אם מפתחות SSH שמורים על שרתים חשופים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "W3C",
+    "Nu HTML Checker"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
+   "published": "2026-12-22"
+  },
+  {
+   "id": "i12",
+   "section": "איומים",
+   "title": "JFrog: יותר מ-40 מאגרים ב-Hugging Face הכילו מודלים זדוניים שניסו לשלוף פרטי גישה מ-metadata של שרתי ענן",
+   "body": "JFrog זיהתה יותר מ-40 מאגרים בשמות שיטתיים עם מטעני pickle זדוניים ובדיקות SSRF מול שירותי metadata של AWS ו-Google Cloud, Redis ו-Consul, ולפי הסימנים היעד היה מערכת עיבוד המודלים של fal.ai. החברה לא הצליחה לאשר שהיעד נפרץ בפועל. ארגונים שטוענים מודלים מבחוץ צריכים להריץ אותם בסביבה מבודדת בלי גישה ל-metadata, ולחסום טעינת קבצי pickle לא מאומתים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Hugging Face",
+    "fal.ai",
+    "JFrog"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "published": ""
+  },
+  {
+   "id": "i13",
+   "section": "פגיעויות",
+   "title": "CodeAnt AI: חשבון יחיד ב-Daytona הספיק כדי לקבל root על שמונה שרתים שמריצים סביבות לסוכני AI",
+   "body": "חוקרי CodeAnt AI שרשרו שתי חולשות ב-Sysbox וקיבלו הרשאות root על שבעה שרתי CPU ושרת GPU אחד של Daytona, ומשם הגיעו גם לסביבות של לקוחות אחרים. Daytona מסרה שפרסה תיקון באוקטובר, והחשיפה פורסמה ב-20 וב-21 בדצמבר. סטארטאפים וצוותי פיתוח שמריצים סוכני AI בסביבות sandbox מנוהלות צריכים להחליף סודות שהיו זמינים בסביבות אלה ולבדוק את מודל הבידוד של הספק.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Daytona",
+    "Sysbox"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+   "published": "2026-12-21"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "עדכון Orlando Health: קבוצת Vortex טוענת שגנבה כ-11GB, ושתי תביעות כבר הוגשו",
+   "body": "Orlando Health אישרה שניתקה מערכות כדי להתגונן מפני מתקפת סייבר, ומטופלים ועובדים נותרו בלי גישה לרשומות רפואיות. קבוצת Vortex טוענת שגנבה כמעט 11GB ויותר מ-21,000 קבצים, טענה שלא אומתה, ובית החולים לא אישר אם נגישו רשומות מטופלים. ארגוני בריאות צריכים לתרגל עבודה ידנית ולהכין מראש נוסח תקשורת למטופלים בזמן השבתה.",
+   "severity": "גבוה",
+   "sectors": [
+    "health"
+   ],
+   "vendors": [
+    "Orlando Health"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "FOX 35 Orlando",
+   "source_url": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+   "published": ""
+  },
+  {
+   "id": "i15",
+   "section": "ישראל",
+   "title": "גלובס: מעבר ל-Taboola, באתרי דליפה נטען בשבוע האחרון שנפרצו גם VAST Data, BioCatch ו-Nayax",
+   "body": "לפי גלובס, שמסתמך על Ransomware Live, בשבוע האחרון הופיעו באתרי דליפה טענות על פריצה ל-VAST Data, ל-BioCatch שנמכרה ל-Visa ול-Nayax, כחלק מגל תקיפות על חברות טכנולוגיה ישראליות. אלה טענות של התוקפים שלא אומתו, והחברות לא אישרו פריצה. ארגונים שעובדים עם החברות האלה צריכים לבקש מהן עדכון רשמי ולהיערך לפישינג שמנצל את המידע הנטען.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "VAST Data",
+    "BioCatch",
+    "Nayax"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001568871",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i16",
+   "section": "זמינות ושירותי ענן",
+   "title": "שיבוש ב-X ב-27 בדצמבר בכמה מדינות, הסיבה לא פורסמה",
+   "body": "משתמשים בניגריה, בארה\"ב ובכשמונה מדינות נוספות דיווחו ב-27 בדצמבר על בעיות גישה ל-X, ולפי Downdetector רוב התלונות היו הודעות שגיאה. X לא פרסמה סיבה רשמית ואין דיווח שמדובר במתקפת סייבר. ארגונים שמשתמשים ב-X לתקשורת בחירום צריכים ערוץ גיבוי.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [
+    "X"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Vanguard",
+   "source_url": "https://www.vanguardngr.com/2026/12/x-suffers-global-outage-users-report-access-problems/",
+   "published": "2026-12-27"
+  },
+  {
+   "id": "i17",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של Microsoft 365, Azure, AWS או Cloudflare ב-27 בדצמבר",
+   "body": "לפי אתרי מעקב ההשבתות, לא נרשמה ב-27 בדצמבר תקלה רחבה אצל ספקי הענן והתשתית המרכזיים, ושירותי Azure, AWS, Microsoft 365 ו-Cloudflare דווחו תקינים. ההשבתה הגדולה האחרונה הייתה תקלת Azure Storage ב-13 וב-14 בדצמבר, ש-Microsoft ייחסה לתקלה ברכיב RDAgent ולא למתקפת סייבר. מומלץ להמשיך לעקוב אחרי דפי הסטטוס הרשמיים בתקופת החגים.",
+   "severity": "מידע",
+   "sectors": [],
+   "vendors": [
+    "Microsoft",
+    "AWS",
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "IsInternetUp",
+   "source_url": "https://www.isinternetup.com/outages",
+   "published": ""
+  }
+ ],
+ "tasks": [
+  "לאתר שרתי Linux עם anacron בגרסאות 2.3-46 עד 2.3-53, בעיקר Debian testing ו-Ubuntu 26.10, ולעדכן ל-2.3-53.1 לפחות.",
+  "לסרוק את הרשת והסביבות בענן למופעי Adminer, לעדכן ידנית ל-6.3.4 ולא לסמוך על תגית latest ב-Docker.",
+  "לבדוק במערכות תשלומים ופינטק התאמה בין רישום הפקדות פנימי לאישור בפועל, ולהגביל הרשאות של ERP ליזום העברות.",
+  "להפיץ לעובדים ולקוחות אזהרה מפני פישינג בשם Vodafone, Nexi, Springer Nature וחברות טכנולוגיה ישראליות שנטען שנפרצו.",
+  "להריץ מודלים ממאגרים חיצוניים בסביבה מבודדת בלי גישה ל-metadata של הענן, ולהחליף סודות בסביבות sandbox מנוהלות לסוכני AI."
+ ],
+ "deadlines": [],
+ "reviewed_at": null,
+ "generated_at": "2026-12-28T04:37:45Z"
+}
