@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-30",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Citrix: תוקף גנב נתוני לקוחות ופרטי גישה משירות הענן Citrix Endpoint Management",
+  "body": "Citrix חשפה שתוקף ניצל את חולשת Apache Axis CVE-2026-90436 כדי לחדור לשירות הענן Endpoint Management מאז 24 בדצמבר, ולהעתיק נתוני לקוחות, סיסמאות, טוקנים ומפתחות שהוגדרו בו. החברה מבקשת מכל לקוחות הענן להחליף את כל פרטי הגישה שהוגדרו בשירות, ובמקביל נצפו ניצולים של אותה חולשה בשרתי XenMobile מקומיים שלא עודכנו.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+ },
+ "summary": [
+  "Citrix אישרה גניבת נתוני לקוחות ופרטי גישה משירות הענן Endpoint Management ודורשת החלפת כל הסודות שהוגדרו בו.",
+  "Google חשפה שתוקף השתמש בפרטי גישה של עובד וגנב קוד של שני מודלי Gemini מסביבת בדיקות בענן.",
+  "בישראל, אירוע סייבר בריווחית משבית סליקה וחשבוניות לעשרות אלפי עסקים, וייתכן שדלפו מפתחות API.",
+  "חולשת עקיפת אימות קריטית ב-SonicWall SMA 1000 נוספה לפי דיווחים ל-KEV, ו-PaperCut שחררה תיקונים לשרשרת zero-day מנוצלת.",
+  "Blackboard חזרה לפעול אחרי השבתה עולמית שנגרמה מניצול בעיית תצורה ב-SSO, ו-Mistral דיווחה על חדירה לסביבות Vibe."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "אירועים בארגונים",
+   "title": "Citrix: תוקף גנב נתוני לקוחות משירות הענן Citrix Endpoint Management, והחברה מבקשת מכל לקוחות הענן להחליף פרטי גישה",
+   "body": "Citrix חשפה ב-28 בדצמבר שתוקף ניצל את חולשת Apache Axis CVE-2026-90436, השתלט על שרת ענן אחד והגיע לפרטי גישה של השירות, למסדי נתוני לקוחות ולגיבויים, החל מ-24 בדצמבר. נחשפו שמות משתמש, כתובות דואר, מספרי טלפון, פרטי מכשירים עם היסטוריית מיקום, הגדרות ספריה ו-Gateway וגם סיסמאות, טוקנים, תעודות ומפתחות שהוגדרו בשירות. ארגונים שמשתמשים בשירות הענן צריכים להחליף את כל הסודות שהוגדרו בו, כולל טוקנים של Apple VPP ו-DEP, סיסמת חשבון השירות של LDAP ופרטי גישה ב-Active Directory וב-Microsoft Entra ID, ולבדוק כניסות חריגות מאז 24 בדצמבר.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "capital",
+    "finance",
+    "automotive",
+    "logistics",
+    "realestate",
+    "incubator"
+   ],
+   "vendors": [
+    "Citrix",
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i2",
+   "section": "פגיעויות",
+   "title": "Citrix XenMobile בהתקנה מקומית: נצפו ניצולים של CVE-2026-90436 בשרתים שלא טופלו",
+   "body": "לפי הודעת Cloud Software Group נצפו ניצולים של CVE-2026-90436 בשרתי Citrix Endpoint Management XenMobile Server בהתקנה מקומית שלא יושמו בהם עדכונים או מעקפים. החולשה ב-Apache Axis מאפשרת הרצת קוד מרחוק ללא אימות. ארגונים עם XenMobile Server מקומי צריכים לעדכן מיד, להגביל את החשיפה לאינטרנט ולבצע ציד איומים בשרתים.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "automotive",
+    "logistics"
+   ],
+   "vendors": [
+    "Citrix",
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "CSO Online",
+   "source_url": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i3",
+   "section": "אירועים בארגונים",
+   "title": "Google: תוקף השתמש בפרטי גישה של עובד, חדר לסביבת בדיקות בענן וגנב קוד של שני מודלי Gemini",
+   "body": "Google הודיעה, גם בדיווח ל-SEC, שתוקף חיצוני חדר ב-24 וב-25 בדצמבר לסביבת בדיקות עצמאית בענן והעתיק קוד של המודלים Gemini 4 Hydrogen ו-Gemini 4 Carbon, אחרי ניצול כשל שקשור לפרטי גישה של עובד. לפי החברה לא נמצאה עדות לגישה למידע של לקוחות, משתמשים או נתוני אימון, והיא פועלת עם רשויות האכיפה. ארגונים שמפתחים מודלים או קוד רגיש צריכים לבדוק שסביבות בדיקה ופיתוח מוגנות באותה רמה כמו סביבות הייצור, כולל MFA עמיד לפישינג וניטור על העתקת קבצים בהיקף גדול.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Google"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i4",
+   "section": "ישראל",
+   "title": "ריווחית: אירוע סייבר השבית סליקה והפקת חשבוניות לעשרות אלפי עסקים, וייתכן שדלפו מפתחות API ופרטי לקוחות",
+   "body": "שירותי הסליקה והחשבוניות של ריווחית מושבתים מאז יום ראשון בעקבות אירוע סייבר. לפי החברה ניסיון הפריצה נבלם ואין אינדיקציה לדליפה משמעותית, אך המנכ\"ל אמר שייתכן שנחשפו רשימות לקוחות עם ח.פ, כתובות דואר ומפתחות API, והחזרה המלאה צפויה להימשך כמה ימים. עסקים שמשתמשים בריווחית צריכים להחליף מפתחות API וסיסמאות דואר, להיערך לסליקה חלופית ולהזהיר את הנהלת החשבונות מפני פישינג שמתחזה לחברה.",
+   "severity": "קריטי",
+   "sectors": [
+    "retail",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "tech"
+   ],
+   "vendors": [
+    "ריווחית"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "TheMarker",
+   "source_url": "https://www.themarker.com/news/2026-12-29/ty-article/.premium/000001a2-c0de-d347-a7a3-c5de49800000",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i5",
+   "section": "פגיעויות",
+   "title": "SonicWall SMA 1000: עקיפת אימות קריטית ב-API של קונסולת הניהול, ולפי דיווחים CISA הוסיפה אותה ל-KEV",
+   "body": "החולשה CVE-2026-152654 בציון CVSS 9.8 בקונסולת הניהול של מכשירי SMA 1000 בגרסה 12.4.x מאפשרת לתוקף שמגיע לממשק הניהול לקרוא ולשנות את תצורת המכשיר ללא פרטי גישה. SonicWall דיווחה על ניסיונות ניצול חשודים, ולפי דיווחים CISA הוסיפה את החולשה לקטלוג KEV ב-28 בדצמבר עם מועד תיקון ל-31 בדצמבר. יש לעדכן לגרסה המתוקנת, לחסום גישה מהאינטרנט לממשק הניהול ול-SSH ולבדוק שינויים בתצורה.",
+   "severity": "קריטי",
+   "sectors": [
+    "finance",
+    "capital",
+    "tech",
+    "logistics",
+    "automotive",
+    "realestate"
+   ],
+   "vendors": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "TechBytes",
+   "source_url": "https://techbytes.app/posts/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "published": "2026-12-28"
+  },
+  {
+   "id": "i6",
+   "section": "פגיעויות",
+   "title": "PaperCut NG ו-MF: שרשרת חולשות zero-day מנוצלת נגד שרתים חשופים, וגרסאות מתוקנות תוכננו ל-28 בדצמבר",
+   "body": "PaperCut הזהירה ב-24 בדצמבר שתוקפים משרשרים כמה חולשות כדי להשתלט על שרתי NG ו-MF שחשופים לאינטרנט, ותכננה לשחרר את הגרסאות 26.0.8 ו-25.0.15 ב-28 בדצמבר יחד עם מזהי ה-CVE. עד העדכון החברה ממליצה לחסום גישה מהאינטרנט לשרתים ולבדוק סימני פריצה. ארגונים עם PaperCut צריכים לוודא שהעדכון הותקן ולבדוק שרתים שהיו חשופים.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "industry",
+    "logistics",
+    "realestate",
+    "capital"
+   ],
+   "vendors": [
+    "PaperCut"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "Blackboard: האקרים ניצלו בעיית תצורה ב-SSO, והפלטפורמה הושבתה בעולם עד שחזרה ב-28 בדצמבר לרוב הלקוחות",
+   "body": "Blackboard השביתה את מערכת הלמידה שלה בכל העולם ב-26 בדצמבר, ולפי החברה תוקפים הגיעו לסביבות של מספר מוגבל של לקוחות דרך בעיית תצורה ב-single sign-on, וייתכן שמידע של מוסדות נפגע. ב-28 בדצמבר המערכת חזרה לפעול מלבד אצל הלקוחות שנפגעו ישירות. ארגונים שמחברים מערכות SaaS ל-SSO צריכים לבדוק את הגדרות האמון באפליקציות, להגביל הרשאות ולנטר כניסות חריגות דרך ספק הזהות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Blackboard"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "published": "2026-12-28"
+  },
+  {
+   "id": "i8",
+   "section": "אירועים בארגונים",
+   "title": "Mistral AI: גורם לא מזוהה חדר לסביבות sandbox של עוזר התכנות Vibe, וייתכן שנחשפו טוקנים ומפתחות API",
+   "body": "Mistral הודיעה למשתמשים ב-24 בדצמבר על גישה לא מורשית למספר מוגבל של sandboxes שנוצרו ב-3 וב-4 בנובמבר, והחברה לא הצליחה לקבוע מה הועתק. לפי הדיווחים סיסמאות, מפתחות API וטוקנים שנשארו בסביבות עלולים להיחשף, ולפי תיעוד החברה כל sandbox מקבל טוקן GitHub עם הרשאות קריאה ודחיפה למאגרים. מפתחים שהשתמשו ב-Vibe באותם ימים צריכים לבטל טוקנים ומפתחות ולבדוק commits חריגים במאגרים.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Mistral AI",
+    "GitHub"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "ActuIA",
+   "source_url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+   "published": "2026-12-27"
+  },
+  {
+   "id": "i9",
+   "section": "אירועים בארגונים",
+   "title": "SUEZ צרפת השעתה את אתרי לקוחות המים שלה בעקבות מתקפת סייבר",
+   "body": "SUEZ השעתה את אתר הלקוחות toutsurmoneau ואתרים אזוריים נוספים בעקבות מתקפת סייבר, וההודעה באתר עלתה ב-24 בדצמבר. לא דווח על פגיעה באספקת המים ולא אושרה גניבת מידע, ואין עדיין מועד לחזרה. ארגוני תשתית צריכים להפריד בין פורטלי לקוחות לבין מערכות התפעול ולהכין ערוץ שירות חלופי ללקוחות.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "SUEZ"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Pasquale Pillitteri",
+   "source_url": "https://pasqualepillitteri.it/en/news/47842/suez-cyberattack-french-water-customer-website-offline",
+   "published": "2026-12-26"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: קבוצת Dark Project טוענת שגנבה יותר מ-154GB מיצרנית הנגררים Dorsey Trailer",
+   "body": "קבוצת Dark Project פרסמה ב-29 בדצמבר את יצרנית הנגררים האמריקאית Dorsey Trailer באתר הדליפה וטענה שנגנבו יותר מ-154GB של מידע. החברה לא אישרה את הטענה. יצרנים וספקים בשרשרת הרכב וההובלה צריכים לבדוק חשיפה של שרתי קבצים ולהקשיח גישה מרחוק של ספקים.",
+   "severity": "בינוני",
+   "sectors": [
+    "automotive",
+    "logistics",
+    "industry"
+   ],
+   "vendors": [
+    "Dorsey Trailer"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/dark-project-ransomware-attack-on-dorsey-trailer/128821",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i11",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: Booba Team טוענת לפריצה לחברת השירותים הפיננסיים Electronic Processing Services",
+   "body": "קבוצת Booba Team הודיעה ב-29 בדצמבר על תקיפה של Electronic Processing Services LLC האמריקאית מתחום הפיננסים וטענה שגנבה כ-1GB של מידע רגיש. החברה לא אישרה. גופים פיננסיים צריכים לוודא ניטור על הוצאת מידע ולבדוק את ספקי העיבוד שלהם.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Electronic Processing Services"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/booba-team-compromises-electronic-processing-services-llc/128818",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i12",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: קבוצת Insomnia טוענת לתקיפת משרד רואי החשבון Oliva & Associates CPAs",
+   "body": "קבוצת Insomnia פרסמה ב-29 בדצמבר את משרד רואי החשבון Oliva & Associates CPAs מסן דייגו ואיימה להדליף מידע אם לא ייפתח משא ומתן. המשרד לא אישר. משרדי ייעוץ פיננסי שמחזיקים מידע של לקוחות עסקיים ומשקיעים צריכים לבדוק גיבויים מנותקים ו-MFA על כל גישה מרחוק.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Oliva & Associates CPAs"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/insomnia-strikes-oliva-associates-cpas/128822",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: Rhysida טוענת שגנבה מסדי SQL וקבצי Exchange מלשכת התיירות של מיאמי",
+   "body": "קבוצת Rhysida פרסמה את Greater Miami Convention & Visitors Bureau באתר הדליפה ואיימה לחשוף מסדי SQL, אלפי רשומות דואר וקבצי חשבוניות. הארגון לא אישר. ארגונים עם שרתי Exchange מקומיים צריכים לוודא עדכונים מלאים ולנטר ייצוא תיבות דואר.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/rhysida-targets-greater-miami-convention-visitors-bureau/128820",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: Qilin טוענת לתקיפת חברת שירותי העסקים Resource One",
+   "body": "קבוצת Qilin טענה ב-29 בדצמבר לאחריות על תקיפה של Resource One האמריקאית ואיימה להדליף מידע רגיש אם לא ייפתח משא ומתן. החברה לא אישרה. ארגונים שמשתמשים בספקי שירות חיצוניים צריכים לבדוק אילו נתונים הספק מחזיק ואיזו גישה יש לו לרשת.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Resource One"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/qilin-ransomware-attack-on-resource-one/128816",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i15",
+   "section": "זמינות ושירותי ענן",
+   "title": "Regions Bank: דיווחי משתמשים על תקלה בשירותים ב-29 בדצמבר, הסיבה לא פורסמה",
+   "body": "לפי אתר מעקב התקלות outage.com, משתמשי Regions Bank דיווחו על תקלה מ-12:20 שעון החוף המערבי ב-29 בדצמבר, והיא נמשכה לפחות שעתיים. הבנק לא פרסם הודעה רשמית ולא נמסר שמדובר במתקפת סייבר. גופים פיננסיים צריכים לוודא שקיים ערוץ תקשורת מהיר ללקוחות בזמן תקלה כדי לצמצם ניצול של הונאות.",
+   "severity": "מידע",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [
+    "Regions Bank"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Outage.com",
+   "source_url": "https://www.outage.com/regions/outages/2026-12-29",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i16",
+   "section": "זמינות ושירותי ענן",
+   "title": "ללא השבתה רחבה של Microsoft 365, Azure, AWS או Google Cloud ב-29 בדצמבר",
+   "body": "לפי אתר המעקב isinternetup לא זוהתה ב-29 בדצמבר השבתה רחבה של שירותי ענן מרכזיים, ו-AWS, Google Cloud ו-Azure דיווחו על פעילות תקינה. מתקפת הסייבר בריווחית היא אירוע הזמינות המשמעותי ביותר בישראל בימים האחרונים. מומלץ להמשיך לעקוב אחרי דפי הסטטוס של הספקים הקריטיים.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "finance",
+    "capital",
+    "logistics",
+    "automotive",
+    "realestate"
+   ],
+   "vendors": [
+    "Microsoft",
+    "AWS",
+    "Google"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Is Internet Up",
+   "source_url": "https://www.isinternetup.com/outages",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i17",
+   "section": "פרטיות ובינה מלאכותית",
+   "title": "גניבת קוד Gemini מצטרפת לניסיונות רחבים לחלץ קוד ומודלים מחברות AI",
+   "body": "Google ציינה בהודעתה שהיא רואה ניסיונות רחבים יותר לגשת לקוד של מודלי AI או לחלץ אותו, אצלה ואצל חברות AI אחרות. כבר מוקדם יותר השנה דיווחה קבוצת המודיעין של Google על קמפיין של יותר מ-100,000 פרומפטים שנועד להעתיק את יכולות ההסקה של Gemini. ארגונים שמפתחים או מאמנים מודלים צריכים לסווג משקלות וקוד מודלים כנכסים קריטיים ולנטר שימוש חריג ב-API.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Google"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Google Blog",
+   "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "published": "2026-12-29"
+  }
+ ],
+ "tasks": [
+  "לבדוק אם הארגון או לקוחותיו משתמשים ב-Citrix Endpoint Management בענן, ואם כן להחליף את כל הסודות שהוגדרו בו כולל חשבון LDAP וטוקנים של Apple, ולעדכן שרתי XenMobile מקומיים.",
+  "לעדכן מכשירי SonicWall SMA 1000 ולחסום גישה מהאינטרנט לממשק הניהול ול-SSH עד 31 בדצמבר.",
+  "לוודא שגרסאות PaperCut NG ו-MF עודכנו ל-26.0.8 או 25.0.15 ולבדוק סימני פריצה בשרתים שהיו חשופים.",
+  "ללקוחות שמשתמשים בריווחית: להחליף מפתחות API וסיסמאות דואר, להיערך לסליקה חלופית ולהזהיר מפני פישינג בשם החברה.",
+  "לבדוק הגדרות SSO ואמון באפליקציות SaaS ולבטל טוקנים של כלי פיתוח מבוססי AI שאינם בשימוש."
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-31",
+   "title": "מועד התיקון של CISA לחולשת SonicWall SMA 1000 CVE-2026-152654",
+   "source_url": "https://techbytes.app/posts/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-30T04:37:08Z"
+}
