@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-31",
+ "window": "24 שעות אחרונות",
+ "headline": {
+  "title": "Citrix NetScaler תחת ניצול המוני: תוקף שלף עוגיות סשן מ-94 מכשירים בתוך שמונה שניות",
+  "body": "SOCRadar דיווחה על קמפיין ניצול המוני של חולשת עקיפת האימות CVE-2026-19490 ב-NetScaler ADC ו-Gateway, שבו תוקף השיג עוגיות סשן תקפות מ-94 נקודות קצה בתוך שמונה שניות. החולשה תוקנה מוקדם יותר השנה, ולכן כל מכשיר שלא עודכן חשוף לחטיפת סשנים. במקביל Ansible Galaxy הורד מהאוויר אחרי פריצה שנמשכה שלושה שבועות, ו-NIST הקדימה את סוף P-256 ו-Ed25519 לסוף 2027.",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+ },
+ "summary": [
+  "קמפיין ניצול המוני של CVE-2026-19490 ב-Citrix NetScaler חוטף סשנים במכשירים שלא עודכנו.",
+  "Ansible Galaxy הושבת אחרי שתוקף שהה בתשתית הייצור מ-7 בדצמבר, וכל הורדה מאז צריכה בדיקה.",
+  "NIST, NSA ו-CISA מאיצות את המעבר להצפנה פוסט קוונטית, עם סוף לשימוש חדש ב-P-256 ו-Ed25519 אחרי 2027.",
+  "קרן Apache נפרצה דרך דמו ציבורי של Syncope, ו-Linux קיבלה תיקון לחולשה בת 21 שנה שעוקפת חומות אש IPv6.",
+  "Oscar Health חשפה דליפות של 8.1 מיליון אנשים, ו-Wyoming הכריזה על מצב חירום אחרי ארבע מתקפות.",
+  "בישראל ריווחית חזרה לפעול אחרי המתקפה ובקשה לייצוגית כבר הוגשה, ו-smoove השביתה את הפלטפורמה אחרי פריצה."
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "פגיעויות",
+   "title": "Citrix NetScaler: קמפיין ניצול המוני של CVE-2026-19490, תוקף השיג 94 עוגיות סשן תקפות בתוך שמונה שניות",
+   "body": "לפי SOCRadar, תוקף ניצל את חולשת עקיפת האימות CVE-2026-19490 ב-NetScaler ADC ו-Gateway כדי לשלוף עוגיות סשן תקפות מ-94 נקודות קצה בתוך שמונה שניות, במסגרת קמפיין רחב נגד מכשירים חשופים. החולשה תוקנה כבר מוקדם יותר ב-2026, כך שהנפגעים הם בעיקר מכשירים שלא עודכנו. ארגונים עם NetScaler צריכים לוודא שהגרסה מתוקנת, לנתק את כל הסשנים הפעילים אחרי העדכון ולבדוק כניסות חריגות ל-Gateway.",
+   "severity": "קריטי",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Citrix"
+   ],
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i2",
+   "section": "אירועים בארגונים",
+   "title": "Ansible Galaxy הורד מהאוויר: לפי Lava, תוקף ניצל zero-day וחדר לתשתית הייצור של מאגר הקוד כבר ב-7 בדצמבר",
+   "body": "חברת האבטחה Lava דיווחה שתוקף חדר לתשתית הייצור של Ansible Galaxy, המאגר הציבורי של קוד אוטומציה, ב-7 בדצמבר, והפריצה התגלתה ודווחה ל-Red Hat רק ב-26 בדצמבר. קהילת Ansible אישרה אירוע אבטחה ב-28 בדצמבר, הורידה את האתר, החליפה מפתחות גישה וניתקה את כל הסשנים, ועדיין לא ידוע אם קוד שונה. ארגונים שמשתמשים ב-roles וב-collections מ-Galaxy צריכים לבדוק כל הורדה מאז 7 בדצמבר, כולל דרך מראות ו-cache, ולהקפיא משיכות חדשות עד לפרסום ממצאים.",
+   "severity": "קריטי",
+   "sectors": [
+    "tech",
+    "incubator",
+    "finance",
+    "capital",
+    "logistics",
+    "industry"
+   ],
+   "vendors": [
+    "Red Hat",
+    "Ansible"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Next Web",
+   "source_url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i3",
+   "section": "רגולציה בעולם",
+   "title": "NIST מקדימה בשמונה שנים את סוף P-256 ו-Ed25519, ו-NSA ו-CISA דורשות טיפול מיידי בשלוש משפחות הצפנה",
+   "body": "NIST הגדירה את P-256 ו-Ed25519 כמיושנים, ולפי הדיווחים הם ייאסרו לחתימות חדשות ולהחלפת מפתחות חדשה אחרי 31 בדצמבר 2027, במקום 2035 כפי שנקבע באוקטובר. הצהרה משותפת של NSA, CISA, NIST, ODNI ו-ONCD קבעה ש-DSA, קבוצות Diffie-Hellman מיושנות והצפנה מבוססת pairing על עקומים אליפטיים דורשות טיפול מיידי, על רקע ממצאים שהושגו בעזרת AI. ארגונים צריכים להתחיל מלאי הצפנה, לזהות מערכות שיוצרות חתימות או מפתחות חדשים עם האלגוריתמים האלה ולתכנן מעבר ל-ML-KEM ו-ML-DSA.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "NIST",
+    "NSA",
+    "CISA"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i4",
+   "section": "אירועים בארגונים",
+   "title": "קרן Apache: פורץ חדר למערכות פנימיות, לגיבויים ולפרטי גישה דרך הדמו הציבורי של Apache Syncope",
+   "body": "קרן Apache הודיעה שתוקף הגיע למערכות פנימיות, לגיבויים ולפרטי גישה דרך סביבת הדמו הציבורית של Syncope, שנתנה למבקרים הרשאות מנהל. הפריצה קשורה לחולשת הרצת הפקודות CVE-2026-149407 ב-connector ברירת מחדל. ארגונים שמריצים Apache Syncope צריכים לעדכן, לבדוק שאין סביבות דמו או בדיקה חשופות עם הרשאות מנהל, ולעקוב אחרי הודעות הקרן לגבי שלמות הקוד והחבילות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-149407"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i5",
+   "section": "פגיעויות",
+   "title": "Linux: חולשה בת 21 שנה ב-Netfilter מאפשרת לעקוף חוקי חומת אש IPv6 מרחוק וללא אימות",
+   "body": "החולשה CVE-2026-139281 ברכיב connection tracking של Netfilter נובעת משגיאת קיטוע מספרים בטיפול במקטעי IPv6, ומאפשרת לשלוח חבילות IPv6 מעוצבות שעוקפות חוקי iptables ו-nftables ומגיעות לשירותים חסומים כמו SSH. הציון הוא 9.1, הקוד הפגיע קיים מאז kernel 2.6.15 ולפי הדיווחים עדיין לא אושרו תקיפות. ארגונים צריכים לעדכן kernel לפי הודעות ההפצה, לבטל IPv6 בשרתים שלא צריכים אותו או לחסום מקטעי IPv6 בהיקף, ולוודא שחוקי ה-IPv6 תואמים לחוקי ה-IPv4.",
+   "severity": "גבוה",
+   "sectors": [
+    "capital",
+    "finance",
+    "realestate",
+    "logistics",
+    "automotive",
+    "health",
+    "tech",
+    "incubator",
+    "industry",
+    "retail",
+    "energy"
+   ],
+   "vendors": [
+    "Linux",
+    "Red Hat",
+    "Canonical"
+   ],
+   "cves": [
+    "CVE-2026-139281"
+   ],
+   "israel": false,
+   "top": true,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i6",
+   "section": "אירועים בארגונים",
+   "title": "Oscar Health חשפה שלוש פרשות דליפה שפגעו במידע אישי וביטוחי של יותר מ-8.1 מיליון אנשים",
+   "body": "חברת ביטוח הבריאות Oscar Health דיווחה על שלושה אירועי דליפה שחשפו מידע אישי ומידע ביטוחי של יותר מ-8.1 מיליון אנשים, ובהודעה לתובע הכללי של Texas ציינה 1,584,789 נפגעים במדינה. החברה לא אמרה אם האירועים קשורים זה לזה. מבטחים וגופי בריאות צריכים לבדוק את שרשרת הספקים שלהם ולהיערך לגל ניסיונות הונאה וגניבת זהות נגד המבוטחים.",
+   "severity": "גבוה",
+   "sectors": [
+    "health",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i7",
+   "section": "אירועים בארגונים",
+   "title": "Wyoming הכריזה על מצב חירום אחרי ארבע מתקפות סייבר בדצמבר, והמשמר הלאומי הועמד בכוננות",
+   "body": "המושל Mark Gordon הכריז ב-28 בדצמבר על מצב חירום בעקבות מתקפות ב-8, 9, 20 ו-25 בדצמבר, כולל השבתת מערכות השכר והכספים של הספק CGI ואירוע ניצול המוני בשרתי המדינה שעליו התריעה CrowdStrike. אתרי ממשל, ובהם אתר מזכיר המדינה, עדיין מושבתים, ויש דיווחים סותרים על גניבת מידע אישי. Wyoming היא המדינה הרביעית החודש שמכריזה על חירום אחרי Maryland, Missouri ו-Kansas, וארגונים שעובדים עם ספקי שכר ו-outsourcing צריכים לוודא שיש להם תוכנית המשכיות אם הספק מנתק מערכות.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "vendors": [
+    "CGI",
+    "CrowdStrike"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": true,
+   "source_name": "Cowboy State Daily",
+   "source_url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+   "published": "2026-12-28"
+  },
+  {
+   "id": "i8",
+   "section": "ישראל",
+   "title": "עדכון ריווחית: שירותי הסליקה והחשבוניות חזרו לפעול, המנכ\"ל ממליץ להחליף סיסמאות ובקשה לייצוגית כבר הוגשה",
+   "body": "לפי TheMarker, שירותי הסליקה והפקת החשבוניות של ריווחית חזרו לפעול אחרי השבתה מאז יום ראשון בעקבות מתקפת סייבר שהשביתה עשרות אלפי עסקים. המנכ\"ל הודה שייתכן שנחשפו פרטים והמליץ ללקוחות להחליף סיסמאות, ולפי ynet הוגשה בקשה לתובענה ייצוגית בבית המשפט המחוזי בלוד. עסקים שמשתמשים בריווחית צריכים להחליף סיסמאות ומפתחות API גם אחרי החזרה לשגרה, ולתעד את הנזק לצורך ביטוח ודיווח לרשות להגנת הפרטיות אם נדרש.",
+   "severity": "גבוה",
+   "sectors": [
+    "retail",
+    "finance",
+    "tech",
+    "realestate"
+   ],
+   "vendors": [
+    "ריווחית"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": true,
+   "source_name": "TheMarker",
+   "source_url": "https://themarker.com/news/2026-12-29/ty-article/.premium/000001a2-c0de-d347-a7a3-c5de49800000",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i9",
+   "section": "ישראל",
+   "title": "smoove הישראלית השביתה את הפלטפורמה אחרי פריצה, התוקף הגיע לגיבויים וניסה לגנוב מידע משתמשים ומפתחות גישה",
+   "body": "חברת תוכנת השיווק smoove השביתה את שירותיה אחרי פריצה שהתגלתה ב-25 בדצמבר. לפי הדיווח, הבדיקה מצאה גישה לא מורשית לגיבויים וניסיון לגנוב מידע משתמשים ומפתחות גישה, והחברה חסמה חשבונות של התוקף ובודדה שני שרתים. ארגונים שמשתמשים ב-smoove לדיוור צריכים להחליף סיסמאות ומפתחות API כשהשירות יחזור, לבדוק את רשימות התפוצה שהועלו לשירות ולהזהיר מפני פישינג שמתחזה לדיוורים שלהם. הידיעה בת כמה ימים.",
+   "severity": "בינוני",
+   "sectors": [
+    "tech",
+    "retail",
+    "incubator"
+   ],
+   "vendors": [
+    "smoove"
+   ],
+   "cves": [],
+   "israel": true,
+   "top": false,
+   "source_name": "חדשות סייבר",
+   "source_url": "https://cybersecurityil.co.il/post/10485",
+   "published": "2026-12-26"
+  },
+  {
+   "id": "i10",
+   "section": "אירועים בארגונים",
+   "title": "ezTaxReturn: דליפת מידע של כ-2.6 מיליון לקוחות לפני עונת המסים בארצות הברית",
+   "body": "שירות הכנת דוחות המס המקוון ezTaxReturn דיווח על דליפה שמשפיעה על כ-2.6 מיליון לקוחות, ולפי רישומים באורגון ובוויסקונסין היא התרחשה ב-10 בדצמבר. לא ברור איך בוצעה הפריצה ואם המידע הוצא בפועל, ועד 30 בדצמבר אף קבוצה לא לקחה אחריות. ארגונים פיננסיים צריכים להגביר זיהוי ניסיונות הונאת החזרי מס וגניבת זהות בתקופה הקרובה.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i11",
+   "section": "איומים",
+   "title": "Princess Cruises: מיילי פישינג עם פרטי הזמנה אמיתיים מבקשים מלקוחות להשלים תשלום בכרטיס אשראי",
+   "body": "לקוחות Princess Cruises מקבלים מאז 27 בדצמבר מיילים שמכילים פרטי הזמנה מדויקים ומבקשים להזין פרטי כרטיס אשראי, ולפי דיווח אחד הקישור הוביל לדומיין מתחזה שהושבת. החברה חוקרת ועדיין לא הסבירה איך התוקפים השיגו את נתוני ההזמנות. זה דפוס שחוזר גם בגל המתקפות על מלונות בישראל, וארגונים צריכים להזהיר לקוחות שאף בקשת תשלום לא תגיע בקישור במייל ולבדוק גישת ספקים למערכות ההזמנות.",
+   "severity": "בינוני",
+   "sectors": [
+    "retail"
+   ],
+   "vendors": [
+    "Princess Cruises"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i12",
+   "section": "פגיעויות",
+   "title": "ByteDance UI-TARS: חולשת CVSS 10.0 מנוצלת, והתיקון עדיין לא הגיע לחבילות npm",
+   "body": "החולשה CVE-2026-81735 היא חוסר אימות בפונקציה קריטית בשרתי ה-MCP של @agent-infra שמגיעים עם UI-TARS-desktop, ומאפשרת הרצת פקודות. לפי Pluto Security, ByteDance תיקנה את הקוד ביולי אבל לא פרסמה גרסה מתוקנת ב-npm, ונכון ל-28 בדצמבר החבילות עדיין מאזינות כברירת מחדל לכל הממשקים, ו-VulnCheck הוסיפה אותה לקטלוג החולשות המנוצלות שלה. צוותי פיתוח צריכים לאתר את mcp-http-server, mcp-server-commands ו-mcp-server-filesystem בסביבות שלהם ולהסיר אותן או לקשור אותן ל-127.0.0.1 בלבד.",
+   "severity": "גבוה",
+   "sectors": [
+    "tech",
+    "incubator"
+   ],
+   "vendors": [
+    "ByteDance"
+   ],
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "israel": false,
+   "top": false,
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "published": "2026-12-29"
+  },
+  {
+   "id": "i13",
+   "section": "אירועים בארגונים",
+   "title": "Fronius, יצרנית הממירים הסולאריים, אישרה מתקפת כופרה מוגבלת וניסיון סחיטה",
+   "body": "Fronius האוסטרית הודיעה ב-29 בדצמבר שבלמה מתקפת כופרה מוגבלת וניסיון סחיטה הקשור אליה, ושהיא עובדת עם ספקים חיצוניים ועם הרשויות. לפי הניתוח הנוכחי לא נפגע מידע לקוחות והמוצרים והשירותים המרכזיים זמינים, אך החברה לא פירטה אילו מערכות נפגעו ומי התוקף. ארגוני אנרגיה ותעשייה שמפעילים מתקנים סולאריים צריכים לוודא שפלטפורמות הניטור והגישה מרחוק של הספקים מופרדות מהרשת שלהם.",
+   "severity": "בינוני",
+   "sectors": [
+    "energy",
+    "industry"
+   ],
+   "vendors": [
+    "Fronius"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "pv magazine",
+   "source_url": "http://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt/",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i14",
+   "section": "אירועים בארגונים",
+   "title": "סינגפור: ארגון לטיפול ב-HIV חשף דרישת כופר, כחלק מגל פריצות שכולל גם את מפעל ההגרלות הממלכתי",
+   "body": "לפי The Record, ארגון ללא מטרות רווח בסינגפור שמטפל באנשים עם HIV חשף דרישת כופר, בודק עם הרשויות את אמינות הטענות והחל להודיע ללקוחות שייתכן שהמידע שלהם נחשף. מאז 22 בדצמבר הודיעו בסינגפור על פריצות גם מפעל ההגרלות הממלכתי, כמה חברות פיננסיות, בית חולים ומערכת בריאות גדולה, והרשויות אומרות שייתכן שהתוקפים נעזרו ב-AI. גופים שמחזיקים מידע רגיש במיוחד צריכים להחמיר ניטור ולהכין מראש תהליך הודעה לנפגעים.",
+   "severity": "בינוני",
+   "sectors": [
+    "health",
+    "finance"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Record",
+   "source_url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i15",
+   "section": "איומים",
+   "title": "גלובס: גל מתקפות עולמי משבש משרדי ממשלה, בנקים, תחבורה וקמעונאות, ואוסטרליה מצמצמת מערכות חשופות",
+   "body": "לפי גלובס, גל מתקפות סייבר בשבועות האחרונים פוגע במדינות רבות ומשבש משרדי ממשלה, בנקים, חברות תחבורה ורשתות קמעונאות, וממשלת אוסטרליה החליטה לצמצם מראש את מספר המערכות החשופות לתקיפה. הכתבה מציינת גם מתקפה שנייה בתוך פחות מחודשיים על משרד האוצר הבלגי ואירועים בבנק Argenta וברשת Carrefour. ארגונים צריכים לבחון אילו מערכות ושירותים פונים לאינטרנט בלי צורך עסקי ולהוריד אותם.",
+   "severity": "בינוני",
+   "sectors": [
+    "finance",
+    "logistics",
+    "retail",
+    "automotive"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "גלובס",
+   "source_url": "https://www.globes.co.il/news/article.aspx?did=1001569144",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i16",
+   "section": "איומים",
+   "title": "Reuters: בנקים בעולם מסיטים תקציבי טכנולוגיה להגנת סייבר בעקבות גל מתקפות בסיוע AI",
+   "body": "לפי Reuters, בנקים מתמודדים עם זינוק במתקפות סייבר, ואנליסטים של BofA מדווחים שהם מסיטים תקציבי טכנולוגיה להגנה. רשות הגנת המידע הספרדית רשמה באוקטובר פי חמישה הודעות על דליפות מידע אישי לעומת אשתקד. גופים פיננסיים וקרנות השקעה צריכים לוודא כוננות מלאה של צוותי SOC בסוף השבוע הקרוב ולתרגל תרחיש של פריצה בספק קריטי.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "The Star (Reuters)",
+   "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats",
+   "published": "2026-12-28"
+  },
+  {
+   "id": "i17",
+   "section": "איומים",
+   "title": "יפן: 1,290 אירועי סייבר עד 25 בדצמבר, לעומת 428 בכל 2025",
+   "body": "ספירה של אירועים ביפן מצאה 1,290 אירועים עד 25 בדצמבר 2026, כמעט פי שלושה מ-428 בכל שנת 2025, ולפי הדיווח כ-874.9 מיליון רשומות היו בסיכון. הנתון מצטרף לעלייה החדה שמדווחת גם בישראל ובאירופה. ארגונים עם פעילות או ספקים ביפן צריכים לבדוק את חשיפת הספקים שלהם.",
+   "severity": "מידע",
+   "sectors": [
+    "industry",
+    "automotive",
+    "tech"
+   ],
+   "vendors": [],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "IBTimes",
+   "source_url": "https://mx.ibtimes.com/japan-cyberattacks-put-8749-million-records-risk-2026-105612-9903",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i18",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: קבוצת Red John טוענת לתקיפת בורסת הקריפטו Exodus",
+   "body": "קבוצת Red John פרסמה את Exodus באתר הדליפה שלה, לפי DeXpose. הטענה לא אומתה ולא נמצאה הודעה של החברה. משתמשים וגופים פיננסיים שעובדים עם Exodus צריכים להיזהר מפישינג שמתחזה לחברה ולעקוב אחרי הודעה רשמית.",
+   "severity": "מידע",
+   "sectors": [
+    "finance",
+    "capital"
+   ],
+   "vendors": [
+    "Exodus"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "DeXpose",
+   "source_url": "https://www.dexpose.io/red-john-ransomware-attack-on-rj-016-exodus-cryptocurrency-exchange/",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i19",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: Rhysida טוענת לפריצה ליצרנית רכיבי הסיבים האופטיים US Conec",
+   "body": "קבוצת הכופרה Rhysida פרסמה את US Conec באתר הדליפה שלה. הטענה לא אומתה ולא נמצאה הודעה של החברה. לקוחות שמקבלים ממנה רכיבים צריכים לבדוק אם הועבר אליה מידע טכני או מסחרי רגיש.",
+   "severity": "מידע",
+   "sectors": [
+    "industry",
+    "tech"
+   ],
+   "vendors": [
+    "US Conec"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/rhysida-ransomware-breach-targets-us-conec/128872",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i20",
+   "section": "אירועים בארגונים",
+   "title": "טענה לא מאומתת: קבוצה בשם cuckleaks טוענת לתקיפת בית המכירות הפומביות Sotheby's",
+   "body": "הקבוצה cuckleaks פרסמה את Sotheby's כקורבן, לפי Malware News. הטענה לא אומתה ולא נמצאה הודעה של החברה. לקוחות ושותפים של Sotheby's צריכים להיזהר מבקשות תשלום או שינוי פרטי בנק שמגיעות בשמה.",
+   "severity": "מידע",
+   "sectors": [
+    "retail",
+    "capital"
+   ],
+   "vendors": [
+    "Sotheby's"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Malware News",
+   "source_url": "https://malware.news/t/cuckleaks-targets-art-giant-sotheby-s-in-ransomware-attack/128874",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i21",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare: תקלות בממשקי רשת ב-Phoenix, Dallas, Miami ו-Montréal ושגיאות בדומיינים של R2 ב-30 בדצמבר",
+   "body": "דף הסטטוס של Cloudflare מציג ב-30 בדצמבר בעיות Network Interconnect ב-Phoenix, Dallas, Miami ו-Montréal ושגיאות בחלק מהדומיינים המותאמים של R2 שטופלו ב-02:56 UTC. לפי דף הסטטוס מדובר בתקלות תפעוליות ואין דיווח על מתקפת סייבר. במקביל לא נמצא דיווח על השבתה רחבה של Microsoft 365, Azure, AWS או Google Cloud ביממה האחרונה.",
+   "severity": "מידע",
+   "sectors": [
+    "tech",
+    "retail"
+   ],
+   "vendors": [
+    "Cloudflare"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "Cloudflare Status",
+   "source_url": "https://www.cloudflarestatus.com/history",
+   "published": "2026-12-30"
+  },
+  {
+   "id": "i22",
+   "section": "זמינות ושירותי ענן",
+   "title": "Cloudflare WARP מציג למשתמשים מדינה שגויה מאז 18 בדצמבר, וזה עלול לחסום כניסה ל-Microsoft 365",
+   "body": "לפי אתר מעקב התקלות, Cloudflare עדיין חוקרת מאז 18 בדצמבר בעיה שבה משתמשי WARP מזוהים במדינה שגויה, והחברה מציינת שזה עלול לחסום כניסה ל-Microsoft 365 בארגונים שמגבילים גישה לפי מיקום. מדובר בתקלה ולא במתקפת סייבר. ארגונים שמשתמשים ב-WARP יחד עם Conditional Access מבוסס מדינה צריכים לבדוק חסימות שגויות ולהכין חריגה מבוקרת.",
+   "severity": "מידע",
+   "sectors": [
+    "tech"
+   ],
+   "vendors": [
+    "Cloudflare",
+    "Microsoft"
+   ],
+   "cves": [],
+   "israel": false,
+   "top": false,
+   "source_name": "IsInternetUp",
+   "source_url": "https://www.isinternetup.com/outages/2026/december",
+   "published": "2026-12-30"
+  }
+ ],
+ "tasks": [
+  "לוודא שכל מכשירי Citrix NetScaler ADC ו-Gateway מעודכנים נגד CVE-2026-19490, לנתק את כל הסשנים הפעילים ולבדוק כניסות חריגות.",
+  "לאתר שימוש ב-roles וב-collections מ-Ansible Galaxy שהורדו מאז 7 בדצמבר, כולל דרך מראות ו-cache, ולהקפיא משיכות חדשות עד לפרסום ממצאים.",
+  "לעדכן kernel בשרתי Linux נגד CVE-2026-139281 ולבדוק שחוקי חומת האש ל-IPv6 תואמים לחוקי ה-IPv4.",
+  "לפתוח מלאי הצפנה ולמפות מערכות שיוצרות חתימות או מפתחות חדשים עם P-256, Ed25519, DSA או Diffie-Hellman מיושן, לקראת היעד של סוף 2027.",
+  "ללקוחות ריווחית ו-smoove: להחליף סיסמאות ומפתחות API ולהזהיר עובדים ולקוחות מפני פישינג בשם החברות.",
+  "לבדוק שסביבות דמו ובדיקה, כולל Apache Syncope ושרתי MCP של כלי AI, אינן חשופות לאינטרנט עם הרשאות מנהל."
+ ],
+ "deadlines": [
+  {
+   "date": "2027-12-31",
+   "title": "NIST: סוף השימוש ב-P-256 ו-Ed25519 לחתימות חדשות ולהחלפת מפתחות חדשה",
+   "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  }
+ ],
+ "reviewed_at": null,
+ "generated_at": "2026-12-31T04:38:12Z"
+}
